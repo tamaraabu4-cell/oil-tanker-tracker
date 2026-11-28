@@ -1,0 +1,78 @@
+{
+  "updated_utc": "2026-11-28T21:13:30+00:00",
+  "area": "English Channel & southern North Sea",
+  "boxes": [
+    [
+      [
+        49.0,
+        -6.0
+      ],
+      [
+        51.5,
+        2.0
+      ]
+    ],
+    [
+      [
+        51.0,
+        1.5
+      ],
+      [
+        53.5,
+        5.0
+      ]
+    ]
+  ],
+  "counts": {
+    "full": 3,
+    "empty": 0,
+    "unsure": 0
+  },
+  "ships": [
+    {
+      "mmsi": 235108529,
+      "name": "KMARIN RIGOUR",
+      "size_class": "Aframax",
+      "length_m": 250,
+      "draught_m": 14.3,
+      "full_draught_m": 14.5,
+      "pct_full": 99,
+      "status": "full",
+      "destination": "GBFAW",
+      "lat": 50.8372,
+      "lon": -1.326075,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-11-28 21:12:15.520409503 +0000 UTC"
+    },
+    {
+      "mmsi": 563100600,
+      "name": "RED MARAUDER",
+      "size_class": "Aframax",
+      "length_m": 230,
+      "draught_m": 11.8,
+      "full_draught_m": 14.5,
+      "pct_full": 81,
+      "status": "full",
+      "destination": "BEANR",
+      "lat": 50.24862333333333,
+      "lon": -0.25466333333333335,
+      "speed_kn": 15.8,
+      "last_seen_utc": "2026-11-28 21:13:18.276160778 +0000 UTC"
+    },
+    {
+      "mmsi": 235076275,
+      "name": "EAGLE HELSINKI",
+      "size_class": "Aframax",
+      "length_m": 250,
+      "draught_m": 13.3,
+      "full_draught_m": 14.5,
+      "pct_full": 92,
+      "status": "full",
+      "destination": "FRLEH",
+      "lat": 49.620866666666664,
+      "lon": -0.220885,
+      "speed_kn": 0.4,
+      "last_seen_utc": "2026-11-28 21:12:53.875081353 +0000 UTC"
+    }
+  ]
+}
