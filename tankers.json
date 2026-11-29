@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-29T10:49:42+00:00",
+  "updated_utc": "2026-11-29T19:35:11+00:00",
   "area": "English Channel & southern North Sea",
   "boxes": [
     [
@@ -25,39 +25,39 @@
   ],
   "counts": {
     "full": 1,
-    "empty": 0,
-    "unsure": 1
+    "empty": 1,
+    "unsure": 0
   },
   "ships": [
     {
-      "mmsi": 538009741,
-      "name": "MARLIN SOMERSET",
-      "size_class": "Suezmax",
-      "length_m": 274,
-      "draught_m": 16.4,
-      "full_draught_m": 16.5,
-      "pct_full": 99,
+      "mmsi": 235076275,
+      "name": "EAGLE HELSINKI",
+      "size_class": "Aframax",
+      "length_m": 250,
+      "draught_m": 13.3,
+      "full_draught_m": 14.5,
+      "pct_full": 92,
       "status": "full",
-      "destination": "NLRTM",
-      "lat": 51.96864333333333,
-      "lon": 4.06977,
+      "destination": "FRLEH",
+      "lat": 49.468804999999996,
+      "lon": 0.15361166666666665,
       "speed_kn": 0,
-      "last_seen_utc": "2026-11-29 10:49:24.897236535 +0000 UTC"
+      "last_seen_utc": "2026-11-29 19:31:33.003129619 +0000 UTC"
     },
     {
-      "mmsi": 538011088,
-      "name": "MARVEL SWALLOW",
+      "mmsi": 636023876,
+      "name": "UMM AL HOUL",
       "size_class": "Suezmax",
-      "length_m": 295,
-      "draught_m": 11.4,
+      "length_m": 290,
+      "draught_m": 9.1,
       "full_draught_m": 16.5,
-      "pct_full": 69,
-      "status": "unsure",
-      "destination": "GBIOG",
-      "lat": 51.43192833333333,
-      "lon": 0.7017,
-      "speed_kn": 0,
-      "last_seen_utc": "2026-11-29 10:47:51.860816892 +0000 UTC"
+      "pct_full": 55,
+      "status": "empty",
+      "destination": "FOR ORDERS",
+      "lat": 50.689123333333335,
+      "lon": 0.7392249999999999,
+      "speed_kn": 18,
+      "last_seen_utc": "2026-11-29 19:33:10.288166325 +0000 UTC"
     }
   ]
 }

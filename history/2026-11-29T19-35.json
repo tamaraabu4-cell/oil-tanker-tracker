@@ -1,0 +1,63 @@
+{
+  "updated_utc": "2026-11-29T19:35:11+00:00",
+  "area": "English Channel & southern North Sea",
+  "boxes": [
+    [
+      [
+        49.0,
+        -6.0
+      ],
+      [
+        51.5,
+        2.0
+      ]
+    ],
+    [
+      [
+        51.0,
+        1.5
+      ],
+      [
+        53.5,
+        5.0
+      ]
+    ]
+  ],
+  "counts": {
+    "full": 1,
+    "empty": 1,
+    "unsure": 0
+  },
+  "ships": [
+    {
+      "mmsi": 235076275,
+      "name": "EAGLE HELSINKI",
+      "size_class": "Aframax",
+      "length_m": 250,
+      "draught_m": 13.3,
+      "full_draught_m": 14.5,
+      "pct_full": 92,
+      "status": "full",
+      "destination": "FRLEH",
+      "lat": 49.468804999999996,
+      "lon": 0.15361166666666665,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-11-29 19:31:33.003129619 +0000 UTC"
+    },
+    {
+      "mmsi": 636023876,
+      "name": "UMM AL HOUL",
+      "size_class": "Suezmax",
+      "length_m": 290,
+      "draught_m": 9.1,
+      "full_draught_m": 16.5,
+      "pct_full": 55,
+      "status": "empty",
+      "destination": "FOR ORDERS",
+      "lat": 50.689123333333335,
+      "lon": 0.7392249999999999,
+      "speed_kn": 18,
+      "last_seen_utc": "2026-11-29 19:33:10.288166325 +0000 UTC"
+    }
+  ]
+}
