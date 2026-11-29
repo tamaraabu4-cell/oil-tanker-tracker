@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-29T02:27:44+00:00",
+  "updated_utc": "2026-11-29T10:49:42+00:00",
   "area": "English Channel & southern North Sea",
   "boxes": [
     [
@@ -24,85 +24,40 @@
     ]
   ],
   "counts": {
-    "full": 2,
-    "empty": 2,
+    "full": 1,
+    "empty": 0,
     "unsure": 1
   },
   "ships": [
     {
-      "mmsi": 273279660,
-      "name": "VULKAN",
-      "size_class": "Aframax",
-      "length_m": 251,
-      "draught_m": 8.5,
-      "full_draught_m": 14.5,
-      "pct_full": 59,
-      "status": "empty",
-      "destination": "EESLM",
-      "lat": 50.31846666666667,
-      "lon": 0.034493333333333334,
-      "speed_kn": 13.1,
-      "last_seen_utc": "2026-11-29 02:23:16.439406117 +0000 UTC"
-    },
-    {
-      "mmsi": 538006769,
-      "name": "FRONT LYNX",
-      "size_class": "Aframax",
-      "length_m": 252,
-      "draught_m": 14.1,
-      "full_draught_m": 14.5,
-      "pct_full": 97,
-      "status": "full",
-      "destination": "NLRTM",
-      "lat": 51.91768666666667,
-      "lon": 4.211575,
-      "speed_kn": 0,
-      "last_seen_utc": "2026-11-29 02:23:36.35585728 +0000 UTC"
-    },
-    {
-      "mmsi": 636023876,
-      "name": "UMM AL HOUL",
+      "mmsi": 538009741,
+      "name": "MARLIN SOMERSET",
       "size_class": "Suezmax",
-      "length_m": 290,
-      "draught_m": 11.3,
+      "length_m": 274,
+      "draught_m": 16.4,
       "full_draught_m": 16.5,
-      "pct_full": 68,
-      "status": "unsure",
-      "destination": "ZEEBRUGGE BELGIUM",
-      "lat": 51.35296833333334,
-      "lon": 3.2154450000000003,
-      "speed_kn": 0,
-      "last_seen_utc": "2026-11-29 02:25:42.04433134 +0000 UTC"
-    },
-    {
-      "mmsi": 241604000,
-      "name": "MINERVA ZENOBIA",
-      "size_class": "Aframax",
-      "length_m": 250,
-      "draught_m": 8.2,
-      "full_draught_m": 14.5,
-      "pct_full": 57,
-      "status": "empty",
-      "destination": "NLRTM",
-      "lat": 52.12657166666667,
-      "lon": 3.673261666666667,
-      "speed_kn": 0.1,
-      "last_seen_utc": "2026-11-29 02:26:46.423684753 +0000 UTC"
-    },
-    {
-      "mmsi": 230687000,
-      "name": "JAARLI",
-      "size_class": "Aframax",
-      "length_m": 250,
-      "draught_m": 11.8,
-      "full_draught_m": 14.5,
-      "pct_full": 81,
+      "pct_full": 99,
       "status": "full",
       "destination": "NLRTM",
-      "lat": 51.91724,
-      "lon": 4.20738,
+      "lat": 51.96864333333333,
+      "lon": 4.06977,
       "speed_kn": 0,
-      "last_seen_utc": "2026-11-29 02:24:11.476370677 +0000 UTC"
+      "last_seen_utc": "2026-11-29 10:49:24.897236535 +0000 UTC"
+    },
+    {
+      "mmsi": 538011088,
+      "name": "MARVEL SWALLOW",
+      "size_class": "Suezmax",
+      "length_m": 295,
+      "draught_m": 11.4,
+      "full_draught_m": 16.5,
+      "pct_full": 69,
+      "status": "unsure",
+      "destination": "GBIOG",
+      "lat": 51.43192833333333,
+      "lon": 0.7017,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-11-29 10:47:51.860816892 +0000 UTC"
     }
   ]
 }

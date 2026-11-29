@@ -1,0 +1,63 @@
+{
+  "updated_utc": "2026-11-29T10:49:42+00:00",
+  "area": "English Channel & southern North Sea",
+  "boxes": [
+    [
+      [
+        49.0,
+        -6.0
+      ],
+      [
+        51.5,
+        2.0
+      ]
+    ],
+    [
+      [
+        51.0,
+        1.5
+      ],
+      [
+        53.5,
+        5.0
+      ]
+    ]
+  ],
+  "counts": {
+    "full": 1,
+    "empty": 0,
+    "unsure": 1
+  },
+  "ships": [
+    {
+      "mmsi": 538009741,
+      "name": "MARLIN SOMERSET",
+      "size_class": "Suezmax",
+      "length_m": 274,
+      "draught_m": 16.4,
+      "full_draught_m": 16.5,
+      "pct_full": 99,
+      "status": "full",
+      "destination": "NLRTM",
+      "lat": 51.96864333333333,
+      "lon": 4.06977,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-11-29 10:49:24.897236535 +0000 UTC"
+    },
+    {
+      "mmsi": 538011088,
+      "name": "MARVEL SWALLOW",
+      "size_class": "Suezmax",
+      "length_m": 295,
+      "draught_m": 11.4,
+      "full_draught_m": 16.5,
+      "pct_full": 69,
+      "status": "unsure",
+      "destination": "GBIOG",
+      "lat": 51.43192833333333,
+      "lon": 0.7017,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-11-29 10:47:51.860816892 +0000 UTC"
+    }
+  ]
+}
