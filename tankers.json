@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-30T02:11:25+00:00",
+  "updated_utc": "2026-11-30T12:03:18+00:00",
   "area": "English Channel & southern North Sea",
   "boxes": [
     [
@@ -24,115 +24,25 @@
     ]
   ],
   "counts": {
-    "full": 4,
-    "empty": 2,
-    "unsure": 1
+    "full": 0,
+    "empty": 1,
+    "unsure": 0
   },
   "ships": [
     {
-      "mmsi": 235108529,
-      "name": "KMARIN RIGOUR",
+      "mmsi": 538012251,
+      "name": "JAG VIJAY",
       "size_class": "Aframax",
-      "length_m": 250,
-      "draught_m": 14.3,
+      "length_m": 225,
+      "draught_m": 8.6,
       "full_draught_m": 14.5,
-      "pct_full": 99,
-      "status": "full",
-      "destination": "GBFAW",
-      "lat": 50.83720666666667,
-      "lon": -1.3260866666666666,
-      "speed_kn": 0,
-      "last_seen_utc": "2026-11-30 02:05:21.199886612 +0000 UTC"
-    },
-    {
-      "mmsi": 235076275,
-      "name": "EAGLE HELSINKI",
-      "size_class": "Aframax",
-      "length_m": 250,
-      "draught_m": 13.3,
-      "full_draught_m": 14.5,
-      "pct_full": 92,
-      "status": "full",
-      "destination": "FRLEH",
-      "lat": 49.46879333333333,
-      "lon": 0.15364000000000003,
-      "speed_kn": 0,
-      "last_seen_utc": "2026-11-30 02:04:33.024634277 +0000 UTC"
-    },
-    {
-      "mmsi": 248993000,
-      "name": "MINERVA ALICE",
-      "size_class": "Aframax",
-      "length_m": 254,
-      "draught_m": 13.8,
-      "full_draught_m": 14.5,
-      "pct_full": 95,
-      "status": "full",
-      "destination": "FOR ORDERS",
-      "lat": 50.531733333333335,
-      "lon": 0.19518333333333335,
-      "speed_kn": 11.3,
-      "last_seen_utc": "2026-11-30 02:11:20.178258934 +0000 UTC"
-    },
-    {
-      "mmsi": 211129120,
-      "name": "SEADEVIL",
-      "size_class": "Aframax",
-      "length_m": 200,
-      "draught_m": 8.4,
-      "full_draught_m": 14.5,
-      "pct_full": 58,
+      "pct_full": 59,
       "status": "empty",
-      "destination": "FRBES",
-      "lat": 50.73522166666667,
-      "lon": 0.9091433333333333,
-      "speed_kn": 11.6,
-      "last_seen_utc": "2026-11-30 02:09:02.397940035 +0000 UTC"
-    },
-    {
-      "mmsi": 538009036,
-      "name": "FREEDOM GLORY",
-      "size_class": "Aframax",
-      "length_m": 250,
-      "draught_m": 13.2,
-      "full_draught_m": 14.5,
-      "pct_full": 91,
-      "status": "full",
-      "destination": "FRLEH",
-      "lat": 49.49588666666667,
-      "lon": 0.03709166666666666,
-      "speed_kn": 11.6,
-      "last_seen_utc": "2026-11-30 02:07:52.293108277 +0000 UTC"
-    },
-    {
-      "mmsi": 311000306,
-      "name": "ALFA BALTICA",
-      "size_class": "Aframax",
-      "length_m": 229,
-      "draught_m": 8.2,
-      "full_draught_m": 14.5,
-      "pct_full": 57,
-      "status": "empty",
-      "destination": "NLSCE",
-      "lat": 52.192015,
-      "lon": 4.189738333333334,
-      "speed_kn": 0,
-      "last_seen_utc": "2026-11-30 02:07:47.593382696 +0000 UTC"
-    },
-    {
-      "mmsi": 538012317,
-      "name": "INSPIRATION",
-      "size_class": "Aframax",
-      "length_m": 250,
-      "draught_m": 9.8,
-      "full_draught_m": 14.5,
-      "pct_full": 68,
-      "status": "unsure",
-      "destination": "NLRTM",
-      "lat": 50.41232333333333,
-      "lon": 0.48809166666666665,
-      "speed_kn": 13.9,
-      "last_seen_utc": "2026-11-30 02:07:09.360787095 +0000 UTC"
+      "destination": "USNDX",
+      "lat": 51.41788333333333,
+      "lon": 3.4706083333333333,
+      "speed_kn": 14.9,
+      "last_seen_utc": "2026-11-30 11:56:57.504694331 +0000 UTC"
     }
   ]
 }

@@ -1,0 +1,48 @@
+{
+  "updated_utc": "2026-11-30T12:03:18+00:00",
+  "area": "English Channel & southern North Sea",
+  "boxes": [
+    [
+      [
+        49.0,
+        -6.0
+      ],
+      [
+        51.5,
+        2.0
+      ]
+    ],
+    [
+      [
+        51.0,
+        1.5
+      ],
+      [
+        53.5,
+        5.0
+      ]
+    ]
+  ],
+  "counts": {
+    "full": 0,
+    "empty": 1,
+    "unsure": 0
+  },
+  "ships": [
+    {
+      "mmsi": 538012251,
+      "name": "JAG VIJAY",
+      "size_class": "Aframax",
+      "length_m": 225,
+      "draught_m": 8.6,
+      "full_draught_m": 14.5,
+      "pct_full": 59,
+      "status": "empty",
+      "destination": "USNDX",
+      "lat": 51.41788333333333,
+      "lon": 3.4706083333333333,
+      "speed_kn": 14.9,
+      "last_seen_utc": "2026-11-30 11:56:57.504694331 +0000 UTC"
+    }
+  ]
+}
