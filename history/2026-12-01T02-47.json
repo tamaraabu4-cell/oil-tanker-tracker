@@ -1,0 +1,63 @@
+{
+  "updated_utc": "2026-12-01T02:47:27+00:00",
+  "area": "English Channel & southern North Sea",
+  "boxes": [
+    [
+      [
+        49.0,
+        -6.0
+      ],
+      [
+        51.5,
+        2.0
+      ]
+    ],
+    [
+      [
+        51.0,
+        1.5
+      ],
+      [
+        53.5,
+        5.0
+      ]
+    ]
+  ],
+  "counts": {
+    "full": 1,
+    "empty": 0,
+    "unsure": 1
+  },
+  "ships": [
+    {
+      "mmsi": 538007848,
+      "name": "BOCCADASSE",
+      "size_class": "Aframax",
+      "length_m": 250,
+      "draught_m": 14.6,
+      "full_draught_m": 14.5,
+      "pct_full": 100,
+      "status": "full",
+      "destination": "NLRTM",
+      "lat": 51.93645,
+      "lon": 4.064203333333333,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-01 02:42:59.037459273 +0000 UTC"
+    },
+    {
+      "mmsi": 538012317,
+      "name": "INSPIRATION",
+      "size_class": "Aframax",
+      "length_m": 250,
+      "draught_m": 9.8,
+      "full_draught_m": 14.5,
+      "pct_full": 68,
+      "status": "unsure",
+      "destination": "NLRTM",
+      "lat": 51.91710333333333,
+      "lon": 4.2063266666666665,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-01 02:44:34.453856694 +0000 UTC"
+    }
+  ]
+}
