@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-01T21:43:58+00:00",
+  "updated_utc": "2026-12-02T17:46:00+00:00",
   "area": "English Channel & southern North Sea",
   "boxes": [
     [
@@ -26,83 +26,38 @@
   "counts": {
     "full": 2,
     "empty": 0,
-    "unsure": 3
+    "unsure": 0
   },
   "ships": [
     {
-      "mmsi": 538006769,
-      "name": "FRONT LYNX",
+      "mmsi": 636024871,
+      "name": "CIELO DI CAGLIARI",
       "size_class": "Aframax",
-      "length_m": 252,
-      "draught_m": 9,
+      "length_m": 228,
+      "draught_m": 12.7,
       "full_draught_m": 14.5,
-      "pct_full": 62,
-      "status": "unsure",
-      "destination": "GIBRALTAR",
-      "lat": 50.525774999999996,
-      "lon": 0.17438166666666666,
-      "speed_kn": 12.5,
-      "last_seen_utc": "2026-12-01 21:40:30.795715051 +0000 UTC"
-    },
-    {
-      "mmsi": 273120230,
-      "name": "SAPFIR",
-      "size_class": "Aframax",
-      "length_m": 240,
-      "draught_m": 14.9,
-      "full_draught_m": 14.5,
-      "pct_full": 100,
+      "pct_full": 88,
       "status": "full",
-      "destination": "EGPSD",
-      "lat": 50.597025,
-      "lon": 0.44407833333333335,
-      "speed_kn": 11,
-      "last_seen_utc": "2026-12-01 21:43:06.30961504 +0000 UTC"
+      "destination": "HUELVA - SPAIN",
+      "lat": 50.83439333333333,
+      "lon": 1.1067416666666667,
+      "speed_kn": 11.1,
+      "last_seen_utc": "2026-12-02 17:39:33.571259884 +0000 UTC"
     },
     {
-      "mmsi": 538009957,
-      "name": "MARLIN LOME",
+      "mmsi": 248022000,
+      "name": "STAVANGER TS",
       "size_class": "Aframax",
       "length_m": 250,
-      "draught_m": 13.8,
+      "draught_m": 13.2,
       "full_draught_m": 14.5,
-      "pct_full": 95,
+      "pct_full": 91,
       "status": "full",
-      "destination": "NLRTM",
-      "lat": 51.9212,
-      "lon": 4.200398333333333,
+      "destination": "GBFAW",
+      "lat": 50.837223333333334,
+      "lon": -1.3261049999999999,
       "speed_kn": 0,
-      "last_seen_utc": "2026-12-01 21:42:22.056941676 +0000 UTC"
-    },
-    {
-      "mmsi": 256869000,
-      "name": "SEA JADE",
-      "size_class": "VLCC",
-      "length_m": 336,
-      "draught_m": 15.4,
-      "full_draught_m": 21.0,
-      "pct_full": 73,
-      "status": "unsure",
-      "destination": "NLRTM MOT",
-      "lat": 51.968603333333334,
-      "lon": 4.0700183333333335,
-      "speed_kn": 0,
-      "last_seen_utc": "2026-12-01 21:41:11.429569133 +0000 UTC"
-    },
-    {
-      "mmsi": 256954000,
-      "name": "SEAMAGIC",
-      "size_class": "Aframax",
-      "length_m": 250,
-      "draught_m": 9.5,
-      "full_draught_m": 14.5,
-      "pct_full": 66,
-      "status": "unsure",
-      "destination": "NLRTM",
-      "lat": 51.91784333333333,
-      "lon": 4.21156,
-      "speed_kn": 0,
-      "last_seen_utc": "2026-12-01 21:41:00.051590059 +0000 UTC"
+      "last_seen_utc": "2026-12-02 17:42:15.383797217 +0000 UTC"
     }
   ]
 }
