@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-04T10:31:21+00:00",
+  "updated_utc": "2026-12-04T19:26:36+00:00",
   "area": "English Channel & southern North Sea",
   "boxes": [
     [
@@ -24,40 +24,25 @@
     ]
   ],
   "counts": {
-    "full": 0,
+    "full": 1,
     "empty": 2,
-    "unsure": 1
+    "unsure": 0
   },
   "ships": [
     {
-      "mmsi": 461000238,
-      "name": "AMULET",
-      "size_class": "Aframax",
-      "length_m": 250,
-      "draught_m": 9,
-      "full_draught_m": 14.5,
-      "pct_full": 62,
-      "status": "unsure",
-      "destination": "FOR ORDERS",
-      "lat": 50.433166666666665,
-      "lon": 0.5376666666666666,
-      "speed_kn": 12.7,
-      "last_seen_utc": "2026-12-04 10:28:28.640351429 +0000 UTC"
-    },
-    {
-      "mmsi": 538008785,
-      "name": "NEROLI",
+      "mmsi": 248155000,
+      "name": "SEAJEWEL",
       "size_class": "Suezmax",
       "length_m": 274,
-      "draught_m": 9.3,
+      "draught_m": 8.6,
       "full_draught_m": 16.5,
-      "pct_full": 56,
+      "pct_full": 52,
       "status": "empty",
-      "destination": "FOR ORDERS",
-      "lat": 50.42301666666666,
-      "lon": 0.43466666666666665,
-      "speed_kn": 12,
-      "last_seen_utc": "2026-12-04 10:29:08.724138702 +0000 UTC"
+      "destination": "NLRTM",
+      "lat": 51.94471,
+      "lon": 4.160871666666667,
+      "speed_kn": 0.5,
+      "last_seen_utc": "2026-12-04 19:26:01.276355208 +0000 UTC"
     },
     {
       "mmsi": 248022000,
@@ -69,10 +54,25 @@
       "pct_full": 59,
       "status": "empty",
       "destination": "NOSTU",
-      "lat": 50.83723666666666,
-      "lon": -1.3261516666666668,
-      "speed_kn": 0.2,
-      "last_seen_utc": "2026-12-04 10:28:09.733731995 +0000 UTC"
+      "lat": 50.21461,
+      "lon": -0.6387166666666667,
+      "speed_kn": 12.9,
+      "last_seen_utc": "2026-12-04 19:25:55.752823528 +0000 UTC"
+    },
+    {
+      "mmsi": 538008913,
+      "name": "NISSOS SIFNOS",
+      "size_class": "Suezmax",
+      "length_m": 274,
+      "draught_m": 14.9,
+      "full_draught_m": 16.5,
+      "pct_full": 90,
+      "status": "full",
+      "destination": "FRLEH",
+      "lat": 49.588078333333335,
+      "lon": -0.230875,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-04 19:20:42.183725151 +0000 UTC"
     }
   ]
 }
