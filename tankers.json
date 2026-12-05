@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-05T11:04:53+00:00",
+  "updated_utc": "2026-12-05T19:33:36+00:00",
   "area": "English Channel & southern North Sea",
   "boxes": [
     [
@@ -24,70 +24,9 @@
     ]
   ],
   "counts": {
-    "full": 3,
-    "empty": 1,
+    "full": 0,
+    "empty": 0,
     "unsure": 0
   },
-  "ships": [
-    {
-      "mmsi": 241778000,
-      "name": "SEA AMETHYST",
-      "size_class": "Suezmax",
-      "length_m": 277,
-      "draught_m": 16.2,
-      "full_draught_m": 16.5,
-      "pct_full": 98,
-      "status": "full",
-      "destination": "NLRTM",
-      "lat": 51.95266166666667,
-      "lon": 4.131051666666667,
-      "speed_kn": 0,
-      "last_seen_utc": "2026-12-05 10:58:13.344711937 +0000 UTC"
-    },
-    {
-      "mmsi": 240243000,
-      "name": "MARAN MELINA",
-      "size_class": "Suezmax",
-      "length_m": 274,
-      "draught_m": 16.1,
-      "full_draught_m": 16.5,
-      "pct_full": 98,
-      "status": "full",
-      "destination": "NLRTM",
-      "lat": 51.92742333333333,
-      "lon": 4.20671,
-      "speed_kn": 0,
-      "last_seen_utc": "2026-12-05 10:59:00.949307271 +0000 UTC"
-    },
-    {
-      "mmsi": 241712000,
-      "name": "WOODSIDECHARLESALLEN",
-      "size_class": "Suezmax",
-      "length_m": 295,
-      "draught_m": 9.5,
-      "full_draught_m": 16.5,
-      "pct_full": 58,
-      "status": "empty",
-      "destination": "USCRP",
-      "lat": 50.687565,
-      "lon": 0.7944933333333334,
-      "speed_kn": 15.4,
-      "last_seen_utc": "2026-12-05 11:02:28.082112077 +0000 UTC"
-    },
-    {
-      "mmsi": 311000379,
-      "name": "CONSTITUTION",
-      "size_class": "Aframax",
-      "length_m": 225,
-      "draught_m": 12,
-      "full_draught_m": 14.5,
-      "pct_full": 83,
-      "status": "full",
-      "destination": "NLTNZ",
-      "lat": 51.34981666666667,
-      "lon": 3.764971666666667,
-      "speed_kn": 4.5,
-      "last_seen_utc": "2026-12-05 10:58:38.868427674 +0000 UTC"
-    }
-  ]
+  "ships": []
 }
