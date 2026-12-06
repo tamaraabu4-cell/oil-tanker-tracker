@@ -1,0 +1,93 @@
+{
+  "updated_utc": "2026-12-06T10:43:54+00:00",
+  "area": "English Channel & southern North Sea",
+  "boxes": [
+    [
+      [
+        49.0,
+        -6.0
+      ],
+      [
+        51.5,
+        2.0
+      ]
+    ],
+    [
+      [
+        51.0,
+        1.5
+      ],
+      [
+        53.5,
+        5.0
+      ]
+    ]
+  ],
+  "counts": {
+    "full": 2,
+    "empty": 0,
+    "unsure": 2
+  },
+  "ships": [
+    {
+      "mmsi": 311000225,
+      "name": "TARBET SPIRIT",
+      "size_class": "Aframax",
+      "length_m": 244,
+      "draught_m": 8.8,
+      "full_draught_m": 14.5,
+      "pct_full": 61,
+      "status": "unsure",
+      "destination": "FOR ORDERS",
+      "lat": 50.837215,
+      "lon": -1.3263283333333333,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-06 10:38:06.667990378 +0000 UTC"
+    },
+    {
+      "mmsi": 636023879,
+      "name": "IMSAIKAH",
+      "size_class": "Suezmax",
+      "length_m": 290,
+      "draught_m": 11.2,
+      "full_draught_m": 16.5,
+      "pct_full": 68,
+      "status": "unsure",
+      "destination": "BEZEE",
+      "lat": 51.352896666666666,
+      "lon": 3.2123316666666666,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-06 10:43:28.885892552 +0000 UTC"
+    },
+    {
+      "mmsi": 538008913,
+      "name": "NISSOS SIFNOS",
+      "size_class": "Suezmax",
+      "length_m": 274,
+      "draught_m": 14.9,
+      "full_draught_m": 16.5,
+      "pct_full": 90,
+      "status": "full",
+      "destination": "FRLEH",
+      "lat": 49.59923166666667,
+      "lon": -0.19558499999999998,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-06 10:40:13.297171212 +0000 UTC"
+    },
+    {
+      "mmsi": 538012762,
+      "name": "EXPEDITION",
+      "size_class": "Aframax",
+      "length_m": 250,
+      "draught_m": 13.5,
+      "full_draught_m": 14.5,
+      "pct_full": 93,
+      "status": "full",
+      "destination": "FRLEH",
+      "lat": 49.604965,
+      "lon": -0.22808666666666666,
+      "speed_kn": 0.1,
+      "last_seen_utc": "2026-12-06 10:38:27.728483982 +0000 UTC"
+    }
+  ]
+}
