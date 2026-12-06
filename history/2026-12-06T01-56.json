@@ -1,0 +1,123 @@
+{
+  "updated_utc": "2026-12-06T01:56:27+00:00",
+  "area": "English Channel & southern North Sea",
+  "boxes": [
+    [
+      [
+        49.0,
+        -6.0
+      ],
+      [
+        51.5,
+        2.0
+      ]
+    ],
+    [
+      [
+        51.0,
+        1.5
+      ],
+      [
+        53.5,
+        5.0
+      ]
+    ]
+  ],
+  "counts": {
+    "full": 1,
+    "empty": 4,
+    "unsure": 1
+  },
+  "ships": [
+    {
+      "mmsi": 538007916,
+      "name": "POLAR BRIGHT",
+      "size_class": "Aframax",
+      "length_m": 250,
+      "draught_m": 8.5,
+      "full_draught_m": 14.5,
+      "pct_full": 59,
+      "status": "empty",
+      "destination": "EGSKT",
+      "lat": 51.344075,
+      "lon": 4.286558333333333,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-06 01:54:20.027833832 +0000 UTC"
+    },
+    {
+      "mmsi": 311001585,
+      "name": "MARAN TIDE",
+      "size_class": "Suezmax",
+      "length_m": 277,
+      "draught_m": 9.5,
+      "full_draught_m": 16.5,
+      "pct_full": 58,
+      "status": "empty",
+      "destination": "GULLFAKS O/F",
+      "lat": 51.95338,
+      "lon": 4.138681666666667,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-06 01:53:56.417045917 +0000 UTC"
+    },
+    {
+      "mmsi": 311000971,
+      "name": "MARAN WAVE",
+      "size_class": "Aframax",
+      "length_m": 245,
+      "draught_m": 10.4,
+      "full_draught_m": 14.5,
+      "pct_full": 72,
+      "status": "unsure",
+      "destination": "NLRTM",
+      "lat": 52.00812,
+      "lon": 3.9682616666666664,
+      "speed_kn": 11.7,
+      "last_seen_utc": "2026-12-06 01:50:02.01447973 +0000 UTC"
+    },
+    {
+      "mmsi": 309368000,
+      "name": "AMBROSIA",
+      "size_class": "Aframax",
+      "length_m": 239,
+      "draught_m": 8.1,
+      "full_draught_m": 14.5,
+      "pct_full": 56,
+      "status": "empty",
+      "destination": "NLVLI",
+      "lat": 51.4293,
+      "lon": 2.628233333333333,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-06 01:51:20.592811174 +0000 UTC"
+    },
+    {
+      "mmsi": 636024677,
+      "name": "MUGELLO",
+      "size_class": "Aframax",
+      "length_m": 228,
+      "draught_m": 8.6,
+      "full_draught_m": 14.5,
+      "pct_full": 59,
+      "status": "empty",
+      "destination": "NLRTM",
+      "lat": 51.91700166666667,
+      "lon": 4.215585,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-06 01:54:00.959736816 +0000 UTC"
+    },
+    {
+      "mmsi": 636020999,
+      "name": "A LEOPARD",
+      "size_class": "Aframax",
+      "length_m": 250,
+      "draught_m": 13.3,
+      "full_draught_m": 14.5,
+      "pct_full": 92,
+      "status": "full",
+      "destination": "FRLEH",
+      "lat": 49.62247,
+      "lon": -0.210115,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-06 01:50:47.344826044 +0000 UTC"
+    }
+  ]
+}
