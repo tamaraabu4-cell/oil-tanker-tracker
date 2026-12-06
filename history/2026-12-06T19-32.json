@@ -1,0 +1,108 @@
+{
+  "updated_utc": "2026-12-06T19:32:58+00:00",
+  "area": "English Channel & southern North Sea",
+  "boxes": [
+    [
+      [
+        49.0,
+        -6.0
+      ],
+      [
+        51.5,
+        2.0
+      ]
+    ],
+    [
+      [
+        51.0,
+        1.5
+      ],
+      [
+        53.5,
+        5.0
+      ]
+    ]
+  ],
+  "counts": {
+    "full": 3,
+    "empty": 1,
+    "unsure": 1
+  },
+  "ships": [
+    {
+      "mmsi": 219315000,
+      "name": "EFFIE MAERSK",
+      "size_class": "Suezmax",
+      "length_m": 273,
+      "draught_m": 16.4,
+      "full_draught_m": 16.5,
+      "pct_full": 99,
+      "status": "full",
+      "destination": "NLRTM",
+      "lat": 49.317766666666664,
+      "lon": -4.199085,
+      "speed_kn": 12,
+      "last_seen_utc": "2026-12-06 19:31:29.559497055 +0000 UTC"
+    },
+    {
+      "mmsi": 563003300,
+      "name": "CSK VANGUARD",
+      "size_class": "Aframax",
+      "length_m": 250,
+      "draught_m": 12.7,
+      "full_draught_m": 14.5,
+      "pct_full": 88,
+      "status": "full",
+      "destination": "NLRTM",
+      "lat": 51.91714666666667,
+      "lon": 4.2073366666666665,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-06 19:27:53.34626027 +0000 UTC"
+    },
+    {
+      "mmsi": 477212700,
+      "name": "SEA CREATION",
+      "size_class": "Suezmax",
+      "length_m": 295,
+      "draught_m": 10,
+      "full_draught_m": 16.5,
+      "pct_full": 61,
+      "status": "unsure",
+      "destination": "FOR ORDERS",
+      "lat": 50.39541333333333,
+      "lon": -0.51179,
+      "speed_kn": 14.5,
+      "last_seen_utc": "2026-12-06 19:32:24.667832398 +0000 UTC"
+    },
+    {
+      "mmsi": 538008913,
+      "name": "NISSOS SIFNOS",
+      "size_class": "Suezmax",
+      "length_m": 274,
+      "draught_m": 14.9,
+      "full_draught_m": 16.5,
+      "pct_full": 90,
+      "status": "full",
+      "destination": "FRLEH",
+      "lat": 49.600256666666674,
+      "lon": -0.18796166666666667,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-06 19:28:13.104462077 +0000 UTC"
+    },
+    {
+      "mmsi": 538007916,
+      "name": "POLAR BRIGHT",
+      "size_class": "Aframax",
+      "length_m": 250,
+      "draught_m": 8.5,
+      "full_draught_m": 14.5,
+      "pct_full": 59,
+      "status": "empty",
+      "destination": "EGSKT",
+      "lat": 50.415681666666664,
+      "lon": -0.5212083333333334,
+      "speed_kn": 10.5,
+      "last_seen_utc": "2026-12-06 19:32:29.568021783 +0000 UTC"
+    }
+  ]
+}
