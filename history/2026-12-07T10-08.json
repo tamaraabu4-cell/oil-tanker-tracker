@@ -1,0 +1,108 @@
+{
+  "updated_utc": "2026-12-07T10:08:45+00:00",
+  "area": "English Channel & southern North Sea",
+  "boxes": [
+    [
+      [
+        49.0,
+        -6.0
+      ],
+      [
+        51.5,
+        2.0
+      ]
+    ],
+    [
+      [
+        51.0,
+        1.5
+      ],
+      [
+        53.5,
+        5.0
+      ]
+    ]
+  ],
+  "counts": {
+    "full": 3,
+    "empty": 2,
+    "unsure": 0
+  },
+  "ships": [
+    {
+      "mmsi": 538009474,
+      "name": "HTM CHAMPION",
+      "size_class": "Aframax",
+      "length_m": 228,
+      "draught_m": 8.2,
+      "full_draught_m": 14.5,
+      "pct_full": 57,
+      "status": "empty",
+      "destination": "NLRTM",
+      "lat": 51.92816166666667,
+      "lon": 4.197343333333333,
+      "speed_kn": 0.1,
+      "last_seen_utc": "2026-12-07 10:00:05.267619133 +0000 UTC"
+    },
+    {
+      "mmsi": 538007916,
+      "name": "POLAR BRIGHT",
+      "size_class": "Aframax",
+      "length_m": 250,
+      "draught_m": 8.5,
+      "full_draught_m": 14.5,
+      "pct_full": 59,
+      "status": "empty",
+      "destination": "EGSKT",
+      "lat": 49.18943,
+      "lon": -5.06217,
+      "speed_kn": 12.9,
+      "last_seen_utc": "2026-12-07 10:07:27.829458512 +0000 UTC"
+    },
+    {
+      "mmsi": 538008913,
+      "name": "NISSOS SIFNOS",
+      "size_class": "Suezmax",
+      "length_m": 274,
+      "draught_m": 14.9,
+      "full_draught_m": 16.5,
+      "pct_full": 90,
+      "status": "full",
+      "destination": "FRLEH",
+      "lat": 49.60145166666667,
+      "lon": -0.1907866666666667,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-07 10:04:13.091737872 +0000 UTC"
+    },
+    {
+      "mmsi": 538008911,
+      "name": "FRONT CRUISER",
+      "size_class": "Suezmax",
+      "length_m": 277,
+      "draught_m": 16,
+      "full_draught_m": 16.5,
+      "pct_full": 97,
+      "status": "full",
+      "destination": "FRLEH",
+      "lat": 49.60865,
+      "lon": -0.25417166666666663,
+      "speed_kn": 0.2,
+      "last_seen_utc": "2026-12-07 10:01:07.728758343 +0000 UTC"
+    },
+    {
+      "mmsi": 311000379,
+      "name": "CONSTITUTION",
+      "size_class": "Aframax",
+      "length_m": 225,
+      "draught_m": 12,
+      "full_draught_m": 14.5,
+      "pct_full": 83,
+      "status": "full",
+      "destination": "NLTNZ",
+      "lat": 51.339705,
+      "lon": 3.7658216666666666,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-07 10:08:04.028239167 +0000 UTC"
+    }
+  ]
+}
