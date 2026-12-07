@@ -1,0 +1,138 @@
+{
+  "updated_utc": "2026-12-07T01:31:19+00:00",
+  "area": "English Channel & southern North Sea",
+  "boxes": [
+    [
+      [
+        49.0,
+        -6.0
+      ],
+      [
+        51.5,
+        2.0
+      ]
+    ],
+    [
+      [
+        51.0,
+        1.5
+      ],
+      [
+        53.5,
+        5.0
+      ]
+    ]
+  ],
+  "counts": {
+    "full": 6,
+    "empty": 0,
+    "unsure": 1
+  },
+  "ships": [
+    {
+      "mmsi": 219772000,
+      "name": "TORM HELGA",
+      "size_class": "Aframax",
+      "length_m": 250,
+      "draught_m": 14.1,
+      "full_draught_m": 14.5,
+      "pct_full": 97,
+      "status": "full",
+      "destination": "FRLEH",
+      "lat": 49.580614999999995,
+      "lon": -0.23554833333333333,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-07 01:29:17.494925711 +0000 UTC"
+    },
+    {
+      "mmsi": 538012762,
+      "name": "EXPEDITION",
+      "size_class": "Aframax",
+      "length_m": 250,
+      "draught_m": 13.5,
+      "full_draught_m": 14.5,
+      "pct_full": 93,
+      "status": "full",
+      "destination": "FRLEH",
+      "lat": 49.604755,
+      "lon": -0.22756333333333334,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-07 01:23:27.730370373 +0000 UTC"
+    },
+    {
+      "mmsi": 311001594,
+      "name": "MARAN CURRENT",
+      "size_class": "Suezmax",
+      "length_m": 277,
+      "draught_m": 14,
+      "full_draught_m": 16.5,
+      "pct_full": 85,
+      "status": "full",
+      "destination": "FRLEH",
+      "lat": 49.62118833333333,
+      "lon": -0.26956,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-07 01:24:38.386881912 +0000 UTC"
+    },
+    {
+      "mmsi": 636023860,
+      "name": "REX TILLERSON",
+      "size_class": "Suezmax",
+      "length_m": 299,
+      "draught_m": 11.4,
+      "full_draught_m": 16.5,
+      "pct_full": 69,
+      "status": "unsure",
+      "destination": "BEZEE",
+      "lat": 51.41989,
+      "lon": 2.65823,
+      "speed_kn": 0.1,
+      "last_seen_utc": "2026-12-07 01:25:38.511727791 +0000 UTC"
+    },
+    {
+      "mmsi": 311000379,
+      "name": "CONSTITUTION",
+      "size_class": "Aframax",
+      "length_m": 225,
+      "draught_m": 12,
+      "full_draught_m": 14.5,
+      "pct_full": 83,
+      "status": "full",
+      "destination": "NLTNZ",
+      "lat": 51.339755,
+      "lon": 3.7658033333333334,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-07 01:26:00.906155513 +0000 UTC"
+    },
+    {
+      "mmsi": 259106000,
+      "name": "TP AFFINITY",
+      "size_class": "Aframax",
+      "length_m": 252,
+      "draught_m": 13.7,
+      "full_draught_m": 14.5,
+      "pct_full": 94,
+      "status": "full",
+      "destination": "GBFAW",
+      "lat": 50.837250000000004,
+      "lon": -1.3260450000000001,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-07 01:27:58.445614169 +0000 UTC"
+    },
+    {
+      "mmsi": 311027700,
+      "name": "MARAN AMUNDSEN",
+      "size_class": "Aframax",
+      "length_m": 249,
+      "draught_m": 12.5,
+      "full_draught_m": 14.5,
+      "pct_full": 86,
+      "status": "full",
+      "destination": "NLRTM",
+      "lat": 51.91797666666666,
+      "lon": 4.209965,
+      "speed_kn": 0.1,
+      "last_seen_utc": "2026-12-07 01:24:12.549417543 +0000 UTC"
+    }
+  ]
+}
