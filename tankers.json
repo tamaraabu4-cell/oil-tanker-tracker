@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-07T10:08:45+00:00",
+  "updated_utc": "2026-12-08T00:03:11+00:00",
   "area": "English Channel & southern North Sea",
   "boxes": [
     [
@@ -24,41 +24,11 @@
     ]
   ],
   "counts": {
-    "full": 3,
+    "full": 5,
     "empty": 2,
-    "unsure": 0
+    "unsure": 3
   },
   "ships": [
-    {
-      "mmsi": 538009474,
-      "name": "HTM CHAMPION",
-      "size_class": "Aframax",
-      "length_m": 228,
-      "draught_m": 8.2,
-      "full_draught_m": 14.5,
-      "pct_full": 57,
-      "status": "empty",
-      "destination": "NLRTM",
-      "lat": 51.92816166666667,
-      "lon": 4.197343333333333,
-      "speed_kn": 0.1,
-      "last_seen_utc": "2026-12-07 10:00:05.267619133 +0000 UTC"
-    },
-    {
-      "mmsi": 538007916,
-      "name": "POLAR BRIGHT",
-      "size_class": "Aframax",
-      "length_m": 250,
-      "draught_m": 8.5,
-      "full_draught_m": 14.5,
-      "pct_full": 59,
-      "status": "empty",
-      "destination": "EGSKT",
-      "lat": 49.18943,
-      "lon": -5.06217,
-      "speed_kn": 12.9,
-      "last_seen_utc": "2026-12-07 10:07:27.829458512 +0000 UTC"
-    },
     {
       "mmsi": 538008913,
       "name": "NISSOS SIFNOS",
@@ -69,25 +39,55 @@
       "pct_full": 90,
       "status": "full",
       "destination": "FRLEH",
-      "lat": 49.60145166666667,
-      "lon": -0.1907866666666667,
+      "lat": 49.600415,
+      "lon": -0.19416,
       "speed_kn": 0,
-      "last_seen_utc": "2026-12-07 10:04:13.091737872 +0000 UTC"
+      "last_seen_utc": "2026-12-07 23:58:13.087878454 +0000 UTC"
     },
     {
-      "mmsi": 538008911,
-      "name": "FRONT CRUISER",
-      "size_class": "Suezmax",
-      "length_m": 277,
-      "draught_m": 16,
-      "full_draught_m": 16.5,
+      "mmsi": 219773000,
+      "name": "TORM HEDWIG",
+      "size_class": "Aframax",
+      "length_m": 249,
+      "draught_m": 14.1,
+      "full_draught_m": 14.5,
       "pct_full": 97,
       "status": "full",
-      "destination": "FRLEH",
-      "lat": 49.60865,
-      "lon": -0.25417166666666663,
-      "speed_kn": 0.2,
-      "last_seen_utc": "2026-12-07 10:01:07.728758343 +0000 UTC"
+      "destination": "NLRTM",
+      "lat": 50.28108666666667,
+      "lon": -0.33707666666666664,
+      "speed_kn": 11.5,
+      "last_seen_utc": "2026-12-07 23:57:57.313431498 +0000 UTC"
+    },
+    {
+      "mmsi": 240547000,
+      "name": "PROMITHEAS",
+      "size_class": "Aframax",
+      "length_m": 249,
+      "draught_m": 8.5,
+      "full_draught_m": 14.5,
+      "pct_full": 59,
+      "status": "empty",
+      "destination": "USCRP",
+      "lat": 51.94783333333333,
+      "lon": 4.089825,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-08 00:00:10.384318772 +0000 UTC"
+    },
+    {
+      "mmsi": 235108532,
+      "name": "KMARIN REGARD",
+      "size_class": "Aframax",
+      "length_m": 250,
+      "draught_m": 14.7,
+      "full_draught_m": 14.5,
+      "pct_full": 100,
+      "status": "full",
+      "destination": "NLRTM",
+      "lat": 51.921256666666665,
+      "lon": 4.20176,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-08 00:01:12.579265042 +0000 UTC"
     },
     {
       "mmsi": 311000379,
@@ -99,10 +99,85 @@
       "pct_full": 83,
       "status": "full",
       "destination": "NLTNZ",
-      "lat": 51.339705,
-      "lon": 3.7658216666666666,
+      "lat": 51.33972833333333,
+      "lon": 3.7658433333333337,
       "speed_kn": 0,
-      "last_seen_utc": "2026-12-07 10:08:04.028239167 +0000 UTC"
+      "last_seen_utc": "2026-12-07 23:56:08.199096536 +0000 UTC"
+    },
+    {
+      "mmsi": 228505900,
+      "name": "RIAS BAIXAS KNUTSEN",
+      "size_class": "Suezmax",
+      "length_m": 299,
+      "draught_m": 11.7,
+      "full_draught_m": 16.5,
+      "pct_full": 71,
+      "status": "unsure",
+      "destination": "FIINK",
+      "lat": 50.767885,
+      "lon": 1.3808166666666668,
+      "speed_kn": 17.1,
+      "last_seen_utc": "2026-12-07 23:57:45.01338574 +0000 UTC"
+    },
+    {
+      "mmsi": 538012762,
+      "name": "EXPEDITION",
+      "size_class": "Aframax",
+      "length_m": 250,
+      "draught_m": 13.5,
+      "full_draught_m": 14.5,
+      "pct_full": 93,
+      "status": "full",
+      "destination": "FRLEH",
+      "lat": 49.605575,
+      "lon": -0.22730333333333333,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-07 23:56:27.729057229 +0000 UTC"
+    },
+    {
+      "mmsi": 563128700,
+      "name": "PERTAMINA PRIME",
+      "size_class": "VLCC",
+      "length_m": 330,
+      "draught_m": 11.2,
+      "full_draught_m": 21.0,
+      "pct_full": 53,
+      "status": "empty",
+      "destination": "USCRP",
+      "lat": 50.49648,
+      "lon": -0.2695933333333333,
+      "speed_kn": 15.4,
+      "last_seen_utc": "2026-12-07 23:57:04.086641035 +0000 UTC"
+    },
+    {
+      "mmsi": 352007049,
+      "name": "MELICERTES",
+      "size_class": "Suezmax",
+      "length_m": 295,
+      "draught_m": 11.7,
+      "full_draught_m": 16.5,
+      "pct_full": 71,
+      "status": "unsure",
+      "destination": "FOR ORDERS",
+      "lat": 51.3656,
+      "lon": 2.5754499999999996,
+      "speed_kn": 2,
+      "last_seen_utc": "2026-12-08 00:00:04.168294377 +0000 UTC"
+    },
+    {
+      "mmsi": 461000254,
+      "name": "NOMAD",
+      "size_class": "Aframax",
+      "length_m": 250,
+      "draught_m": 9.7,
+      "full_draught_m": 14.5,
+      "pct_full": 67,
+      "status": "unsure",
+      "destination": "EGPSD",
+      "lat": 50.54979,
+      "lon": 0.2653216666666667,
+      "speed_kn": 12.1,
+      "last_seen_utc": "2026-12-08 00:01:09.143581751 +0000 UTC"
     }
   ]
 }
