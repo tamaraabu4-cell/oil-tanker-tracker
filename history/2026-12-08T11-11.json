@@ -1,0 +1,123 @@
+{
+  "updated_utc": "2026-12-08T11:11:46+00:00",
+  "area": "English Channel & southern North Sea",
+  "boxes": [
+    [
+      [
+        49.0,
+        -6.0
+      ],
+      [
+        51.5,
+        2.0
+      ]
+    ],
+    [
+      [
+        51.0,
+        1.5
+      ],
+      [
+        53.5,
+        5.0
+      ]
+    ]
+  ],
+  "counts": {
+    "full": 3,
+    "empty": 2,
+    "unsure": 1
+  },
+  "ships": [
+    {
+      "mmsi": 311027600,
+      "name": "MARAN PEARY",
+      "size_class": "Aframax",
+      "length_m": 249,
+      "draught_m": 12.2,
+      "full_draught_m": 14.5,
+      "pct_full": 84,
+      "status": "full",
+      "destination": "NLRTM",
+      "lat": 51.96754833333333,
+      "lon": 4.073926666666667,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-08 11:07:10.360041778 +0000 UTC"
+    },
+    {
+      "mmsi": 215461000,
+      "name": "MINERVA VERA",
+      "size_class": "Suezmax",
+      "length_m": 274,
+      "draught_m": 16.2,
+      "full_draught_m": 16.5,
+      "pct_full": 98,
+      "status": "full",
+      "destination": "ANTIFER",
+      "lat": 49.77793,
+      "lon": -0.364125,
+      "speed_kn": 0.4,
+      "last_seen_utc": "2026-12-08 11:10:08.085934757 +0000 UTC"
+    },
+    {
+      "mmsi": 538012762,
+      "name": "EXPEDITION",
+      "size_class": "Aframax",
+      "length_m": 250,
+      "draught_m": 13.5,
+      "full_draught_m": 14.5,
+      "pct_full": 93,
+      "status": "full",
+      "destination": "FRLEH",
+      "lat": 49.60615,
+      "lon": -0.22073833333333334,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-08 11:08:27.780174719 +0000 UTC"
+    },
+    {
+      "mmsi": 352007049,
+      "name": "MELICERTES",
+      "size_class": "Suezmax",
+      "length_m": 295,
+      "draught_m": 11.7,
+      "full_draught_m": 16.5,
+      "pct_full": 71,
+      "status": "unsure",
+      "destination": "FOR ORDERS",
+      "lat": 51.35295,
+      "lon": 3.2154049999999996,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-08 11:11:27.586549013 +0000 UTC"
+    },
+    {
+      "mmsi": 563298200,
+      "name": "IDD AL SHARGI",
+      "size_class": "Suezmax",
+      "length_m": 299,
+      "draught_m": 9.4,
+      "full_draught_m": 16.5,
+      "pct_full": 57,
+      "status": "empty",
+      "destination": "GBPTL",
+      "lat": 51.431925,
+      "lon": 0.7017466666666666,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-08 11:04:50.875678103 +0000 UTC"
+    },
+    {
+      "mmsi": 563087400,
+      "name": "SPETSES LADY",
+      "size_class": "Aframax",
+      "length_m": 237,
+      "draught_m": 8.4,
+      "full_draught_m": 14.5,
+      "pct_full": 58,
+      "status": "empty",
+      "destination": "EGPSD",
+      "lat": 50.43084833333333,
+      "lon": -0.24022333333333332,
+      "speed_kn": 12.4,
+      "last_seen_utc": "2026-12-08 11:04:27.760611084 +0000 UTC"
+    }
+  ]
+}
