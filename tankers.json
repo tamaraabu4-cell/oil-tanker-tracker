@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-09T07:55:03+00:00",
+  "updated_utc": "2026-12-09T23:41:59+00:00",
   "area": "English Channel & southern North Sea",
   "boxes": [
     [
@@ -30,49 +30,49 @@
   },
   "ships": [
     {
-      "mmsi": 228464700,
-      "name": "BARZAN",
+      "mmsi": 219315000,
+      "name": "EFFIE MAERSK",
       "size_class": "Suezmax",
-      "length_m": 299,
-      "draught_m": 11.3,
-      "full_draught_m": 16.5,
-      "pct_full": 68,
-      "status": "unsure",
-      "destination": "FOR ORDERS",
-      "lat": 51.35288,
-      "lon": 3.2124283333333334,
-      "speed_kn": 0,
-      "last_seen_utc": "2026-12-09 07:48:22.743249191 +0000 UTC"
-    },
-    {
-      "mmsi": 636024973,
-      "name": "ARAGON",
-      "size_class": "Aframax",
-      "length_m": 228,
-      "draught_m": 12.7,
-      "full_draught_m": 14.5,
-      "pct_full": 88,
-      "status": "full",
-      "destination": "BEANR",
-      "lat": 51.2897,
-      "lon": 4.33791,
-      "speed_kn": 0,
-      "last_seen_utc": "2026-12-09 07:49:42.35395712 +0000 UTC"
-    },
-    {
-      "mmsi": 352007049,
-      "name": "MELICERTES",
-      "size_class": "Suezmax",
-      "length_m": 295,
-      "draught_m": 9.7,
+      "length_m": 273,
+      "draught_m": 9.8,
       "full_draught_m": 16.5,
       "pct_full": 59,
       "status": "empty",
-      "destination": "FOR ORDERS",
-      "lat": 51.376189999999994,
-      "lon": 3.1716816666666667,
-      "speed_kn": 9,
-      "last_seen_utc": "2026-12-09 07:49:13.264454244 +0000 UTC"
+      "destination": "NLRTM D 84",
+      "lat": 51.927310000000006,
+      "lon": 4.206293333333333,
+      "speed_kn": 0.1,
+      "last_seen_utc": "2026-12-09 23:37:35.083940652 +0000 UTC"
+    },
+    {
+      "mmsi": 311046300,
+      "name": "FORTALEZA KNUTSEN",
+      "size_class": "Aframax",
+      "length_m": 247,
+      "draught_m": 11.3,
+      "full_draught_m": 14.5,
+      "pct_full": 78,
+      "status": "unsure",
+      "destination": "NLRTM",
+      "lat": 52.00541333333333,
+      "lon": 3.9825250000000003,
+      "speed_kn": 12.6,
+      "last_seen_utc": "2026-12-09 23:37:59.032910799 +0000 UTC"
+    },
+    {
+      "mmsi": 538008913,
+      "name": "NISSOS SIFNOS",
+      "size_class": "Suezmax",
+      "length_m": 274,
+      "draught_m": 14.9,
+      "full_draught_m": 16.5,
+      "pct_full": 90,
+      "status": "full",
+      "destination": "FRLEH",
+      "lat": 49.59791499999999,
+      "lon": -0.18697,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-09 23:40:13.117481339 +0000 UTC"
     }
   ]
 }
