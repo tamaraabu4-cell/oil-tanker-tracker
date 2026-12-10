@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-09T23:41:59+00:00",
+  "updated_utc": "2026-12-10T14:46:38+00:00",
   "area": "English Channel & southern North Sea",
   "boxes": [
     [
@@ -24,40 +24,40 @@
     ]
   ],
   "counts": {
-    "full": 1,
+    "full": 3,
     "empty": 1,
-    "unsure": 1
+    "unsure": 2
   },
   "ships": [
     {
-      "mmsi": 219315000,
-      "name": "EFFIE MAERSK",
-      "size_class": "Suezmax",
-      "length_m": 273,
-      "draught_m": 9.8,
-      "full_draught_m": 16.5,
-      "pct_full": 59,
-      "status": "empty",
-      "destination": "NLRTM D 84",
-      "lat": 51.927310000000006,
-      "lon": 4.206293333333333,
-      "speed_kn": 0.1,
-      "last_seen_utc": "2026-12-09 23:37:35.083940652 +0000 UTC"
+      "mmsi": 219773000,
+      "name": "TORM HEDWIG",
+      "size_class": "Aframax",
+      "length_m": 249,
+      "draught_m": 14.1,
+      "full_draught_m": 14.5,
+      "pct_full": 97,
+      "status": "full",
+      "destination": "NLRTM",
+      "lat": 51.91701333333333,
+      "lon": 4.215504999999999,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-10 14:44:41.96489835 +0000 UTC"
     },
     {
-      "mmsi": 311046300,
-      "name": "FORTALEZA KNUTSEN",
+      "mmsi": 538012682,
+      "name": "HELLAS UTOPIA",
       "size_class": "Aframax",
-      "length_m": 247,
-      "draught_m": 11.3,
+      "length_m": 250,
+      "draught_m": 14.3,
       "full_draught_m": 14.5,
-      "pct_full": 78,
-      "status": "unsure",
-      "destination": "NLRTM",
-      "lat": 52.00541333333333,
-      "lon": 3.9825250000000003,
-      "speed_kn": 12.6,
-      "last_seen_utc": "2026-12-09 23:37:59.032910799 +0000 UTC"
+      "pct_full": 99,
+      "status": "full",
+      "destination": "GBCAN",
+      "lat": 51.930365,
+      "lon": 1.7031616666666667,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-10 14:40:36.726014742 +0000 UTC"
     },
     {
       "mmsi": 538008913,
@@ -69,10 +69,55 @@
       "pct_full": 90,
       "status": "full",
       "destination": "FRLEH",
-      "lat": 49.59791499999999,
-      "lon": -0.18697,
+      "lat": 49.596365,
+      "lon": -0.18855999999999998,
+      "speed_kn": 0.2,
+      "last_seen_utc": "2026-12-10 14:46:13.085946991 +0000 UTC"
+    },
+    {
+      "mmsi": 636020999,
+      "name": "A LEOPARD",
+      "size_class": "Aframax",
+      "length_m": 250,
+      "draught_m": 8.5,
+      "full_draught_m": 14.5,
+      "pct_full": 59,
+      "status": "empty",
+      "destination": "FRLEH",
+      "lat": 49.471239999999995,
+      "lon": 0.16718666666666668,
       "speed_kn": 0,
-      "last_seen_utc": "2026-12-09 23:40:13.117481339 +0000 UTC"
+      "last_seen_utc": "2026-12-10 14:45:49.006733026 +0000 UTC"
+    },
+    {
+      "mmsi": 311046300,
+      "name": "FORTALEZA KNUTSEN",
+      "size_class": "Aframax",
+      "length_m": 247,
+      "draught_m": 11.3,
+      "full_draught_m": 14.5,
+      "pct_full": 78,
+      "status": "unsure",
+      "destination": "NLRTM",
+      "lat": 51.95270333333334,
+      "lon": 4.130848333333334,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-10 14:42:51.143065967 +0000 UTC"
+    },
+    {
+      "mmsi": 209356000,
+      "name": "BORIS DAVYDOV",
+      "size_class": "Suezmax",
+      "length_m": 299,
+      "draught_m": 10.6,
+      "full_draught_m": 16.5,
+      "pct_full": 64,
+      "status": "unsure",
+      "destination": "FOR ORDERS",
+      "lat": 50.256679999999996,
+      "lon": -0.5488266666666667,
+      "speed_kn": 17.3,
+      "last_seen_utc": "2026-12-10 14:44:30.211542615 +0000 UTC"
     }
   ]
 }
