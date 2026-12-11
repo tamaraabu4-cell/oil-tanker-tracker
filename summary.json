@@ -481,5 +481,12 @@
   "full": 3,
   "empty": 1,
   "unsure": 2
+ },
+ {
+  "time_utc": "2026-12-11T07:51:00+00:00",
+  "area": "English Channel & southern North Sea",
+  "full": 3,
+  "empty": 2,
+  "unsure": 2
  }
 ]
