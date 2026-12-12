@@ -1,0 +1,213 @@
+{
+  "updated_utc": "2026-12-12T01:49:47+00:00",
+  "area": "English Channel & southern North Sea",
+  "boxes": [
+    [
+      [
+        49.0,
+        -6.0
+      ],
+      [
+        51.5,
+        2.0
+      ]
+    ],
+    [
+      [
+        51.0,
+        1.5
+      ],
+      [
+        53.5,
+        5.0
+      ]
+    ]
+  ],
+  "counts": {
+    "full": 7,
+    "empty": 3,
+    "unsure": 2
+  },
+  "ships": [
+    {
+      "mmsi": 538006216,
+      "name": "DUBAI GOLD",
+      "size_class": "Aframax",
+      "length_m": 228,
+      "draught_m": 8,
+      "full_draught_m": 14.5,
+      "pct_full": 55,
+      "status": "empty",
+      "destination": "NLRTM",
+      "lat": 51.917885,
+      "lon": 4.210253333333333,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-12 01:42:01.247744689 +0000 UTC"
+    },
+    {
+      "mmsi": 538009474,
+      "name": "HTM CHAMPION",
+      "size_class": "Aframax",
+      "length_m": 228,
+      "draught_m": 14.2,
+      "full_draught_m": 14.5,
+      "pct_full": 98,
+      "status": "full",
+      "destination": "SNDKR",
+      "lat": 51.975350000000006,
+      "lon": 3.9908066666666664,
+      "speed_kn": 0.1,
+      "last_seen_utc": "2026-12-12 01:41:56.866218054 +0000 UTC"
+    },
+    {
+      "mmsi": 219315000,
+      "name": "EFFIE MAERSK",
+      "size_class": "Suezmax",
+      "length_m": 273,
+      "draught_m": 9.8,
+      "full_draught_m": 16.5,
+      "pct_full": 59,
+      "status": "empty",
+      "destination": "NLRTM D 84",
+      "lat": 51.927353333333336,
+      "lon": 4.20654,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-12 01:40:34.763707289 +0000 UTC"
+    },
+    {
+      "mmsi": 538012682,
+      "name": "HELLAS UTOPIA",
+      "size_class": "Aframax",
+      "length_m": 250,
+      "draught_m": 14.3,
+      "full_draught_m": 14.5,
+      "pct_full": 99,
+      "status": "full",
+      "destination": "GBCAN",
+      "lat": 51.925525,
+      "lon": 1.7018666666666666,
+      "speed_kn": 0.4,
+      "last_seen_utc": "2026-12-12 01:43:43.848770701 +0000 UTC"
+    },
+    {
+      "mmsi": 636024336,
+      "name": "BAM BAM",
+      "size_class": "Aframax",
+      "length_m": 228,
+      "draught_m": 13.1,
+      "full_draught_m": 14.5,
+      "pct_full": 90,
+      "status": "full",
+      "destination": "FRLEH",
+      "lat": 49.608333333333334,
+      "lon": -0.21931,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-12 01:45:27.413074321 +0000 UTC"
+    },
+    {
+      "mmsi": 636017134,
+      "name": "CHRYSALIS",
+      "size_class": "Aframax",
+      "length_m": 249,
+      "draught_m": 8,
+      "full_draught_m": 14.5,
+      "pct_full": 55,
+      "status": "empty",
+      "destination": "SOUTHFALL HEAD OPL",
+      "lat": 50.40606666666667,
+      "lon": 0.3868316666666667,
+      "speed_kn": 11.6,
+      "last_seen_utc": "2026-12-12 01:42:49.108737526 +0000 UTC"
+    },
+    {
+      "mmsi": 219773000,
+      "name": "TORM HEDWIG",
+      "size_class": "Aframax",
+      "length_m": 249,
+      "draught_m": 14.1,
+      "full_draught_m": 14.5,
+      "pct_full": 97,
+      "status": "full",
+      "destination": "NLRTM",
+      "lat": 51.91696833333333,
+      "lon": 4.215515,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-12 01:41:41.966132424 +0000 UTC"
+    },
+    {
+      "mmsi": 311046300,
+      "name": "FORTALEZA KNUTSEN",
+      "size_class": "Aframax",
+      "length_m": 247,
+      "draught_m": 9.1,
+      "full_draught_m": 14.5,
+      "pct_full": 63,
+      "status": "unsure",
+      "destination": "SHEVENINGEN",
+      "lat": 52.19426333333333,
+      "lon": 4.249561666666667,
+      "speed_kn": 0.4,
+      "last_seen_utc": "2026-12-12 01:47:14.832677444 +0000 UTC"
+    },
+    {
+      "mmsi": 636023559,
+      "name": "HLAITAN",
+      "size_class": "Suezmax",
+      "length_m": 299,
+      "draught_m": 11.4,
+      "full_draught_m": 16.5,
+      "pct_full": 69,
+      "status": "unsure",
+      "destination": "NLRTM",
+      "lat": 51.97126333333333,
+      "lon": 4.07643,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-12 01:46:50.240820067 +0000 UTC"
+    },
+    {
+      "mmsi": 241771000,
+      "name": "PACIFIC",
+      "size_class": "Suezmax",
+      "length_m": 274,
+      "draught_m": 16.5,
+      "full_draught_m": 16.5,
+      "pct_full": 100,
+      "status": "full",
+      "destination": "NLRTM",
+      "lat": 51.94106,
+      "lon": 4.161041666666667,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-12 01:46:58.239116837 +0000 UTC"
+    },
+    {
+      "mmsi": 419002085,
+      "name": "CAVALRY",
+      "size_class": "Suezmax",
+      "length_m": 274,
+      "draught_m": 15.6,
+      "full_draught_m": 16.5,
+      "pct_full": 95,
+      "status": "full",
+      "destination": "SEBRO",
+      "lat": 51.061143333333334,
+      "lon": 1.611715,
+      "speed_kn": 13.8,
+      "last_seen_utc": "2026-12-12 01:48:15.548606502 +0000 UTC"
+    },
+    {
+      "mmsi": 538012762,
+      "name": "EXPEDITION",
+      "size_class": "Aframax",
+      "length_m": 250,
+      "draught_m": 13.5,
+      "full_draught_m": 14.5,
+      "pct_full": 93,
+      "status": "full",
+      "destination": "FRLEH",
+      "lat": 49.46989666666666,
+      "lon": 0.131545,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-12 01:45:01.008864894 +0000 UTC"
+    }
+  ]
+}
