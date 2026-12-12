@@ -1,0 +1,153 @@
+{
+  "updated_utc": "2026-12-12T17:11:47+00:00",
+  "area": "English Channel & southern North Sea",
+  "boxes": [
+    [
+      [
+        49.0,
+        -6.0
+      ],
+      [
+        51.5,
+        2.0
+      ]
+    ],
+    [
+      [
+        51.0,
+        1.5
+      ],
+      [
+        53.5,
+        5.0
+      ]
+    ]
+  ],
+  "counts": {
+    "full": 4,
+    "empty": 1,
+    "unsure": 3
+  },
+  "ships": [
+    {
+      "mmsi": 311046300,
+      "name": "FORTALEZA KNUTSEN",
+      "size_class": "Aframax",
+      "length_m": 247,
+      "draught_m": 9.1,
+      "full_draught_m": 14.5,
+      "pct_full": 63,
+      "status": "unsure",
+      "destination": "BERYL SPM",
+      "lat": 52.104013333333334,
+      "lon": 3.9930766666666666,
+      "speed_kn": 9.7,
+      "last_seen_utc": "2026-12-12 17:08:37.340444689 +0000 UTC"
+    },
+    {
+      "mmsi": 538009248,
+      "name": "AIGEORGIS",
+      "size_class": "Aframax",
+      "length_m": 250,
+      "draught_m": 13,
+      "full_draught_m": 14.5,
+      "pct_full": 90,
+      "status": "full",
+      "destination": "FOR ORDERS",
+      "lat": 51.92122333333334,
+      "lon": 4.2019866666666665,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-12 17:04:32.659714557 +0000 UTC"
+    },
+    {
+      "mmsi": 205104000,
+      "name": "FLANDERS PIONEER",
+      "size_class": "Aframax",
+      "length_m": 230,
+      "draught_m": 9.2,
+      "full_draught_m": 14.5,
+      "pct_full": 63,
+      "status": "unsure",
+      "destination": "USHOU",
+      "lat": 50.87117666666666,
+      "lon": 1.12399,
+      "speed_kn": 14,
+      "last_seen_utc": "2026-12-12 17:09:35.995949488 +0000 UTC"
+    },
+    {
+      "mmsi": 636024336,
+      "name": "BAM BAM",
+      "size_class": "Aframax",
+      "length_m": 228,
+      "draught_m": 13.1,
+      "full_draught_m": 14.5,
+      "pct_full": 90,
+      "status": "full",
+      "destination": "FRLEH",
+      "lat": 49.606995,
+      "lon": -0.219135,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-12 17:06:27.781173359 +0000 UTC"
+    },
+    {
+      "mmsi": 538012762,
+      "name": "EXPEDITION",
+      "size_class": "Aframax",
+      "length_m": 250,
+      "draught_m": 13.5,
+      "full_draught_m": 14.5,
+      "pct_full": 93,
+      "status": "full",
+      "destination": "FRLEH",
+      "lat": 49.58924833333333,
+      "lon": -0.26053666666666664,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-12 17:04:41.303278763 +0000 UTC"
+    },
+    {
+      "mmsi": 241730000,
+      "name": "SEA URCHIN",
+      "size_class": "Aframax",
+      "length_m": 250,
+      "draught_m": 9,
+      "full_draught_m": 14.5,
+      "pct_full": 62,
+      "status": "unsure",
+      "destination": "FLUSHING NL",
+      "lat": 51.43360166666666,
+      "lon": 3.5848483333333334,
+      "speed_kn": 8.1,
+      "last_seen_utc": "2026-12-12 17:04:55.563085802 +0000 UTC"
+    },
+    {
+      "mmsi": 563184500,
+      "name": "PROTEUS ELSIE",
+      "size_class": "Aframax",
+      "length_m": 250,
+      "draught_m": 14.2,
+      "full_draught_m": 14.5,
+      "pct_full": 98,
+      "status": "full",
+      "destination": "NLRTM",
+      "lat": 51.96769166666666,
+      "lon": 4.07393,
+      "speed_kn": 0.1,
+      "last_seen_utc": "2026-12-12 17:05:19.512293872 +0000 UTC"
+    },
+    {
+      "mmsi": 636023860,
+      "name": "REX TILLERSON",
+      "size_class": "Suezmax",
+      "length_m": 299,
+      "draught_m": 9.2,
+      "full_draught_m": 16.5,
+      "pct_full": 56,
+      "status": "empty",
+      "destination": "USMSY",
+      "lat": 50.49301333333334,
+      "lon": 0.014333333333333333,
+      "speed_kn": 13.5,
+      "last_seen_utc": "2026-12-12 17:08:31.479621051 +0000 UTC"
+    }
+  ]
+}
