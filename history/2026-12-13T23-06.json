@@ -1,0 +1,153 @@
+{
+  "updated_utc": "2026-12-13T23:06:56+00:00",
+  "area": "English Channel & southern North Sea",
+  "boxes": [
+    [
+      [
+        49.0,
+        -6.0
+      ],
+      [
+        51.5,
+        2.0
+      ]
+    ],
+    [
+      [
+        51.0,
+        1.5
+      ],
+      [
+        53.5,
+        5.0
+      ]
+    ]
+  ],
+  "counts": {
+    "full": 3,
+    "empty": 1,
+    "unsure": 4
+  },
+  "ships": [
+    {
+      "mmsi": 311000765,
+      "name": "SWORD",
+      "size_class": "Aframax",
+      "length_m": 228,
+      "draught_m": 13.5,
+      "full_draught_m": 14.5,
+      "pct_full": 93,
+      "status": "full",
+      "destination": "NLRTM",
+      "lat": 51.92124,
+      "lon": 4.201703333333334,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-13 22:58:15.433632855 +0000 UTC"
+    },
+    {
+      "mmsi": 352006279,
+      "name": "LUCENT PATHFINDER",
+      "size_class": "Aframax",
+      "length_m": 230,
+      "draught_m": 11.3,
+      "full_draught_m": 14.5,
+      "pct_full": 78,
+      "status": "unsure",
+      "destination": "NLTNZ",
+      "lat": 50.38679333333334,
+      "lon": 0.5314633333333333,
+      "speed_kn": 13.8,
+      "last_seen_utc": "2026-12-13 23:05:03.663742506 +0000 UTC"
+    },
+    {
+      "mmsi": 256376000,
+      "name": "HLS CARTAGENA",
+      "size_class": "Suezmax",
+      "length_m": 295,
+      "draught_m": 11.3,
+      "full_draught_m": 16.5,
+      "pct_full": 68,
+      "status": "unsure",
+      "destination": "USCMU",
+      "lat": 51.48109,
+      "lon": 0.948055,
+      "speed_kn": 12.7,
+      "last_seen_utc": "2026-12-13 23:05:01.24889612 +0000 UTC"
+    },
+    {
+      "mmsi": 538012479,
+      "name": "ATHINAGORAS",
+      "size_class": "Aframax",
+      "length_m": 250,
+      "draught_m": 10.3,
+      "full_draught_m": 14.5,
+      "pct_full": 71,
+      "status": "unsure",
+      "destination": "BEANR",
+      "lat": 51.32361166666667,
+      "lon": 4.319125,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-13 23:05:20.308207397 +0000 UTC"
+    },
+    {
+      "mmsi": 563184500,
+      "name": "PROTEUS ELSIE",
+      "size_class": "Aframax",
+      "length_m": 250,
+      "draught_m": 9.3,
+      "full_draught_m": 14.5,
+      "pct_full": 64,
+      "status": "unsure",
+      "destination": "USA",
+      "lat": 51.96232666666666,
+      "lon": 4.083723333333333,
+      "speed_kn": 5.4,
+      "last_seen_utc": "2026-12-13 23:02:31.537321658 +0000 UTC"
+    },
+    {
+      "mmsi": 636019392,
+      "name": "TIGERLILY",
+      "size_class": "Aframax",
+      "length_m": 237,
+      "draught_m": 8.5,
+      "full_draught_m": 14.5,
+      "pct_full": 59,
+      "status": "empty",
+      "destination": "OPL TALLINN",
+      "lat": 51.51654166666666,
+      "lon": 1.7238483333333332,
+      "speed_kn": 0.1,
+      "last_seen_utc": "2026-12-13 22:59:09.522331587 +0000 UTC"
+    },
+    {
+      "mmsi": 373594000,
+      "name": "SEA STAR",
+      "size_class": "Aframax",
+      "length_m": 249,
+      "draught_m": 13.1,
+      "full_draught_m": 14.5,
+      "pct_full": 90,
+      "status": "full",
+      "destination": "NLAMS",
+      "lat": 52.41357166666667,
+      "lon": 4.750866666666667,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-13 22:57:28.341424131 +0000 UTC"
+    },
+    {
+      "mmsi": 538009474,
+      "name": "HTM CHAMPION",
+      "size_class": "Aframax",
+      "length_m": 228,
+      "draught_m": 14.2,
+      "full_draught_m": 14.5,
+      "pct_full": 98,
+      "status": "full",
+      "destination": "SNDKR",
+      "lat": 51.191415,
+      "lon": 1.7097433333333332,
+      "speed_kn": 14.1,
+      "last_seen_utc": "2026-12-13 23:06:19.318368445 +0000 UTC"
+    }
+  ]
+}
