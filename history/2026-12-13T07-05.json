@@ -1,0 +1,108 @@
+{
+  "updated_utc": "2026-12-13T07:05:22+00:00",
+  "area": "English Channel & southern North Sea",
+  "boxes": [
+    [
+      [
+        49.0,
+        -6.0
+      ],
+      [
+        51.5,
+        2.0
+      ]
+    ],
+    [
+      [
+        51.0,
+        1.5
+      ],
+      [
+        53.5,
+        5.0
+      ]
+    ]
+  ],
+  "counts": {
+    "full": 2,
+    "empty": 2,
+    "unsure": 1
+  },
+  "ships": [
+    {
+      "mmsi": 538008771,
+      "name": "BALEEN",
+      "size_class": "Aframax",
+      "length_m": 228,
+      "draught_m": 10,
+      "full_draught_m": 14.5,
+      "pct_full": 69,
+      "status": "unsure",
+      "destination": "NLAMS",
+      "lat": 52.41335166666667,
+      "lon": 4.748151666666667,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-13 07:01:46.783949816 +0000 UTC"
+    },
+    {
+      "mmsi": 565949000,
+      "name": "EAGLE KUANTAN",
+      "size_class": "Aframax",
+      "length_m": 244,
+      "draught_m": 13.1,
+      "full_draught_m": 14.5,
+      "pct_full": 90,
+      "status": "full",
+      "destination": "FRLEH",
+      "lat": 49.61882,
+      "lon": -0.2537,
+      "speed_kn": 0.2,
+      "last_seen_utc": "2026-12-13 06:59:30.764868878 +0000 UTC"
+    },
+    {
+      "mmsi": 241771000,
+      "name": "PACIFIC",
+      "size_class": "Suezmax",
+      "length_m": 274,
+      "draught_m": 9.5,
+      "full_draught_m": 16.5,
+      "pct_full": 58,
+      "status": "empty",
+      "destination": "NLRTM",
+      "lat": 51.92743666666667,
+      "lon": 4.206636666666666,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-13 06:56:41.724093982 +0000 UTC"
+    },
+    {
+      "mmsi": 249694000,
+      "name": "SEACALM",
+      "size_class": "Aframax",
+      "length_m": 237,
+      "draught_m": 8.3,
+      "full_draught_m": 14.5,
+      "pct_full": 57,
+      "status": "empty",
+      "destination": "NLRTM",
+      "lat": 51.96858833333333,
+      "lon": 4.069675,
+      "speed_kn": 0.1,
+      "last_seen_utc": "2026-12-13 07:02:09.00971997 +0000 UTC"
+    },
+    {
+      "mmsi": 538009055,
+      "name": "SEAGUARDIAN",
+      "size_class": "Aframax",
+      "length_m": 237,
+      "draught_m": 14.4,
+      "full_draught_m": 14.5,
+      "pct_full": 99,
+      "status": "full",
+      "destination": "GBFAW",
+      "lat": 50.837208333333336,
+      "lon": -1.3261366666666667,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-13 07:04:23.865852785 +0000 UTC"
+    }
+  ]
+}
