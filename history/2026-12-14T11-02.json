@@ -1,0 +1,153 @@
+{
+  "updated_utc": "2026-12-14T11:02:27+00:00",
+  "area": "English Channel & southern North Sea",
+  "boxes": [
+    [
+      [
+        49.0,
+        -6.0
+      ],
+      [
+        51.5,
+        2.0
+      ]
+    ],
+    [
+      [
+        51.0,
+        1.5
+      ],
+      [
+        53.5,
+        5.0
+      ]
+    ]
+  ],
+  "counts": {
+    "full": 6,
+    "empty": 1,
+    "unsure": 1
+  },
+  "ships": [
+    {
+      "mmsi": 636023559,
+      "name": "HLAITAN",
+      "size_class": "Suezmax",
+      "length_m": 299,
+      "draught_m": 9.4,
+      "full_draught_m": 16.5,
+      "pct_full": 57,
+      "status": "empty",
+      "destination": "FOR ORDERS",
+      "lat": 52.01546833333334,
+      "lon": 3.472443333333333,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-14 10:57:19.240322627 +0000 UTC"
+    },
+    {
+      "mmsi": 240565000,
+      "name": "PROPONTIS",
+      "size_class": "Aframax",
+      "length_m": 249,
+      "draught_m": 13.9,
+      "full_draught_m": 14.5,
+      "pct_full": 96,
+      "status": "full",
+      "destination": "GBFAW",
+      "lat": 50.837225,
+      "lon": -1.3261233333333335,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-14 10:59:14.613835721 +0000 UTC"
+    },
+    {
+      "mmsi": 636024336,
+      "name": "BAM BAM",
+      "size_class": "Aframax",
+      "length_m": 228,
+      "draught_m": 13.1,
+      "full_draught_m": 14.5,
+      "pct_full": 90,
+      "status": "full",
+      "destination": "FRLEH",
+      "lat": 49.60798833333333,
+      "lon": -0.21268,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-14 10:54:27.420193598 +0000 UTC"
+    },
+    {
+      "mmsi": 563184500,
+      "name": "PROTEUS ELSIE",
+      "size_class": "Aframax",
+      "length_m": 250,
+      "draught_m": 9.3,
+      "full_draught_m": 14.5,
+      "pct_full": 64,
+      "status": "unsure",
+      "destination": "FOR ORDERS",
+      "lat": 50.92018333333333,
+      "lon": 1.1975916666666668,
+      "speed_kn": 12.7,
+      "last_seen_utc": "2026-12-14 10:59:44.211392416 +0000 UTC"
+    },
+    {
+      "mmsi": 311000765,
+      "name": "SWORD",
+      "size_class": "Aframax",
+      "length_m": 228,
+      "draught_m": 13.5,
+      "full_draught_m": 14.5,
+      "pct_full": 93,
+      "status": "full",
+      "destination": "NLRTM",
+      "lat": 51.92125333333333,
+      "lon": 4.201721666666667,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-14 10:52:20.819820745 +0000 UTC"
+    },
+    {
+      "mmsi": 636019055,
+      "name": "AMEINON",
+      "size_class": "Aframax",
+      "length_m": 250,
+      "draught_m": 14.3,
+      "full_draught_m": 14.5,
+      "pct_full": 99,
+      "status": "full",
+      "destination": "EGPSD",
+      "lat": 49.326593333333335,
+      "lon": -4.710848333333333,
+      "speed_kn": 11.4,
+      "last_seen_utc": "2026-12-14 11:01:02.335021193 +0000 UTC"
+    },
+    {
+      "mmsi": 241368000,
+      "name": "SEA TOPAZ",
+      "size_class": "Suezmax",
+      "length_m": 270,
+      "draught_m": 16.3,
+      "full_draught_m": 16.5,
+      "pct_full": 99,
+      "status": "full",
+      "destination": "FRLEH",
+      "lat": 49.76425666666667,
+      "lon": -0.14330333333333334,
+      "speed_kn": 1.8,
+      "last_seen_utc": "2026-12-14 10:52:23.24630495 +0000 UTC"
+    },
+    {
+      "mmsi": 209508000,
+      "name": "YURIY KUCHIEV",
+      "size_class": "Aframax",
+      "length_m": 229,
+      "draught_m": 12.2,
+      "full_draught_m": 14.5,
+      "pct_full": 84,
+      "status": "full",
+      "destination": "UNKNOWN",
+      "lat": 51.91817666666667,
+      "lon": 4.2113483333333335,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-14 10:58:06.626176802 +0000 UTC"
+    }
+  ]
+}
