@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-15T08:56:41+00:00",
+  "updated_utc": "2026-12-16T04:35:34+00:00",
   "area": "English Channel & southern North Sea",
   "boxes": [
     [
@@ -24,70 +24,85 @@
     ]
   ],
   "counts": {
-    "full": 4,
-    "empty": 0,
+    "full": 3,
+    "empty": 1,
     "unsure": 2
   },
   "ships": [
     {
-      "mmsi": 240565000,
-      "name": "PROPONTIS",
+      "mmsi": 311000277,
+      "name": "ESTRELLA",
+      "size_class": "Aframax",
+      "length_m": 229,
+      "draught_m": 14.6,
+      "full_draught_m": 14.5,
+      "pct_full": 100,
+      "status": "full",
+      "destination": "FRLEH",
+      "lat": 50.492713333333334,
+      "lon": 0.14558666666666667,
+      "speed_kn": 9.8,
+      "last_seen_utc": "2026-12-16 04:29:28.642196177 +0000 UTC"
+    },
+    {
+      "mmsi": 636021146,
+      "name": "STARWAY",
+      "size_class": "Suezmax",
+      "length_m": 274,
+      "draught_m": 10,
+      "full_draught_m": 16.5,
+      "pct_full": 61,
+      "status": "unsure",
+      "destination": "NLRTM",
+      "lat": 51.91782,
+      "lon": 4.210301666666667,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-16 04:29:43.738470019 +0000 UTC"
+    },
+    {
+      "mmsi": 219490000,
+      "name": "TORM EMILIE",
+      "size_class": "Aframax",
+      "length_m": 228,
+      "draught_m": 8,
+      "full_draught_m": 14.5,
+      "pct_full": 55,
+      "status": "empty",
+      "destination": "ITMLZ",
+      "lat": 50.54851833333333,
+      "lon": 0.18254166666666669,
+      "speed_kn": 11,
+      "last_seen_utc": "2026-12-16 04:28:43.578747358 +0000 UTC"
+    },
+    {
+      "mmsi": 241368000,
+      "name": "SEA TOPAZ",
+      "size_class": "Suezmax",
+      "length_m": 270,
+      "draught_m": 16.3,
+      "full_draught_m": 16.5,
+      "pct_full": 99,
+      "status": "full",
+      "destination": "FRLEH",
+      "lat": 49.61510666666666,
+      "lon": -0.239515,
+      "speed_kn": 0.1,
+      "last_seen_utc": "2026-12-16 04:31:38.846213949 +0000 UTC"
+    },
+    {
+      "mmsi": 538011354,
+      "name": "MH HIGHLANDER",
       "size_class": "Aframax",
       "length_m": 249,
-      "draught_m": 11.5,
+      "draught_m": 11.4,
       "full_draught_m": 14.5,
       "pct_full": 79,
       "status": "unsure",
-      "destination": "GBFAW",
-      "lat": 50.83721666666667,
-      "lon": -1.32611,
+      "destination": "NLRTM",
+      "lat": 51.9212,
+      "lon": 4.201945,
       "speed_kn": 0,
-      "last_seen_utc": "2026-12-15 08:53:21.252584416 +0000 UTC"
-    },
-    {
-      "mmsi": 565949000,
-      "name": "EAGLE KUANTAN",
-      "size_class": "Aframax",
-      "length_m": 244,
-      "draught_m": 13.1,
-      "full_draught_m": 14.5,
-      "pct_full": 90,
-      "status": "full",
-      "destination": "FRLEH",
-      "lat": 49.622370000000004,
-      "lon": -0.25728666666666666,
-      "speed_kn": 0.1,
-      "last_seen_utc": "2026-12-15 08:53:40.153268063 +0000 UTC"
-    },
-    {
-      "mmsi": 209508000,
-      "name": "YURIY KUCHIEV",
-      "size_class": "Aframax",
-      "length_m": 229,
-      "draught_m": 12.2,
-      "full_draught_m": 14.5,
-      "pct_full": 84,
-      "status": "full",
-      "destination": "UNKNOWN",
-      "lat": 51.91818,
-      "lon": 4.211333333333333,
-      "speed_kn": 0,
-      "last_seen_utc": "2026-12-15 08:52:06.74361175 +0000 UTC"
-    },
-    {
-      "mmsi": 538008816,
-      "name": "FLEX ARTEMIS",
-      "size_class": "Suezmax",
-      "length_m": 295,
-      "draught_m": 11.6,
-      "full_draught_m": 16.5,
-      "pct_full": 70,
-      "status": "unsure",
-      "destination": "FOR ORDERS",
-      "lat": 50.44933833333334,
-      "lon": 0.8822716666666667,
-      "speed_kn": 15.4,
-      "last_seen_utc": "2026-12-15 08:53:39.97603905 +0000 UTC"
+      "last_seen_utc": "2026-12-16 04:29:45.516273903 +0000 UTC"
     },
     {
       "mmsi": 219312000,
@@ -99,25 +114,10 @@
       "pct_full": 96,
       "status": "full",
       "destination": "NLRTM",
-      "lat": 50.21272666666667,
-      "lon": -0.6107066666666667,
-      "speed_kn": 12.7,
-      "last_seen_utc": "2026-12-15 08:55:33.420567061 +0000 UTC"
-    },
-    {
-      "mmsi": 273125420,
-      "name": "REGLAMENT",
-      "size_class": "Aframax",
-      "length_m": 244,
-      "draught_m": 14.9,
-      "full_draught_m": 14.5,
-      "pct_full": 100,
-      "status": "full",
-      "destination": "SINGAPORE",
-      "lat": 50.52569833333334,
-      "lon": 0.14285333333333333,
-      "speed_kn": 7.7,
-      "last_seen_utc": "2026-12-15 08:56:23.172760338 +0000 UTC"
+      "lat": 51.968489999999996,
+      "lon": 4.069613333333333,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-16 04:30:15.48668657 +0000 UTC"
     }
   ]
 }

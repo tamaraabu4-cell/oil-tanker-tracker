@@ -1,0 +1,123 @@
+{
+  "updated_utc": "2026-12-16T04:35:34+00:00",
+  "area": "English Channel & southern North Sea",
+  "boxes": [
+    [
+      [
+        49.0,
+        -6.0
+      ],
+      [
+        51.5,
+        2.0
+      ]
+    ],
+    [
+      [
+        51.0,
+        1.5
+      ],
+      [
+        53.5,
+        5.0
+      ]
+    ]
+  ],
+  "counts": {
+    "full": 3,
+    "empty": 1,
+    "unsure": 2
+  },
+  "ships": [
+    {
+      "mmsi": 311000277,
+      "name": "ESTRELLA",
+      "size_class": "Aframax",
+      "length_m": 229,
+      "draught_m": 14.6,
+      "full_draught_m": 14.5,
+      "pct_full": 100,
+      "status": "full",
+      "destination": "FRLEH",
+      "lat": 50.492713333333334,
+      "lon": 0.14558666666666667,
+      "speed_kn": 9.8,
+      "last_seen_utc": "2026-12-16 04:29:28.642196177 +0000 UTC"
+    },
+    {
+      "mmsi": 636021146,
+      "name": "STARWAY",
+      "size_class": "Suezmax",
+      "length_m": 274,
+      "draught_m": 10,
+      "full_draught_m": 16.5,
+      "pct_full": 61,
+      "status": "unsure",
+      "destination": "NLRTM",
+      "lat": 51.91782,
+      "lon": 4.210301666666667,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-16 04:29:43.738470019 +0000 UTC"
+    },
+    {
+      "mmsi": 219490000,
+      "name": "TORM EMILIE",
+      "size_class": "Aframax",
+      "length_m": 228,
+      "draught_m": 8,
+      "full_draught_m": 14.5,
+      "pct_full": 55,
+      "status": "empty",
+      "destination": "ITMLZ",
+      "lat": 50.54851833333333,
+      "lon": 0.18254166666666669,
+      "speed_kn": 11,
+      "last_seen_utc": "2026-12-16 04:28:43.578747358 +0000 UTC"
+    },
+    {
+      "mmsi": 241368000,
+      "name": "SEA TOPAZ",
+      "size_class": "Suezmax",
+      "length_m": 270,
+      "draught_m": 16.3,
+      "full_draught_m": 16.5,
+      "pct_full": 99,
+      "status": "full",
+      "destination": "FRLEH",
+      "lat": 49.61510666666666,
+      "lon": -0.239515,
+      "speed_kn": 0.1,
+      "last_seen_utc": "2026-12-16 04:31:38.846213949 +0000 UTC"
+    },
+    {
+      "mmsi": 538011354,
+      "name": "MH HIGHLANDER",
+      "size_class": "Aframax",
+      "length_m": 249,
+      "draught_m": 11.4,
+      "full_draught_m": 14.5,
+      "pct_full": 79,
+      "status": "unsure",
+      "destination": "NLRTM",
+      "lat": 51.9212,
+      "lon": 4.201945,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-16 04:29:45.516273903 +0000 UTC"
+    },
+    {
+      "mmsi": 219312000,
+      "name": "EVA MAERSK",
+      "size_class": "Suezmax",
+      "length_m": 274,
+      "draught_m": 15.9,
+      "full_draught_m": 16.5,
+      "pct_full": 96,
+      "status": "full",
+      "destination": "NLRTM",
+      "lat": 51.968489999999996,
+      "lon": 4.069613333333333,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-16 04:30:15.48668657 +0000 UTC"
+    }
+  ]
+}
