@@ -1,0 +1,138 @@
+{
+  "updated_utc": "2026-12-16T16:16:48+00:00",
+  "area": "English Channel & southern North Sea",
+  "boxes": [
+    [
+      [
+        49.0,
+        -6.0
+      ],
+      [
+        51.5,
+        2.0
+      ]
+    ],
+    [
+      [
+        51.0,
+        1.5
+      ],
+      [
+        53.5,
+        5.0
+      ]
+    ]
+  ],
+  "counts": {
+    "full": 3,
+    "empty": 1,
+    "unsure": 3
+  },
+  "ships": [
+    {
+      "mmsi": 538011516,
+      "name": "WORLD STAR",
+      "size_class": "Suezmax",
+      "length_m": 270,
+      "draught_m": 16.3,
+      "full_draught_m": 16.5,
+      "pct_full": 99,
+      "status": "full",
+      "destination": "NLRTM",
+      "lat": 51.955360000000006,
+      "lon": 4.1303383333333334,
+      "speed_kn": 1.5,
+      "last_seen_utc": "2026-12-16 16:10:51.220825675 +0000 UTC"
+    },
+    {
+      "mmsi": 353727000,
+      "name": "LILAC PROMENADE",
+      "size_class": "Aframax",
+      "length_m": 230,
+      "draught_m": 11,
+      "full_draught_m": 14.5,
+      "pct_full": 76,
+      "status": "unsure",
+      "destination": "FRLEH",
+      "lat": 49.47569333333333,
+      "lon": 0.20367166666666667,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-16 16:15:00.076037893 +0000 UTC"
+    },
+    {
+      "mmsi": 538011354,
+      "name": "MH HIGHLANDER",
+      "size_class": "Aframax",
+      "length_m": 249,
+      "draught_m": 8.6,
+      "full_draught_m": 14.5,
+      "pct_full": 59,
+      "status": "empty",
+      "destination": "GBHPT",
+      "lat": 52.007173333333334,
+      "lon": 3.9879683333333333,
+      "speed_kn": 11.6,
+      "last_seen_utc": "2026-12-16 16:14:53.519644236 +0000 UTC"
+    },
+    {
+      "mmsi": 477165800,
+      "name": "TIANSHAN",
+      "size_class": "Suezmax",
+      "length_m": 295,
+      "draught_m": 11.5,
+      "full_draught_m": 16.5,
+      "pct_full": 70,
+      "status": "unsure",
+      "destination": "FOR ORDERS",
+      "lat": 50.325255,
+      "lon": 0.027610000000000003,
+      "speed_kn": 12.4,
+      "last_seen_utc": "2026-12-16 16:14:12.497229557 +0000 UTC"
+    },
+    {
+      "mmsi": 636024336,
+      "name": "BAM BAM",
+      "size_class": "Aframax",
+      "length_m": 228,
+      "draught_m": 13.1,
+      "full_draught_m": 14.5,
+      "pct_full": 90,
+      "status": "full",
+      "destination": "FRLEH",
+      "lat": 49.46859,
+      "lon": 0.15373333333333333,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-16 16:10:31.274018975 +0000 UTC"
+    },
+    {
+      "mmsi": 314362000,
+      "name": "SEA PARROT",
+      "size_class": "Suezmax",
+      "length_m": 277,
+      "draught_m": 15,
+      "full_draught_m": 16.5,
+      "pct_full": 91,
+      "status": "full",
+      "destination": "FOR ORDERS",
+      "lat": 50.62791166666667,
+      "lon": 0.5797966666666666,
+      "speed_kn": 8.5,
+      "last_seen_utc": "2026-12-16 16:13:57.985614246 +0000 UTC"
+    },
+    {
+      "mmsi": 636025288,
+      "name": "ELANDRA KITE",
+      "size_class": "Aframax",
+      "length_m": 250,
+      "draught_m": 9.1,
+      "full_draught_m": 14.5,
+      "pct_full": 63,
+      "status": "unsure",
+      "destination": "BEANR",
+      "lat": 51.289721666666665,
+      "lon": 4.3378,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-16 16:16:20.143757747 +0000 UTC"
+    }
+  ]
+}
