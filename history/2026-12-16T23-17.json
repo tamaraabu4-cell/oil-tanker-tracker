@@ -1,0 +1,123 @@
+{
+  "updated_utc": "2026-12-16T23:17:59+00:00",
+  "area": "English Channel & southern North Sea",
+  "boxes": [
+    [
+      [
+        49.0,
+        -6.0
+      ],
+      [
+        51.5,
+        2.0
+      ]
+    ],
+    [
+      [
+        51.0,
+        1.5
+      ],
+      [
+        53.5,
+        5.0
+      ]
+    ]
+  ],
+  "counts": {
+    "full": 3,
+    "empty": 1,
+    "unsure": 2
+  },
+  "ships": [
+    {
+      "mmsi": 373594000,
+      "name": "SEA STAR",
+      "size_class": "Aframax",
+      "length_m": 249,
+      "draught_m": 13.1,
+      "full_draught_m": 14.5,
+      "pct_full": 90,
+      "status": "full",
+      "destination": "NLAMS",
+      "lat": 52.413615,
+      "lon": 4.75086,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-16 23:09:28.853632767 +0000 UTC"
+    },
+    {
+      "mmsi": 636020815,
+      "name": "NEW TRUST",
+      "size_class": "Suezmax",
+      "length_m": 274,
+      "draught_m": 9,
+      "full_draught_m": 16.5,
+      "pct_full": 55,
+      "status": "empty",
+      "destination": "FLUSHING",
+      "lat": 51.442011666666666,
+      "lon": 2.597283333333333,
+      "speed_kn": 0.1,
+      "last_seen_utc": "2026-12-16 23:15:38.927260366 +0000 UTC"
+    },
+    {
+      "mmsi": 353727000,
+      "name": "LILAC PROMENADE",
+      "size_class": "Aframax",
+      "length_m": 230,
+      "draught_m": 11,
+      "full_draught_m": 14.5,
+      "pct_full": 76,
+      "status": "unsure",
+      "destination": "FRLEH",
+      "lat": 49.47569333333333,
+      "lon": 0.2036383333333333,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-16 23:09:03.773671861 +0000 UTC"
+    },
+    {
+      "mmsi": 311000548,
+      "name": "EDUARD TOLL",
+      "size_class": "Suezmax",
+      "length_m": 299,
+      "draught_m": 11,
+      "full_draught_m": 16.5,
+      "pct_full": 67,
+      "status": "unsure",
+      "destination": "FOR ORDERS",
+      "lat": 51.35288333333333,
+      "lon": 3.212406666666667,
+      "speed_kn": 0.2,
+      "last_seen_utc": "2026-12-16 23:17:02.779819043 +0000 UTC"
+    },
+    {
+      "mmsi": 241368000,
+      "name": "SEA TOPAZ",
+      "size_class": "Suezmax",
+      "length_m": 270,
+      "draught_m": 16.3,
+      "full_draught_m": 16.5,
+      "pct_full": 99,
+      "status": "full",
+      "destination": "FRLEH",
+      "lat": 49.61157,
+      "lon": -0.23559999999999998,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-16 23:10:38.847547354 +0000 UTC"
+    },
+    {
+      "mmsi": 565949000,
+      "name": "EAGLE KUANTAN",
+      "size_class": "Aframax",
+      "length_m": 244,
+      "draught_m": 13.1,
+      "full_draught_m": 14.5,
+      "pct_full": 90,
+      "status": "full",
+      "destination": "FRLEH",
+      "lat": 49.621515,
+      "lon": -0.2515366666666667,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-16 23:17:54.314213237 +0000 UTC"
+    }
+  ]
+}
