@@ -1,0 +1,63 @@
+{
+  "updated_utc": "2026-12-17T03:30:28+00:00",
+  "area": "English Channel & southern North Sea",
+  "boxes": [
+    [
+      [
+        49.0,
+        -6.0
+      ],
+      [
+        51.5,
+        2.0
+      ]
+    ],
+    [
+      [
+        51.0,
+        1.5
+      ],
+      [
+        53.5,
+        5.0
+      ]
+    ]
+  ],
+  "counts": {
+    "full": 0,
+    "empty": 1,
+    "unsure": 1
+  },
+  "ships": [
+    {
+      "mmsi": 538013418,
+      "name": "LIMA",
+      "size_class": "Aframax",
+      "length_m": 245,
+      "draught_m": 8.2,
+      "full_draught_m": 14.5,
+      "pct_full": 57,
+      "status": "empty",
+      "destination": "DIVING OPERATION IN",
+      "lat": 51.97260166666667,
+      "lon": 3.988961666666667,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-17 03:25:53.597962892 +0000 UTC"
+    },
+    {
+      "mmsi": 477165800,
+      "name": "TIANSHAN",
+      "size_class": "Suezmax",
+      "length_m": 295,
+      "draught_m": 11.5,
+      "full_draught_m": 16.5,
+      "pct_full": 70,
+      "status": "unsure",
+      "destination": "NLRTM",
+      "lat": 51.786923333333334,
+      "lon": 2.7560283333333335,
+      "speed_kn": 12.3,
+      "last_seen_utc": "2026-12-17 03:29:05.137333231 +0000 UTC"
+    }
+  ]
+}
