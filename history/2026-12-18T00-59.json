@@ -1,0 +1,123 @@
+{
+  "updated_utc": "2026-12-18T00:59:40+00:00",
+  "area": "English Channel & southern North Sea",
+  "boxes": [
+    [
+      [
+        49.0,
+        -6.0
+      ],
+      [
+        51.5,
+        2.0
+      ]
+    ],
+    [
+      [
+        51.0,
+        1.5
+      ],
+      [
+        53.5,
+        5.0
+      ]
+    ]
+  ],
+  "counts": {
+    "full": 5,
+    "empty": 0,
+    "unsure": 1
+  },
+  "ships": [
+    {
+      "mmsi": 636021311,
+      "name": "DF MYSTRAS",
+      "size_class": "Aframax",
+      "length_m": 250,
+      "draught_m": 11.9,
+      "full_draught_m": 14.5,
+      "pct_full": 82,
+      "status": "full",
+      "destination": "PLGDN",
+      "lat": 50.41715166666667,
+      "lon": 0.5707,
+      "speed_kn": 13.2,
+      "last_seen_utc": "2026-12-18 00:56:02.995789796 +0000 UTC"
+    },
+    {
+      "mmsi": 241096000,
+      "name": "MARAN MENELAUS",
+      "size_class": "Suezmax",
+      "length_m": 274,
+      "draught_m": 15.5,
+      "full_draught_m": 16.5,
+      "pct_full": 94,
+      "status": "full",
+      "destination": "NLRTM",
+      "lat": 51.921166666666664,
+      "lon": 4.201985,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-18 00:55:10.985436857 +0000 UTC"
+    },
+    {
+      "mmsi": 538005825,
+      "name": "STI GAUNTLET",
+      "size_class": "Aframax",
+      "length_m": 249,
+      "draught_m": 13.7,
+      "full_draught_m": 14.5,
+      "pct_full": 94,
+      "status": "full",
+      "destination": "DRIFTING",
+      "lat": 50.19963666666667,
+      "lon": 0.49755000000000005,
+      "speed_kn": 4.5,
+      "last_seen_utc": "2026-12-18 00:56:16.987224947 +0000 UTC"
+    },
+    {
+      "mmsi": 636018917,
+      "name": "EUROINTEGRITY",
+      "size_class": "Aframax",
+      "length_m": 244,
+      "draught_m": 14.6,
+      "full_draught_m": 14.5,
+      "pct_full": 100,
+      "status": "full",
+      "destination": "EGPSD",
+      "lat": 50.468765,
+      "lon": -0.17588833333333334,
+      "speed_kn": 9.5,
+      "last_seen_utc": "2026-12-18 00:55:24.340716056 +0000 UTC"
+    },
+    {
+      "mmsi": 477309900,
+      "name": "NIKOLAY YEVGENOV",
+      "size_class": "Suezmax",
+      "length_m": 299,
+      "draught_m": 12.1,
+      "full_draught_m": 16.5,
+      "pct_full": 73,
+      "status": "unsure",
+      "destination": "FRMTX",
+      "lat": 50.547783333333335,
+      "lon": 0.24006666666666668,
+      "speed_kn": 17.8,
+      "last_seen_utc": "2026-12-18 00:58:08.312945829 +0000 UTC"
+    },
+    {
+      "mmsi": 538006081,
+      "name": "STI SUPREME",
+      "size_class": "Aframax",
+      "length_m": 250,
+      "draught_m": 13.9,
+      "full_draught_m": 14.5,
+      "pct_full": 96,
+      "status": "full",
+      "destination": "FRLEH",
+      "lat": 49.57917833333333,
+      "lon": -0.25794666666666666,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-18 00:59:16.909146678 +0000 UTC"
+    }
+  ]
+}
