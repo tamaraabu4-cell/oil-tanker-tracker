@@ -1,0 +1,228 @@
+{
+  "updated_utc": "2026-12-18T19:11:50+00:00",
+  "area": "English Channel & southern North Sea",
+  "boxes": [
+    [
+      [
+        49.0,
+        -6.0
+      ],
+      [
+        51.5,
+        2.0
+      ]
+    ],
+    [
+      [
+        51.0,
+        1.5
+      ],
+      [
+        53.5,
+        5.0
+      ]
+    ]
+  ],
+  "counts": {
+    "full": 4,
+    "empty": 3,
+    "unsure": 6
+  },
+  "ships": [
+    {
+      "mmsi": 311000580,
+      "name": "SOHSHU MARU",
+      "size_class": "VLCC",
+      "length_m": 300,
+      "draught_m": 11.5,
+      "full_draught_m": 21.0,
+      "pct_full": 55,
+      "status": "empty",
+      "destination": "FRDKK",
+      "lat": 50.155456666666666,
+      "lon": -0.87048,
+      "speed_kn": 11.5,
+      "last_seen_utc": "2026-12-18 19:07:41.576596515 +0000 UTC"
+    },
+    {
+      "mmsi": 636025194,
+      "name": "ANEMONI",
+      "size_class": "Aframax",
+      "length_m": 244,
+      "draught_m": 8.4,
+      "full_draught_m": 14.5,
+      "pct_full": 58,
+      "status": "empty",
+      "destination": "WANDELAAR PS",
+      "lat": 51.36678666666667,
+      "lon": 2.901193333333333,
+      "speed_kn": 14.3,
+      "last_seen_utc": "2026-12-18 19:08:07.996990508 +0000 UTC"
+    },
+    {
+      "mmsi": 353727000,
+      "name": "LILAC PROMENADE",
+      "size_class": "Aframax",
+      "length_m": 230,
+      "draught_m": 10.4,
+      "full_draught_m": 14.5,
+      "pct_full": 72,
+      "status": "unsure",
+      "destination": "NLTNZ",
+      "lat": 51.46530833333334,
+      "lon": 2.701015,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-18 19:11:22.144943844 +0000 UTC"
+    },
+    {
+      "mmsi": 538012479,
+      "name": "ATHINAGORAS",
+      "size_class": "Aframax",
+      "length_m": 250,
+      "draught_m": 9.1,
+      "full_draught_m": 14.5,
+      "pct_full": 63,
+      "status": "unsure",
+      "destination": "LE HAVRE SHELTER",
+      "lat": 50.44673,
+      "lon": -0.13603166666666666,
+      "speed_kn": 3.7,
+      "last_seen_utc": "2026-12-18 19:08:00.926783766 +0000 UTC"
+    },
+    {
+      "mmsi": 219036882,
+      "name": "INGRID KNUTSEN",
+      "size_class": "Aframax",
+      "length_m": 257,
+      "draught_m": 12.2,
+      "full_draught_m": 14.5,
+      "pct_full": 84,
+      "status": "full",
+      "destination": "NLRTM",
+      "lat": 52.00507666666667,
+      "lon": 3.959081666666667,
+      "speed_kn": 10.8,
+      "last_seen_utc": "2026-12-18 19:06:42.260119564 +0000 UTC"
+    },
+    {
+      "mmsi": 311027700,
+      "name": "MARAN AMUNDSEN",
+      "size_class": "Aframax",
+      "length_m": 249,
+      "draught_m": 9.2,
+      "full_draught_m": 14.5,
+      "pct_full": 63,
+      "status": "unsure",
+      "destination": "GBMCD",
+      "lat": 52.039935,
+      "lon": 3.9144383333333335,
+      "speed_kn": 5.3,
+      "last_seen_utc": "2026-12-18 19:08:09.612475755 +0000 UTC"
+    },
+    {
+      "mmsi": 352006279,
+      "name": "LUCENT PATHFINDER",
+      "size_class": "Aframax",
+      "length_m": 230,
+      "draught_m": 11.3,
+      "full_draught_m": 14.5,
+      "pct_full": 78,
+      "status": "unsure",
+      "destination": "NLTNZ",
+      "lat": 51.40607833333333,
+      "lon": 2.6028766666666665,
+      "speed_kn": 0.1,
+      "last_seen_utc": "2026-12-18 19:09:49.685431148 +0000 UTC"
+    },
+    {
+      "mmsi": 636021119,
+      "name": "ATLANTIC EMERALD",
+      "size_class": "Aframax",
+      "length_m": 249,
+      "draught_m": 14.6,
+      "full_draught_m": 14.5,
+      "pct_full": 100,
+      "status": "full",
+      "destination": "FRLEH",
+      "lat": 49.608108333333334,
+      "lon": -0.21124833333333332,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-18 19:09:40.721123152 +0000 UTC"
+    },
+    {
+      "mmsi": 538007007,
+      "name": "FRONT ALTAIR",
+      "size_class": "Aframax",
+      "length_m": 251,
+      "draught_m": 9,
+      "full_draught_m": 14.5,
+      "pct_full": 62,
+      "status": "unsure",
+      "destination": "NLRTM",
+      "lat": 51.95706333333333,
+      "lon": 4.141893333333333,
+      "speed_kn": 5.9,
+      "last_seen_utc": "2026-12-18 19:10:34.560178383 +0000 UTC"
+    },
+    {
+      "mmsi": 241368000,
+      "name": "SEA TOPAZ",
+      "size_class": "Suezmax",
+      "length_m": 270,
+      "draught_m": 16.3,
+      "full_draught_m": 16.5,
+      "pct_full": 99,
+      "status": "full",
+      "destination": "FRLEH",
+      "lat": 49.61479833333333,
+      "lon": -0.23763833333333334,
+      "speed_kn": 0.1,
+      "last_seen_utc": "2026-12-18 19:07:38.877005127 +0000 UTC"
+    },
+    {
+      "mmsi": 311000277,
+      "name": "ESTRELLA",
+      "size_class": "Aframax",
+      "length_m": 229,
+      "draught_m": 14.6,
+      "full_draught_m": 14.5,
+      "pct_full": 100,
+      "status": "full",
+      "destination": "FRLEH",
+      "lat": 49.469791666666666,
+      "lon": 0.13147333333333333,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-18 19:07:47.8838172 +0000 UTC"
+    },
+    {
+      "mmsi": 636025288,
+      "name": "ELANDRA KITE",
+      "size_class": "Aframax",
+      "length_m": 250,
+      "draught_m": 8.8,
+      "full_draught_m": 14.5,
+      "pct_full": 61,
+      "status": "unsure",
+      "destination": "ESALG",
+      "lat": 51.433861666666665,
+      "lon": 2.6672133333333337,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-18 19:04:57.0917755 +0000 UTC"
+    },
+    {
+      "mmsi": 538011516,
+      "name": "WORLD STAR",
+      "size_class": "Suezmax",
+      "length_m": 270,
+      "draught_m": 9.5,
+      "full_draught_m": 16.5,
+      "pct_full": 58,
+      "status": "empty",
+      "destination": "SNDKR",
+      "lat": 52.04564166666667,
+      "lon": 3.882998333333333,
+      "speed_kn": 8,
+      "last_seen_utc": "2026-12-18 19:07:44.739904675 +0000 UTC"
+    }
+  ]
+}
