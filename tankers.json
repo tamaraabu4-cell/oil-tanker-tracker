@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-19T08:19:33+00:00",
+  "updated_utc": "2026-12-19T14:31:24+00:00",
   "area": "English Channel & southern North Sea",
   "boxes": [
     [
@@ -24,100 +24,9 @@
     ]
   ],
   "counts": {
-    "full": 4,
-    "empty": 1,
-    "unsure": 1
+    "full": 0,
+    "empty": 0,
+    "unsure": 0
   },
-  "ships": [
-    {
-      "mmsi": 636023558,
-      "name": "UMM GHUWAILINA",
-      "size_class": "Suezmax",
-      "length_m": 299,
-      "draught_m": 11.4,
-      "full_draught_m": 16.5,
-      "pct_full": 69,
-      "status": "unsure",
-      "destination": "BEZEE",
-      "lat": 51.36225833333333,
-      "lon": 2.766033333333333,
-      "speed_kn": 13.1,
-      "last_seen_utc": "2026-12-19 08:11:43.766549919 +0000 UTC"
-    },
-    {
-      "mmsi": 563173900,
-      "name": "PROTEUS BOHEMIA",
-      "size_class": "Aframax",
-      "length_m": 250,
-      "draught_m": 8.4,
-      "full_draught_m": 14.5,
-      "pct_full": 58,
-      "status": "empty",
-      "destination": "USHOU",
-      "lat": 50.40448,
-      "lon": -0.17784833333333333,
-      "speed_kn": 1.4,
-      "last_seen_utc": "2026-12-19 08:10:09.081830382 +0000 UTC"
-    },
-    {
-      "mmsi": 219036882,
-      "name": "INGRID KNUTSEN",
-      "size_class": "Aframax",
-      "length_m": 257,
-      "draught_m": 12.2,
-      "full_draught_m": 14.5,
-      "pct_full": 84,
-      "status": "full",
-      "destination": "NLRTM",
-      "lat": 51.941138333333335,
-      "lon": 4.160998333333334,
-      "speed_kn": 0,
-      "last_seen_utc": "2026-12-19 08:13:12.416914897 +0000 UTC"
-    },
-    {
-      "mmsi": 215497000,
-      "name": "DAYTONA",
-      "size_class": "Aframax",
-      "length_m": 249,
-      "draught_m": 13.3,
-      "full_draught_m": 14.5,
-      "pct_full": 92,
-      "status": "full",
-      "destination": "FRLEH",
-      "lat": 49.685788333333335,
-      "lon": -0.720665,
-      "speed_kn": 5.3,
-      "last_seen_utc": "2026-12-19 08:14:27.375697858 +0000 UTC"
-    },
-    {
-      "mmsi": 538008771,
-      "name": "BALEEN",
-      "size_class": "Aframax",
-      "length_m": 228,
-      "draught_m": 13.5,
-      "full_draught_m": 14.5,
-      "pct_full": 93,
-      "status": "full",
-      "destination": "AOLAD",
-      "lat": 50.60048833333334,
-      "lon": 0.42951666666666666,
-      "speed_kn": 10.3,
-      "last_seen_utc": "2026-12-19 08:11:08.865750468 +0000 UTC"
-    },
-    {
-      "mmsi": 311002519,
-      "name": "LE HANG",
-      "size_class": "Aframax",
-      "length_m": 244,
-      "draught_m": 15,
-      "full_draught_m": 14.5,
-      "pct_full": 100,
-      "status": "full",
-      "destination": "SINGAPORE",
-      "lat": 50.562940000000005,
-      "lon": 0.313085,
-      "speed_kn": 9.8,
-      "last_seen_utc": "2026-12-19 08:10:19.834897123 +0000 UTC"
-    }
-  ]
+  "ships": []
 }
