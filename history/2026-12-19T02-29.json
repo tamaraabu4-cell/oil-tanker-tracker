@@ -1,0 +1,183 @@
+{
+  "updated_utc": "2026-12-19T02:29:59+00:00",
+  "area": "English Channel & southern North Sea",
+  "boxes": [
+    [
+      [
+        49.0,
+        -6.0
+      ],
+      [
+        51.5,
+        2.0
+      ]
+    ],
+    [
+      [
+        51.0,
+        1.5
+      ],
+      [
+        53.5,
+        5.0
+      ]
+    ]
+  ],
+  "counts": {
+    "full": 5,
+    "empty": 1,
+    "unsure": 4
+  },
+  "ships": [
+    {
+      "mmsi": 219036882,
+      "name": "INGRID KNUTSEN",
+      "size_class": "Aframax",
+      "length_m": 257,
+      "draught_m": 12.2,
+      "full_draught_m": 14.5,
+      "pct_full": 84,
+      "status": "full",
+      "destination": "NLRTM",
+      "lat": 51.94113333333333,
+      "lon": 4.161003333333333,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-19 02:26:52.369140231 +0000 UTC"
+    },
+    {
+      "mmsi": 228421600,
+      "name": "LECH KACZYNSKI",
+      "size_class": "Suezmax",
+      "length_m": 299,
+      "draught_m": 11.5,
+      "full_draught_m": 16.5,
+      "pct_full": 70,
+      "status": "unsure",
+      "destination": "GBIOG",
+      "lat": 50.29924666666667,
+      "lon": -0.09039333333333334,
+      "speed_kn": 12.9,
+      "last_seen_utc": "2026-12-19 02:28:17.532376412 +0000 UTC"
+    },
+    {
+      "mmsi": 636025194,
+      "name": "ANEMONI",
+      "size_class": "Aframax",
+      "length_m": 244,
+      "draught_m": 8.4,
+      "full_draught_m": 14.5,
+      "pct_full": 58,
+      "status": "empty",
+      "destination": "WANDELAAR PS",
+      "lat": 51.405968333333334,
+      "lon": 3.736395,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-19 02:29:43.257833253 +0000 UTC"
+    },
+    {
+      "mmsi": 563068600,
+      "name": "HAFNIA LARISSA",
+      "size_class": "Aframax",
+      "length_m": 250,
+      "draught_m": 13.7,
+      "full_draught_m": 14.5,
+      "pct_full": 94,
+      "status": "full",
+      "destination": "NLAMS",
+      "lat": 50.45359833333334,
+      "lon": 0.78418,
+      "speed_kn": 13.4,
+      "last_seen_utc": "2026-12-19 02:29:51.946390045 +0000 UTC"
+    },
+    {
+      "mmsi": 538007007,
+      "name": "FRONT ALTAIR",
+      "size_class": "Aframax",
+      "length_m": 251,
+      "draught_m": 9,
+      "full_draught_m": 14.5,
+      "pct_full": 62,
+      "status": "unsure",
+      "destination": "NLRTM",
+      "lat": 51.92742,
+      "lon": 4.206623333333334,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-19 02:23:55.131784145 +0000 UTC"
+    },
+    {
+      "mmsi": 241368000,
+      "name": "SEA TOPAZ",
+      "size_class": "Suezmax",
+      "length_m": 270,
+      "draught_m": 16.3,
+      "full_draught_m": 16.5,
+      "pct_full": 99,
+      "status": "full",
+      "destination": "FRLEH",
+      "lat": 49.615408333333335,
+      "lon": -0.240895,
+      "speed_kn": 1.1,
+      "last_seen_utc": "2026-12-19 02:25:38.849875207 +0000 UTC"
+    },
+    {
+      "mmsi": 636025288,
+      "name": "ELANDRA KITE",
+      "size_class": "Aframax",
+      "length_m": 250,
+      "draught_m": 8.8,
+      "full_draught_m": 14.5,
+      "pct_full": 61,
+      "status": "unsure",
+      "destination": "ESALG",
+      "lat": 51.43404833333333,
+      "lon": 2.6642750000000004,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-19 02:22:57.074094111 +0000 UTC"
+    },
+    {
+      "mmsi": 538005825,
+      "name": "STI GAUNTLET",
+      "size_class": "Aframax",
+      "length_m": 249,
+      "draught_m": 13.7,
+      "full_draught_m": 14.5,
+      "pct_full": 94,
+      "status": "full",
+      "destination": "DRIFTING",
+      "lat": 50.168855,
+      "lon": 0.5164133333333333,
+      "speed_kn": 1.6,
+      "last_seen_utc": "2026-12-19 02:28:58.136559132 +0000 UTC"
+    },
+    {
+      "mmsi": 311000634,
+      "name": "YAKOV GAKKEL",
+      "size_class": "Suezmax",
+      "length_m": 299,
+      "draught_m": 11.9,
+      "full_draught_m": 16.5,
+      "pct_full": 72,
+      "status": "unsure",
+      "destination": "FOR ORDERS",
+      "lat": 51.35299833333333,
+      "lon": 3.2154416666666665,
+      "speed_kn": 0.1,
+      "last_seen_utc": "2026-12-19 02:29:07.127065638 +0000 UTC"
+    },
+    {
+      "mmsi": 563343200,
+      "name": "HAFNIA SHANGHAI",
+      "size_class": "Aframax",
+      "length_m": 228,
+      "draught_m": 12.4,
+      "full_draught_m": 14.5,
+      "pct_full": 86,
+      "status": "full",
+      "destination": "NLRTM",
+      "lat": 50.25201666666667,
+      "lon": -0.40391666666666665,
+      "speed_kn": 13,
+      "last_seen_utc": "2026-12-19 02:28:54.73807001 +0000 UTC"
+    }
+  ]
+}
