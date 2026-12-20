@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-20T06:46:49+00:00",
+  "updated_utc": "2026-12-20T13:43:01+00:00",
   "area": "English Channel & southern North Sea",
   "boxes": [
     [
@@ -24,115 +24,9 @@
     ]
   ],
   "counts": {
-    "full": 3,
-    "empty": 2,
-    "unsure": 2
+    "full": 0,
+    "empty": 0,
+    "unsure": 0
   },
-  "ships": [
-    {
-      "mmsi": 311000277,
-      "name": "ESTRELLA",
-      "size_class": "Aframax",
-      "length_m": 229,
-      "draught_m": 8.3,
-      "full_draught_m": 14.5,
-      "pct_full": 57,
-      "status": "empty",
-      "destination": "NOSTU",
-      "lat": 49.68787,
-      "lon": -0.15974166666666667,
-      "speed_kn": 11.1,
-      "last_seen_utc": "2026-12-20 06:44:00.58976559 +0000 UTC"
-    },
-    {
-      "mmsi": 538005826,
-      "name": "STI GLADIATOR",
-      "size_class": "Aframax",
-      "length_m": 249,
-      "draught_m": 8.5,
-      "full_draught_m": 14.5,
-      "pct_full": 59,
-      "status": "empty",
-      "destination": "LYESI",
-      "lat": 50.612181666666665,
-      "lon": 0.6195166666666666,
-      "speed_kn": 12.4,
-      "last_seen_utc": "2026-12-20 06:44:23.065367394 +0000 UTC"
-    },
-    {
-      "mmsi": 477310100,
-      "name": "YAKOV GAKKEL",
-      "size_class": "Suezmax",
-      "length_m": 299,
-      "draught_m": 10.8,
-      "full_draught_m": 16.5,
-      "pct_full": 65,
-      "status": "unsure",
-      "destination": "FOR ORDERS",
-      "lat": 51.434623333333334,
-      "lon": 2.6644583333333336,
-      "speed_kn": 0.2,
-      "last_seen_utc": "2026-12-20 06:45:24.942478666 +0000 UTC"
-    },
-    {
-      "mmsi": 636021146,
-      "name": "STARWAY",
-      "size_class": "Suezmax",
-      "length_m": 274,
-      "draught_m": 10,
-      "full_draught_m": 16.5,
-      "pct_full": 61,
-      "status": "unsure",
-      "destination": "NLRTM",
-      "lat": 51.948451666666664,
-      "lon": 4.091096666666667,
-      "speed_kn": 0,
-      "last_seen_utc": "2026-12-20 06:46:26.310131024 +0000 UTC"
-    },
-    {
-      "mmsi": 538006081,
-      "name": "STI SUPREME",
-      "size_class": "Aframax",
-      "length_m": 250,
-      "draught_m": 13.9,
-      "full_draught_m": 14.5,
-      "pct_full": 96,
-      "status": "full",
-      "destination": "FRLEH",
-      "lat": 49.46866833333333,
-      "lon": 0.15376166666666666,
-      "speed_kn": 0,
-      "last_seen_utc": "2026-12-20 06:41:55.008848768 +0000 UTC"
-    },
-    {
-      "mmsi": 636021119,
-      "name": "ATLANTIC EMERALD",
-      "size_class": "Aframax",
-      "length_m": 249,
-      "draught_m": 14.6,
-      "full_draught_m": 14.5,
-      "pct_full": 100,
-      "status": "full",
-      "destination": "FRLEH",
-      "lat": 49.46989333333333,
-      "lon": 0.13161833333333334,
-      "speed_kn": 0,
-      "last_seen_utc": "2026-12-20 06:40:50.18168919 +0000 UTC"
-    },
-    {
-      "mmsi": 241368000,
-      "name": "SEA TOPAZ",
-      "size_class": "Suezmax",
-      "length_m": 270,
-      "draught_m": 16.3,
-      "full_draught_m": 16.5,
-      "pct_full": 99,
-      "status": "full",
-      "destination": "FRLEH",
-      "lat": 49.610058333333335,
-      "lon": -0.236335,
-      "speed_kn": 0.2,
-      "last_seen_utc": "2026-12-20 06:46:38.849114408 +0000 UTC"
-    }
-  ]
+  "ships": []
 }
