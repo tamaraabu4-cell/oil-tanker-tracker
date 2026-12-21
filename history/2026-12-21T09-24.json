@@ -1,0 +1,168 @@
+{
+  "updated_utc": "2026-12-21T09:24:09+00:00",
+  "area": "English Channel & southern North Sea",
+  "boxes": [
+    [
+      [
+        49.0,
+        -6.0
+      ],
+      [
+        51.5,
+        2.0
+      ]
+    ],
+    [
+      [
+        51.0,
+        1.5
+      ],
+      [
+        53.5,
+        5.0
+      ]
+    ]
+  ],
+  "counts": {
+    "full": 4,
+    "empty": 2,
+    "unsure": 3
+  },
+  "ships": [
+    {
+      "mmsi": 228421600,
+      "name": "LECH KACZYNSKI",
+      "size_class": "Suezmax",
+      "length_m": 299,
+      "draught_m": 9.5,
+      "full_draught_m": 16.5,
+      "pct_full": 58,
+      "status": "empty",
+      "destination": "USPLQ",
+      "lat": 50.58538333333333,
+      "lon": 0.39903,
+      "speed_kn": 12.5,
+      "last_seen_utc": "2026-12-21 09:21:48.801319365 +0000 UTC"
+    },
+    {
+      "mmsi": 636025336,
+      "name": "BU NAKHLAH",
+      "size_class": "Suezmax",
+      "length_m": 295,
+      "draught_m": 9.7,
+      "full_draught_m": 16.5,
+      "pct_full": 59,
+      "status": "empty",
+      "destination": "US_GLS",
+      "lat": 50.556664999999995,
+      "lon": 0.34584499999999996,
+      "speed_kn": 17.7,
+      "last_seen_utc": "2026-12-21 09:22:28.650219391 +0000 UTC"
+    },
+    {
+      "mmsi": 538011354,
+      "name": "MH HIGHLANDER",
+      "size_class": "Aframax",
+      "length_m": 249,
+      "draught_m": 13,
+      "full_draught_m": 14.5,
+      "pct_full": 90,
+      "status": "full",
+      "destination": "NLRTM",
+      "lat": 51.96759,
+      "lon": 4.073581666666667,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-21 09:23:57.947398731 +0000 UTC"
+    },
+    {
+      "mmsi": 248895000,
+      "name": "ALYARMOUK",
+      "size_class": "Aframax",
+      "length_m": 249,
+      "draught_m": 10.2,
+      "full_draught_m": 14.5,
+      "pct_full": 70,
+      "status": "unsure",
+      "destination": "BEANR",
+      "lat": 51.28968,
+      "lon": 4.3380616666666665,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-21 09:22:31.879668234 +0000 UTC"
+    },
+    {
+      "mmsi": 636025824,
+      "name": "AL FANAR",
+      "size_class": "Suezmax",
+      "length_m": 299,
+      "draught_m": 11.5,
+      "full_draught_m": 16.5,
+      "pct_full": 70,
+      "status": "unsure",
+      "destination": "GBIOG",
+      "lat": 51.43192666666666,
+      "lon": 0.7017033333333333,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-21 09:17:15.568009919 +0000 UTC"
+    },
+    {
+      "mmsi": 636020098,
+      "name": "KRITI HERO",
+      "size_class": "Suezmax",
+      "length_m": 274,
+      "draught_m": 15.5,
+      "full_draught_m": 16.5,
+      "pct_full": 94,
+      "status": "full",
+      "destination": "NLRTM",
+      "lat": 51.92876833333333,
+      "lon": 4.200266666666667,
+      "speed_kn": 0.6,
+      "last_seen_utc": "2026-12-21 09:22:08.789943208 +0000 UTC"
+    },
+    {
+      "mmsi": 311000974,
+      "name": "MARAN WIND",
+      "size_class": "Aframax",
+      "length_m": 245,
+      "draught_m": 13.3,
+      "full_draught_m": 14.5,
+      "pct_full": 92,
+      "status": "full",
+      "destination": "FRLEH",
+      "lat": 50.97157666666667,
+      "lon": 1.298935,
+      "speed_kn": 10.8,
+      "last_seen_utc": "2026-12-21 09:23:36.638304534 +0000 UTC"
+    },
+    {
+      "mmsi": 538007007,
+      "name": "FRONT ALTAIR",
+      "size_class": "Aframax",
+      "length_m": 251,
+      "draught_m": 9,
+      "full_draught_m": 14.5,
+      "pct_full": 62,
+      "status": "unsure",
+      "destination": "NLRTM",
+      "lat": 51.927443333333336,
+      "lon": 4.20662,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-21 09:18:10.098908318 +0000 UTC"
+    },
+    {
+      "mmsi": 525501972,
+      "name": "JENGGALA NASSIM",
+      "size_class": "Suezmax",
+      "length_m": 275,
+      "draught_m": 14.1,
+      "full_draught_m": 16.5,
+      "pct_full": 85,
+      "status": "full",
+      "destination": "GBFAW",
+      "lat": 50.837266666666665,
+      "lon": -1.3262666666666665,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-21 09:23:09.821559864 +0000 UTC"
+    }
+  ]
+}
