@@ -1,0 +1,138 @@
+{
+  "updated_utc": "2026-12-21T02:30:11+00:00",
+  "area": "English Channel & southern North Sea",
+  "boxes": [
+    [
+      [
+        49.0,
+        -6.0
+      ],
+      [
+        51.5,
+        2.0
+      ]
+    ],
+    [
+      [
+        51.0,
+        1.5
+      ],
+      [
+        53.5,
+        5.0
+      ]
+    ]
+  ],
+  "counts": {
+    "full": 2,
+    "empty": 2,
+    "unsure": 3
+  },
+  "ships": [
+    {
+      "mmsi": 477165800,
+      "name": "TIANSHAN",
+      "size_class": "Suezmax",
+      "length_m": 295,
+      "draught_m": 11.5,
+      "full_draught_m": 16.5,
+      "pct_full": 70,
+      "status": "unsure",
+      "destination": "NLRTM",
+      "lat": 51.967483333333334,
+      "lon": 4.079176666666666,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-21 02:26:02.065607608 +0000 UTC"
+    },
+    {
+      "mmsi": 241293000,
+      "name": "AMAZON VIRTUE",
+      "size_class": "Aframax",
+      "length_m": 228,
+      "draught_m": 11.9,
+      "full_draught_m": 14.5,
+      "pct_full": 82,
+      "status": "full",
+      "destination": "NLRTM",
+      "lat": 51.890015,
+      "lon": 3.48707,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-21 02:25:54.948956474 +0000 UTC"
+    },
+    {
+      "mmsi": 538010101,
+      "name": "FLEX ENTERPRISE",
+      "size_class": "Suezmax",
+      "length_m": 295,
+      "draught_m": 9.6,
+      "full_draught_m": 16.5,
+      "pct_full": 58,
+      "status": "empty",
+      "destination": "FOR ORDERS",
+      "lat": 50.435653333333335,
+      "lon": -0.17798,
+      "speed_kn": 14.9,
+      "last_seen_utc": "2026-12-21 02:26:12.956724807 +0000 UTC"
+    },
+    {
+      "mmsi": 215497000,
+      "name": "DAYTONA",
+      "size_class": "Aframax",
+      "length_m": 249,
+      "draught_m": 13.3,
+      "full_draught_m": 14.5,
+      "pct_full": 92,
+      "status": "full",
+      "destination": "FRLEH",
+      "lat": 49.57101333333333,
+      "lon": -0.22951666666666667,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-21 02:28:12.288733532 +0000 UTC"
+    },
+    {
+      "mmsi": 256759000,
+      "name": "CLEAN MISTRAL",
+      "size_class": "VLCC",
+      "length_m": 300,
+      "draught_m": 11.6,
+      "full_draught_m": 21.0,
+      "pct_full": 55,
+      "status": "empty",
+      "destination": "FOR ORDERS",
+      "lat": 51.971199999999996,
+      "lon": 4.076398333333334,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-21 02:21:31.825348022 +0000 UTC"
+    },
+    {
+      "mmsi": 477310100,
+      "name": "YAKOV GAKKEL",
+      "size_class": "Suezmax",
+      "length_m": 299,
+      "draught_m": 10.8,
+      "full_draught_m": 16.5,
+      "pct_full": 65,
+      "status": "unsure",
+      "destination": "FOR ORDERS",
+      "lat": 51.428871666666666,
+      "lon": 2.66661,
+      "speed_kn": 0.2,
+      "last_seen_utc": "2026-12-21 02:22:08.106788236 +0000 UTC"
+    },
+    {
+      "mmsi": 538006081,
+      "name": "STI SUPREME",
+      "size_class": "Aframax",
+      "length_m": 250,
+      "draught_m": 11.1,
+      "full_draught_m": 14.5,
+      "pct_full": 77,
+      "status": "unsure",
+      "destination": "NLAMS",
+      "lat": 49.548388333333335,
+      "lon": -0.19172833333333333,
+      "speed_kn": 11.6,
+      "last_seen_utc": "2026-12-21 02:29:13.620813396 +0000 UTC"
+    }
+  ]
+}
