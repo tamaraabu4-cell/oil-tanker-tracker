@@ -1,0 +1,198 @@
+{
+  "updated_utc": "2026-12-22T22:20:29+00:00",
+  "area": "English Channel & southern North Sea",
+  "boxes": [
+    [
+      [
+        49.0,
+        -6.0
+      ],
+      [
+        51.5,
+        2.0
+      ]
+    ],
+    [
+      [
+        51.0,
+        1.5
+      ],
+      [
+        53.5,
+        5.0
+      ]
+    ]
+  ],
+  "counts": {
+    "full": 4,
+    "empty": 4,
+    "unsure": 3
+  },
+  "ships": [
+    {
+      "mmsi": 215497000,
+      "name": "DAYTONA",
+      "size_class": "Aframax",
+      "length_m": 249,
+      "draught_m": 13.3,
+      "full_draught_m": 14.5,
+      "pct_full": 92,
+      "status": "full",
+      "destination": "FRLEH",
+      "lat": 49.46984833333333,
+      "lon": 0.13157833333333332,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-22 22:13:43.465031769 +0000 UTC"
+    },
+    {
+      "mmsi": 636025824,
+      "name": "AL FANAR",
+      "size_class": "Suezmax",
+      "length_m": 299,
+      "draught_m": 9.4,
+      "full_draught_m": 16.5,
+      "pct_full": 57,
+      "status": "empty",
+      "destination": "USSAB",
+      "lat": 50.487928333333336,
+      "lon": -0.063495,
+      "speed_kn": 15.2,
+      "last_seen_utc": "2026-12-22 22:12:50.800373019 +0000 UTC"
+    },
+    {
+      "mmsi": 538012980,
+      "name": "TRIUMPH",
+      "size_class": "Aframax",
+      "length_m": 250,
+      "draught_m": 14.9,
+      "full_draught_m": 14.5,
+      "pct_full": 100,
+      "status": "full",
+      "destination": "NLRTM",
+      "lat": 51.917159999999996,
+      "lon": 4.2063,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-22 22:19:11.592012411 +0000 UTC"
+    },
+    {
+      "mmsi": 538006771,
+      "name": "FRONT LEOPARD",
+      "size_class": "Aframax",
+      "length_m": 252,
+      "draught_m": 8.5,
+      "full_draught_m": 14.5,
+      "pct_full": 59,
+      "status": "empty",
+      "destination": "NLRTM",
+      "lat": 51.92836333333333,
+      "lon": 4.204598333333333,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-22 22:18:28.44375566 +0000 UTC"
+    },
+    {
+      "mmsi": 311046300,
+      "name": "FORTALEZA KNUTSEN",
+      "size_class": "Aframax",
+      "length_m": 247,
+      "draught_m": 12.5,
+      "full_draught_m": 14.5,
+      "pct_full": 86,
+      "status": "full",
+      "destination": "FRLEH",
+      "lat": 50.52569333333334,
+      "lon": 0.3842416666666667,
+      "speed_kn": 12.2,
+      "last_seen_utc": "2026-12-22 22:18:45.100786232 +0000 UTC"
+    },
+    {
+      "mmsi": 246295000,
+      "name": "THRESHER",
+      "size_class": "Aframax",
+      "length_m": 200,
+      "draught_m": 2.7,
+      "full_draught_m": 14.5,
+      "pct_full": 19,
+      "status": "empty",
+      "destination": "SCHENENINGEN",
+      "lat": 52.16098833333333,
+      "lon": 4.210883333333333,
+      "speed_kn": 0.3,
+      "last_seen_utc": "2026-12-22 22:11:33.336172437 +0000 UTC"
+    },
+    {
+      "mmsi": 538006081,
+      "name": "STI SUPREME",
+      "size_class": "Aframax",
+      "length_m": 250,
+      "draught_m": 11.1,
+      "full_draught_m": 14.5,
+      "pct_full": 77,
+      "status": "unsure",
+      "destination": "NLAMS",
+      "lat": 52.457748333333335,
+      "lon": 4.095956666666667,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-22 22:15:56.217810671 +0000 UTC"
+    },
+    {
+      "mmsi": 374007000,
+      "name": "SEA BEAUTY",
+      "size_class": "Suezmax",
+      "length_m": 277,
+      "draught_m": 12.2,
+      "full_draught_m": 16.5,
+      "pct_full": 74,
+      "status": "unsure",
+      "destination": "SINGAPORE",
+      "lat": 50.48520499999999,
+      "lon": 0.11387,
+      "speed_kn": 13.9,
+      "last_seen_utc": "2026-12-22 22:13:34.573315159 +0000 UTC"
+    },
+    {
+      "mmsi": 352006279,
+      "name": "LUCENT PATHFINDER",
+      "size_class": "Aframax",
+      "length_m": 230,
+      "draught_m": 11.3,
+      "full_draught_m": 14.5,
+      "pct_full": 78,
+      "status": "unsure",
+      "destination": "NLTNZ",
+      "lat": 51.340403333333335,
+      "lon": 3.7663983333333335,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-22 22:11:53.254610645 +0000 UTC"
+    },
+    {
+      "mmsi": 311000974,
+      "name": "MARAN WIND",
+      "size_class": "Aframax",
+      "length_m": 245,
+      "draught_m": 13.3,
+      "full_draught_m": 14.5,
+      "pct_full": 92,
+      "status": "full",
+      "destination": "FRLEH",
+      "lat": 49.61837,
+      "lon": -0.21807333333333334,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-22 22:13:19.299885108 +0000 UTC"
+    },
+    {
+      "mmsi": 538013418,
+      "name": "LIMA",
+      "size_class": "Aframax",
+      "length_m": 245,
+      "draught_m": 8.2,
+      "full_draught_m": 14.5,
+      "pct_full": 57,
+      "status": "empty",
+      "destination": "SCHEVENINGENT",
+      "lat": 52.17048666666667,
+      "lon": 3.8076783333333335,
+      "speed_kn": 12.9,
+      "last_seen_utc": "2026-12-22 22:18:19.073663804 +0000 UTC"
+    }
+  ]
+}
