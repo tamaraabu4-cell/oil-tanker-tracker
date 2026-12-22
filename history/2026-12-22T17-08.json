@@ -1,0 +1,138 @@
+{
+  "updated_utc": "2026-12-22T17:08:08+00:00",
+  "area": "English Channel & southern North Sea",
+  "boxes": [
+    [
+      [
+        49.0,
+        -6.0
+      ],
+      [
+        51.5,
+        2.0
+      ]
+    ],
+    [
+      [
+        51.0,
+        1.5
+      ],
+      [
+        53.5,
+        5.0
+      ]
+    ]
+  ],
+  "counts": {
+    "full": 4,
+    "empty": 1,
+    "unsure": 2
+  },
+  "ships": [
+    {
+      "mmsi": 538012980,
+      "name": "TRIUMPH",
+      "size_class": "Aframax",
+      "length_m": 250,
+      "draught_m": 14.9,
+      "full_draught_m": 14.5,
+      "pct_full": 100,
+      "status": "full",
+      "destination": "NLRTM",
+      "lat": 51.917116666666665,
+      "lon": 4.206338333333333,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-22 17:07:11.579843482 +0000 UTC"
+    },
+    {
+      "mmsi": 248686000,
+      "name": "ORION SAINT",
+      "size_class": "Suezmax",
+      "length_m": 290,
+      "draught_m": 11.6,
+      "full_draught_m": 16.5,
+      "pct_full": 70,
+      "status": "unsure",
+      "destination": "FOR ORDERS",
+      "lat": 50.11497833333333,
+      "lon": -0.927585,
+      "speed_kn": 18.6,
+      "last_seen_utc": "2026-12-22 17:01:18.53010207 +0000 UTC"
+    },
+    {
+      "mmsi": 241348000,
+      "name": "ARETEA",
+      "size_class": "Aframax",
+      "length_m": 250,
+      "draught_m": 13,
+      "full_draught_m": 14.5,
+      "pct_full": 90,
+      "status": "full",
+      "destination": "FRLEH",
+      "lat": 49.59753,
+      "lon": -0.2243,
+      "speed_kn": 0.1,
+      "last_seen_utc": "2026-12-22 17:06:22.251831306 +0000 UTC"
+    },
+    {
+      "mmsi": 563063200,
+      "name": "MARVEL HAWK",
+      "size_class": "Suezmax",
+      "length_m": 293,
+      "draught_m": 9.3,
+      "full_draught_m": 16.5,
+      "pct_full": 56,
+      "status": "empty",
+      "destination": "FOR ORDERS",
+      "lat": 51.095616666666665,
+      "lon": 1.5670733333333333,
+      "speed_kn": 15.9,
+      "last_seen_utc": "2026-12-22 17:07:56.083171822 +0000 UTC"
+    },
+    {
+      "mmsi": 241293000,
+      "name": "AMAZON VIRTUE",
+      "size_class": "Aframax",
+      "length_m": 228,
+      "draught_m": 11.9,
+      "full_draught_m": 14.5,
+      "pct_full": 82,
+      "status": "full",
+      "destination": "NLRTM",
+      "lat": 51.88572333333333,
+      "lon": 3.485806666666667,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-22 17:07:54.923417717 +0000 UTC"
+    },
+    {
+      "mmsi": 215497000,
+      "name": "DAYTONA",
+      "size_class": "Aframax",
+      "length_m": 249,
+      "draught_m": 13.3,
+      "full_draught_m": 14.5,
+      "pct_full": 92,
+      "status": "full",
+      "destination": "FRLEH",
+      "lat": 49.46984166666667,
+      "lon": 0.13156333333333334,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-22 17:07:41.037605802 +0000 UTC"
+    },
+    {
+      "mmsi": 352006279,
+      "name": "LUCENT PATHFINDER",
+      "size_class": "Aframax",
+      "length_m": 230,
+      "draught_m": 11.3,
+      "full_draught_m": 14.5,
+      "pct_full": 78,
+      "status": "unsure",
+      "destination": "NLTNZ",
+      "lat": 51.340381666666666,
+      "lon": 3.766386666666667,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-22 17:00:45.098541322 +0000 UTC"
+    }
+  ]
+}
