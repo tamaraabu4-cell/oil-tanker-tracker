@@ -1,0 +1,63 @@
+{
+  "updated_utc": "2026-12-23T02:46:04+00:00",
+  "area": "English Channel & southern North Sea",
+  "boxes": [
+    [
+      [
+        49.0,
+        -6.0
+      ],
+      [
+        51.5,
+        2.0
+      ]
+    ],
+    [
+      [
+        51.0,
+        1.5
+      ],
+      [
+        53.5,
+        5.0
+      ]
+    ]
+  ],
+  "counts": {
+    "full": 1,
+    "empty": 1,
+    "unsure": 0
+  },
+  "ships": [
+    {
+      "mmsi": 538006771,
+      "name": "FRONT LEOPARD",
+      "size_class": "Aframax",
+      "length_m": 252,
+      "draught_m": 8.5,
+      "full_draught_m": 14.5,
+      "pct_full": 59,
+      "status": "empty",
+      "destination": "GBSFW",
+      "lat": 51.954728333333335,
+      "lon": 4.14921,
+      "speed_kn": 7.2,
+      "last_seen_utc": "2026-12-23 02:44:53.702697706 +0000 UTC"
+    },
+    {
+      "mmsi": 538005825,
+      "name": "STI GAUNTLET",
+      "size_class": "Aframax",
+      "length_m": 249,
+      "draught_m": 13.5,
+      "full_draught_m": 14.5,
+      "pct_full": 93,
+      "status": "full",
+      "destination": "FRLEH",
+      "lat": 49.581831666666666,
+      "lon": -0.20372333333333334,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-23 02:43:31.890202082 +0000 UTC"
+    }
+  ]
+}
