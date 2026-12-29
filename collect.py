@@ -9,15 +9,19 @@ import websockets
 from dotenv import load_dotenv
 
 load_dotenv()
-API_KEY = os.environ["AISSTREAM_API_KEY"]
+API_KEY = os.environ.get("OPENWATERS_TOKEN", "")
 
-URL = "wss://stream.aisstream.io/v0/stream"
+# aisstream.io closed on 31 December 2026. Open Waters speaks the same "language",
+# so only the address and the key had to change.
+URL = "wss://ais.openwaters.io/v0/stream"
 AREA_NAME = "English Channel & southern North Sea"
 AREA_BOXES = [
     [[49.0, -6.0], [51.5, 2.0]],    # English Channel
     [[51.0, 1.5], [53.5, 5.0]],     # Dover Strait up to Rotterdam & Amsterdam
 ]
 LISTEN_SECONDS = 600
+SILENCE_SECONDS = 60                # nothing for this long = the line is dead, so redial
+MIN_POSITIONS = 1000               # a healthy run hears about 3,000 ships; far fewer = the feed is broken
 OUTPUT_FILE = "tankers.json"
 
 # --- The rules of the sieve (kept at the top so they're easy to tweak) ---
@@ -154,6 +158,8 @@ def write_summary():
     for path in sorted(glob.glob("history/*.json")):
         with open(path) as f:
             snap = json.load(f)
+        if sum(snap["counts"].values()) == 0:
+            continue                      # a broken feed, not an empty sea: leave it off the chart
         rows.append({
             "time_utc": snap["updated_utc"],
             "area": snap.get("area", "English Channel"),
@@ -176,13 +182,16 @@ async def listen_once(positions, id_cards, stop_at):
 
         while time.monotonic() < stop_at:
             try:
-                raw = await asyncio.wait_for(ws.recv(), timeout=30)
+                raw = await asyncio.wait_for(ws.recv(), timeout=min(SILENCE_SECONDS, max(1, stop_at - time.monotonic())))
             except asyncio.TimeoutError:
-                continue                          # quiet patch, keep waiting
+                if time.monotonic() >= stop_at:
+                    return                        # time is up, nothing wrong
+                # The line can stay open while sending nothing, so hang up and redial
+                raise ConnectionError(f"silent for {SILENCE_SECONDS} seconds")
 
             msg = json.loads(raw)
             if "error" in msg:                    # e.g. a bad API key: give up properly
-                raise SystemExit(f"aisstream said: {msg['error']}")
+                raise SystemExit(f"The feed said: {msg['error']}")
 
             try:
                 handle_message(msg, positions, id_cards)
@@ -191,6 +200,9 @@ async def listen_once(positions, id_cards, stop_at):
 
 
 async def main():
+    if not API_KEY:
+        raise SystemExit("No OPENWATERS_TOKEN found. Add it to the repo's Actions secrets (or your .env file).")
+
     positions = {}
     id_cards = {}
     stop_at = time.monotonic() + LISTEN_SECONDS
@@ -204,8 +216,10 @@ async def main():
             print(f"Line dropped ({problem}). Reconnecting in 5 seconds...")
             await asyncio.sleep(5)
 
-    if not id_cards:
-        raise SystemExit("Heard nothing at all, so not saving. Is aisstream down?")
+    # Too few ships means a broken feed. Stop here, so the last good map stays up
+    if len(positions) < MIN_POSITIONS:
+        raise SystemExit(f"Only heard {len(positions)} positions and {len(id_cards)} ID cards "
+                         f"(need {MIN_POSITIONS} positions), so not saving. Is the feed down?")
 
     snapshot = build_snapshot(positions, id_cards)
 

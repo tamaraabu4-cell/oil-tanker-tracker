@@ -3,13 +3,13 @@ import json             # turns the feed's text into Python dictionaries
 import os
 import time
 
-import websockets       # the "phone line" to aisstream
+import websockets       # the "phone line" to the ship feed
 from dotenv import load_dotenv
 
 load_dotenv()                                   # reads your .env file
-API_KEY = os.environ["AISSTREAM_API_KEY"]
+API_KEY = os.environ["OPENWATERS_TOKEN"]
 
-URL = "wss://stream.aisstream.io/v0/stream"
+URL = "wss://ais.openwaters.io/v0/stream"
 
 # The patch of sea to listen to: [south-west corner], [north-east corner] as [latitude, longitude]
 ENGLISH_CHANNEL = [[49.0, -6.0], [51.5, 2.0]]
@@ -27,7 +27,7 @@ async def main():
     seen = {}   # ships already printed, keyed by their ID number (MMSI)
 
     async with websockets.connect(URL) as ws:
-        # Tell aisstream what we want. This must be sent within 3 seconds of connecting
+        # Tell the feed what we want. This must be sent within 3 seconds of connecting
         subscription = {
             "APIKey": API_KEY,
             "BoundingBoxes": [ENGLISH_CHANNEL],
@@ -46,7 +46,7 @@ async def main():
             msg = json.loads(raw)
 
             if "error" in msg:               # e.g. a wrong API key
-                print("aisstream said:", msg["error"])
+                print("The feed said:", msg["error"])
                 return
 
             if msg.get("MessageType") != "ShipStaticData":

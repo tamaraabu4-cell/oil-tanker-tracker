@@ -10,7 +10,7 @@ A full tanker sits lower in the water than an empty one. Counting full tankers m
 
 ## How it works
 
-1. **Listen:** connect to the free [aisstream.io](https://aisstream.io) feed and keep only tankers (AIS ship types 80–89).
+1. **Listen:** connect to the free [Open Waters AIS](https://openwaters.io/ais/) feed and keep only tankers (AIS ship types 80–89).
 2. **Filter:** keep crude-size ships (over 200 m) and skip gas carriers.
 3. **Judge:** compare how deep each ship sits now with how deep a ship of its size sits when full:
 
@@ -49,10 +49,10 @@ source .venv/bin/activate
 pip install websockets python-dotenv
 ```
 
-Create a `.env` file with your free aisstream.io key:
+Create a `.env` file with your free Open Waters token:
 
 ```
-AISSTREAM_API_KEY=your-key-here
+OPENWATERS_TOKEN=your-token-here
 ```
 
 Then:
@@ -67,4 +67,4 @@ python -m http.server 8000   # then open http://localhost:8000/map.html
 
 ## Data
 
-Ship data from [aisstream.io](https://aisstream.io) (free, in beta). Coverage comes mostly from coastal receivers, so ships far out at sea may be missing.
+Ship data from [Open Waters AIS](https://openwaters.io/ais/) (free for non-commercial use). Up to 23 December 2026 it came from aisstream.io, which closed on 31 December 2026. Coverage comes mostly from coastal receivers, so ships far out at sea may be missing.

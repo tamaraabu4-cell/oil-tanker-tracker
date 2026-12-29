@@ -28,7 +28,7 @@ jobs:
       - name: Listen for tankers
         run: python collect.py
         env:
-          AISSTREAM_API_KEY: ${{ secrets.AISSTREAM_API_KEY }}   # the locked box from step 3
+          OPENWATERS_TOKEN: ${{ secrets.OPENWATERS_TOKEN }}   # the locked box in the repo settings
 
       - name: Save the results
         run: |
