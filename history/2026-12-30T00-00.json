@@ -1,0 +1,63 @@
+{
+  "updated_utc": "2026-12-30T00:00:34+00:00",
+  "area": "English Channel & southern North Sea",
+  "boxes": [
+    [
+      [
+        49.0,
+        -6.0
+      ],
+      [
+        51.5,
+        2.0
+      ]
+    ],
+    [
+      [
+        51.0,
+        1.5
+      ],
+      [
+        53.5,
+        5.0
+      ]
+    ]
+  ],
+  "counts": {
+    "full": 0,
+    "empty": 1,
+    "unsure": 1
+  },
+  "ships": [
+    {
+      "mmsi": 636018456,
+      "name": "CIELO DI ROTTERDAM",
+      "size_class": "Aframax",
+      "length_m": 228,
+      "draught_m": 8.5,
+      "full_draught_m": 14.5,
+      "pct_full": 59,
+      "status": "empty",
+      "destination": "BEANR",
+      "lat": 51.38729333333333,
+      "lon": 4.210723333333333,
+      "speed_kn": 7.1,
+      "last_seen_utc": "2026-12-30 00:00:22.006789993 +0000 UTC"
+    },
+    {
+      "mmsi": 636026177,
+      "name": "HRIST",
+      "size_class": "Aframax",
+      "length_m": 249,
+      "draught_m": 9.3,
+      "full_draught_m": 14.5,
+      "pct_full": 64,
+      "status": "unsure",
+      "destination": "GIGIB",
+      "lat": 51.25031333333333,
+      "lon": 1.7975816666666666,
+      "speed_kn": 10,
+      "last_seen_utc": "2026-12-29 23:53:13 +0000 UTC"
+    }
+  ]
+}
