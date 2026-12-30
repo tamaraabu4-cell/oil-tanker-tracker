@@ -170,13 +170,13 @@ def write_summary():
     with open(SUMMARY_FILE, "w") as f:
         json.dump(rows, f, indent=1)
 
-async def listen_once(positions, id_cards, stop_at):
-    """One phone call to aisstream. Returns when time is up; raises if the line drops."""
+async def listen_once(kind, heard, positions, id_cards, stop_at):
+    """One phone call to the feed, for one kind of message. Returns when time is up; raises if the line drops."""
     async with websockets.connect(URL) as ws:
         subscription = {
             "APIKey": API_KEY,
             "BoundingBoxes": AREA_BOXES,
-            "FilterMessageTypes": ["PositionReport", "ShipStaticData"],
+            "FilterMessageTypes": [kind],
         }
         await ws.send(json.dumps(subscription))
 
@@ -193,10 +193,21 @@ async def listen_once(positions, id_cards, stop_at):
             if "error" in msg:                    # e.g. a bad API key: give up properly
                 raise SystemExit(f"The feed said: {msg['error']}")
 
+            heard[kind] += 1
             try:
                 handle_message(msg, positions, id_cards)
             except (KeyError, TypeError, AttributeError):
                 continue                          # a damaged message: skip it
+
+
+async def keep_listening(kind, heard, positions, id_cards, stop_at):
+    """Keep redialling until the time is up; the notebooks survive each hang-up."""
+    while time.monotonic() < stop_at:
+        try:
+            await listen_once(kind, heard, positions, id_cards, stop_at)
+        except (websockets.exceptions.WebSocketException, OSError) as problem:
+            print(f"{kind} line dropped ({problem}). Reconnecting in 5 seconds...")
+            await asyncio.sleep(5)
 
 
 async def main():
@@ -208,13 +219,12 @@ async def main():
     stop_at = time.monotonic() + LISTEN_SECONDS
     print(f"Listening to the {AREA_NAME} for {LISTEN_SECONDS // 60} minutes...")
 
-    # Keep redialling until the time is up; the two notebooks survive each hang-up
-    while time.monotonic() < stop_at:
-        try:
-            await listen_once(positions, id_cards, stop_at)
-        except (websockets.exceptions.WebSocketException, OSError) as problem:
-            print(f"Line dropped ({problem}). Reconnecting in 5 seconds...")
-            await asyncio.sleep(5)
+    # Two phone lines at once. The free plan allows 50 messages a second on each line, and
+    # ships send far more positions than ID cards, so the ID cards get a line to themselves.
+    heard = {"PositionReport": 0, "ShipStaticData": 0}
+    await asyncio.gather(*(keep_listening(kind, heard, positions, id_cards, stop_at) for kind in heard))
+    for kind, count in heard.items():
+        print(f"{kind}: {count} messages, {count / LISTEN_SECONDS:.0f} a second")
 
     # Too few ships means a broken feed. Stop here, so the last good map stays up
     if len(positions) < MIN_POSITIONS:
