@@ -1,0 +1,2130 @@
+{
+ "205104000": {
+  "name": "FLANDERS PIONEER",
+  "type": 80,
+  "length_m": 230,
+  "draught_m": 9.2,
+  "destination": "USHOU",
+  "card_utc": "2026-12-12T17:11:47+00:00"
+ },
+ "209356000": {
+  "name": "BORIS DAVYDOV",
+  "type": 80,
+  "length_m": 299,
+  "draught_m": 10.6,
+  "destination": "FOR ORDERS",
+  "card_utc": "2026-12-10T14:46:38+00:00"
+ },
+ "209508000": {
+  "name": "YURIY KUCHIEV",
+  "type": 80,
+  "length_m": 229,
+  "draught_m": 12.2,
+  "destination": "UNKNOWN",
+  "card_utc": "2026-12-15T08:56:41+00:00"
+ },
+ "211129120": {
+  "name": "SEADEVIL",
+  "type": 80,
+  "length_m": 200,
+  "draught_m": 8.4,
+  "destination": "FRBES",
+  "card_utc": "2026-11-30T02:11:25+00:00"
+ },
+ "215461000": {
+  "name": "MINERVA VERA",
+  "type": 80,
+  "length_m": 274,
+  "draught_m": 16.2,
+  "destination": "ANTIFER",
+  "card_utc": "2026-12-08T11:11:46+00:00"
+ },
+ "215497000": {
+  "name": "DAYTONA",
+  "type": 80,
+  "length_m": 249,
+  "draught_m": 13.3,
+  "destination": "FRLEH",
+  "card_utc": "2026-12-22T22:20:29+00:00"
+ },
+ "219029080": {
+  "name": "TORM KIRSTEN",
+  "type": 80,
+  "length_m": 254,
+  "draught_m": 14,
+  "destination": "FRLEH",
+  "card_utc": "2026-11-12T17:46:56+00:00"
+ },
+ "219036882": {
+  "name": "INGRID KNUTSEN",
+  "type": 80,
+  "length_m": 257,
+  "draught_m": 12.2,
+  "destination": "NLRTM",
+  "card_utc": "2026-12-19T08:19:33+00:00"
+ },
+ "219061000": {
+  "name": "SEAPEAK MERIDIAN",
+  "type": 80,
+  "length_m": 286,
+  "draught_m": 9.6,
+  "destination": "FOR ORDER",
+  "card_utc": "2026-11-14T16:00:36+00:00"
+ },
+ "219312000": {
+  "name": "EVA MAERSK",
+  "type": 80,
+  "length_m": 274,
+  "draught_m": 15.9,
+  "destination": "NLRTM",
+  "card_utc": "2026-12-17T16:52:21+00:00"
+ },
+ "219315000": {
+  "name": "EFFIE MAERSK",
+  "type": 80,
+  "length_m": 273,
+  "draught_m": 9.8,
+  "destination": "NLRTM D 84",
+  "card_utc": "2026-12-12T01:49:47+00:00"
+ },
+ "219332000": {
+  "name": "DAN CISNE",
+  "type": 80,
+  "length_m": 207,
+  "draught_m": 12.5,
+  "destination": "NLRTM",
+  "card_utc": "2026-11-22T00:38:00+00:00"
+ },
+ "219490000": {
+  "name": "TORM EMILIE",
+  "type": 80,
+  "length_m": 228,
+  "draught_m": 8,
+  "destination": "ITMLZ",
+  "card_utc": "2026-12-16T04:35:34+00:00"
+ },
+ "219772000": {
+  "name": "TORM HELGA",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 14.1,
+  "destination": "FRLEH",
+  "card_utc": "2026-12-07T01:31:19+00:00"
+ },
+ "219773000": {
+  "name": "TORM HEDWIG",
+  "type": 80,
+  "length_m": 249,
+  "draught_m": 14.1,
+  "destination": "NLRTM",
+  "card_utc": "2026-12-12T01:49:47+00:00"
+ },
+ "228421600": {
+  "name": "LECH KACZYNSKI",
+  "type": 80,
+  "length_m": 299,
+  "draught_m": 9.5,
+  "destination": "USPLQ",
+  "card_utc": "2026-12-21T09:24:09+00:00"
+ },
+ "228421700": {
+  "name": "GRAZYNA GESICKA",
+  "type": 80,
+  "length_m": 299,
+  "draught_m": 10.2,
+  "destination": "USMSY",
+  "card_utc": "2026-12-18T06:56:01+00:00"
+ },
+ "228432700": {
+  "name": "SAINT BARBARA",
+  "type": 80,
+  "length_m": 299,
+  "draught_m": 11.5,
+  "destination": "PLSWI",
+  "card_utc": "2026-11-22T08:20:35+00:00"
+ },
+ "228451900": {
+  "name": "ORION BOHEMIA",
+  "type": 80,
+  "length_m": 299,
+  "draught_m": 9.2,
+  "destination": "SABINE PASS",
+  "card_utc": "2026-11-28T13:25:49+00:00"
+ },
+ "228464700": {
+  "name": "BARZAN",
+  "type": 80,
+  "length_m": 299,
+  "draught_m": 11.3,
+  "destination": "FOR ORDERS",
+  "card_utc": "2026-12-09T07:55:03+00:00"
+ },
+ "228505900": {
+  "name": "RIAS BAIXAS KNUTSEN",
+  "type": 80,
+  "length_m": 299,
+  "draught_m": 11.7,
+  "destination": "FIINK",
+  "card_utc": "2026-12-08T00:03:11+00:00"
+ },
+ "230687000": {
+  "name": "JAARLI",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 11.8,
+  "destination": "NLRTM",
+  "card_utc": "2026-11-29T02:27:44+00:00"
+ },
+ "232012087": {
+  "name": "VS PROMISE",
+  "type": 80,
+  "length_m": 228,
+  "draught_m": 9.9,
+  "destination": "NLRTM",
+  "card_utc": "2026-11-12T08:14:26+00:00"
+ },
+ "235076275": {
+  "name": "EAGLE HELSINKI",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 13.3,
+  "destination": "FRLEH",
+  "card_utc": "2026-11-30T02:11:25+00:00"
+ },
+ "235103057": {
+  "name": "INGRID KNUTSEN",
+  "type": 80,
+  "length_m": 257,
+  "draught_m": 11.3,
+  "destination": "NLRTM",
+  "card_utc": "2026-11-22T16:35:29+00:00"
+ },
+ "235108528": {
+  "name": "KMARIN RESOURCE",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 11.3,
+  "destination": "NLRTM",
+  "card_utc": "2026-11-28T04:09:40+00:00"
+ },
+ "235108529": {
+  "name": "KMARIN RIGOUR",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 14.3,
+  "destination": "GBFAW",
+  "card_utc": "2026-11-30T02:11:25+00:00"
+ },
+ "235108532": {
+  "name": "KMARIN REGARD",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 14.7,
+  "destination": "NLRTM",
+  "card_utc": "2026-12-08T00:03:11+00:00"
+ },
+ "240243000": {
+  "name": "MARAN MELINA",
+  "type": 80,
+  "length_m": 274,
+  "draught_m": 16.1,
+  "destination": "NLRTM",
+  "card_utc": "2026-12-05T11:04:53+00:00"
+ },
+ "240447000": {
+  "name": "AMALTHEA",
+  "type": 80,
+  "length_m": 248,
+  "draught_m": 9,
+  "destination": "FOR ORDERS",
+  "card_utc": "2026-11-28T04:09:40+00:00"
+ },
+ "240547000": {
+  "name": "PROMITHEAS",
+  "type": 80,
+  "length_m": 249,
+  "draught_m": 8.5,
+  "destination": "USCRP",
+  "card_utc": "2026-12-08T00:03:11+00:00"
+ },
+ "240565000": {
+  "name": "PROPONTIS",
+  "type": 80,
+  "length_m": 249,
+  "draught_m": 11.5,
+  "destination": "GBFAW",
+  "card_utc": "2026-12-15T08:56:41+00:00"
+ },
+ "240894000": {
+  "name": "MARAN PENELOPE",
+  "type": 80,
+  "length_m": 274,
+  "draught_m": 9.5,
+  "destination": "GIGIB",
+  "card_utc": "2026-12-17T16:52:21+00:00"
+ },
+ "240955000": {
+  "name": "VIOLANDO",
+  "type": 80,
+  "length_m": 274,
+  "draught_m": 14.9,
+  "destination": "NLROT",
+  "card_utc": "2026-12-20T18:46:46+00:00"
+ },
+ "241096000": {
+  "name": "MARAN MENELAUS",
+  "type": 80,
+  "length_m": 274,
+  "draught_m": 9.5,
+  "destination": "GIGIB (GIBRALTAR)",
+  "card_utc": "2026-12-20T22:43:53+00:00"
+ },
+ "241293000": {
+  "name": "AMAZON VIRTUE",
+  "type": 80,
+  "length_m": 228,
+  "draught_m": 11.9,
+  "destination": "NLRTM",
+  "card_utc": "2026-12-22T17:08:08+00:00"
+ },
+ "241348000": {
+  "name": "ARETEA",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 13,
+  "destination": "FRLEH",
+  "card_utc": "2026-12-22T17:08:08+00:00"
+ },
+ "241368000": {
+  "name": "SEA TOPAZ",
+  "type": 80,
+  "length_m": 270,
+  "draught_m": 16.3,
+  "destination": "FRLEH",
+  "card_utc": "2026-12-20T06:46:49+00:00"
+ },
+ "241604000": {
+  "name": "MINERVA ZENOBIA",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 8.2,
+  "destination": "NLRTM",
+  "card_utc": "2026-11-29T02:27:44+00:00"
+ },
+ "241649000": {
+  "name": "HOMERIC",
+  "type": 80,
+  "length_m": 274,
+  "draught_m": 15.7,
+  "destination": "NLRTM",
+  "card_utc": "2026-11-21T02:40:32+00:00"
+ },
+ "241712000": {
+  "name": "WOODSIDECHARLESALLEN",
+  "type": 80,
+  "length_m": 295,
+  "draught_m": 9.5,
+  "destination": "USCRP",
+  "card_utc": "2026-12-05T11:04:53+00:00"
+ },
+ "241714000": {
+  "name": "MARAN ASPASIA",
+  "type": 80,
+  "length_m": 274,
+  "draught_m": 16.9,
+  "destination": "NLRTM",
+  "card_utc": "2026-11-22T22:43:37+00:00"
+ },
+ "241730000": {
+  "name": "SEA URCHIN",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 9,
+  "destination": "FLUSHING NL",
+  "card_utc": "2026-12-12T17:11:47+00:00"
+ },
+ "241771000": {
+  "name": "PACIFIC",
+  "type": 80,
+  "length_m": 274,
+  "draught_m": 9.5,
+  "destination": "NLRTM",
+  "card_utc": "2026-12-13T07:05:22+00:00"
+ },
+ "241777000": {
+  "name": "KRITI FUTURE",
+  "type": 80,
+  "length_m": 274,
+  "draught_m": 9.5,
+  "destination": "GRPIR FOR ORDERS",
+  "card_utc": "2026-11-12T23:49:55+00:00"
+ },
+ "241778000": {
+  "name": "SEA AMETHYST",
+  "type": 80,
+  "length_m": 277,
+  "draught_m": 16.2,
+  "destination": "NLRTM",
+  "card_utc": "2026-12-05T11:04:53+00:00"
+ },
+ "241940000": {
+  "name": "ASKLIPIOS",
+  "type": 80,
+  "length_m": 299,
+  "draught_m": 11.5,
+  "destination": "FOR ORDERS",
+  "card_utc": "2026-11-26T20:26:24+00:00"
+ },
+ "241962000": {
+  "name": "SEA WHALE",
+  "type": 80,
+  "length_m": 249,
+  "draught_m": 14.7,
+  "destination": "NLRTM",
+  "card_utc": "2026-11-19T02:50:25+00:00"
+ },
+ "241987000": {
+  "name": "DANUTA SIEDZIKOWNA-I",
+  "type": 80,
+  "length_m": 295,
+  "draught_m": 10,
+  "destination": "ENGLISH CHANNEL",
+  "card_utc": "2026-12-11T07:51:00+00:00"
+ },
+ "246295000": {
+  "name": "THRESHER",
+  "type": 80,
+  "length_m": 200,
+  "draught_m": 2.7,
+  "destination": "SCHENENINGEN",
+  "card_utc": "2026-12-22T22:20:29+00:00"
+ },
+ "248022000": {
+  "name": "STAVANGER TS",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 8.6,
+  "destination": "NOSTU",
+  "card_utc": "2026-12-04T19:26:36+00:00"
+ },
+ "248053000": {
+  "name": "PSERIMOS",
+  "type": 80,
+  "length_m": 249,
+  "draught_m": 8.8,
+  "destination": "USCRP",
+  "card_utc": "2026-11-19T02:50:25+00:00"
+ },
+ "248119000": {
+  "name": "SEAVOYAGER",
+  "type": 80,
+  "length_m": 274,
+  "draught_m": 9.5,
+  "destination": "FOR ORDERS",
+  "card_utc": "2026-11-20T02:35:00+00:00"
+ },
+ "248125000": {
+  "name": "SEARACER",
+  "type": 80,
+  "length_m": 274,
+  "draught_m": 15.5,
+  "destination": "NLRTM",
+  "card_utc": "2026-11-14T06:36:17+00:00"
+ },
+ "248155000": {
+  "name": "SEAJEWEL",
+  "type": 80,
+  "length_m": 274,
+  "draught_m": 8.6,
+  "destination": "NLRTM",
+  "card_utc": "2026-12-04T19:26:36+00:00"
+ },
+ "248467000": {
+  "name": "MINERVA ALKISTIS",
+  "type": 80,
+  "length_m": 249,
+  "draught_m": 9,
+  "destination": "NLVLI",
+  "card_utc": "2026-12-08T22:38:15+00:00"
+ },
+ "248531000": {
+  "name": "ARISTEA",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 9,
+  "destination": "IEWHI",
+  "card_utc": "2026-12-17T10:19:57+00:00"
+ },
+ "248686000": {
+  "name": "ORION SAINT",
+  "type": 80,
+  "length_m": 290,
+  "draught_m": 11.6,
+  "destination": "FOR ORDERS",
+  "card_utc": "2026-12-22T17:08:08+00:00"
+ },
+ "248895000": {
+  "name": "ALYARMOUK",
+  "type": 80,
+  "length_m": 249,
+  "draught_m": 14.2,
+  "destination": "EGPSD",
+  "card_utc": "2026-12-22T01:47:22+00:00"
+ },
+ "248993000": {
+  "name": "MINERVA ALICE",
+  "type": 80,
+  "length_m": 254,
+  "draught_m": 13.8,
+  "destination": "FOR ORDERS",
+  "card_utc": "2026-11-30T02:11:25+00:00"
+ },
+ "249015000": {
+  "name": "ISABELLA",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 13.5,
+  "destination": "FRLEH",
+  "card_utc": "2026-11-20T20:42:07+00:00"
+ },
+ "249279000": {
+  "name": "YPAPANTI",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 8,
+  "destination": "NLVLI",
+  "card_utc": "2026-11-13T06:58:43+00:00"
+ },
+ "249430000": {
+  "name": "BEAUFORT",
+  "type": 80,
+  "length_m": 205,
+  "draught_m": 8.7,
+  "destination": "DEBRB",
+  "card_utc": "2026-11-12T08:14:26+00:00"
+ },
+ "249534000": {
+  "name": "TENARO",
+  "type": 80,
+  "length_m": 228,
+  "draught_m": 8.2,
+  "destination": "GIBRALTAR",
+  "card_utc": "2026-11-28T04:09:40+00:00"
+ },
+ "249693000": {
+  "name": "SEARUBY",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 14.2,
+  "destination": "DEWVN",
+  "card_utc": "2026-11-24T02:31:02+00:00"
+ },
+ "249694000": {
+  "name": "SEACALM",
+  "type": 80,
+  "length_m": 237,
+  "draught_m": 8.3,
+  "destination": "NLRTM",
+  "card_utc": "2026-12-13T07:05:22+00:00"
+ },
+ "249857000": {
+  "name": "WAIKIKI",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 13.7,
+  "destination": "NLRTM",
+  "card_utc": "2026-12-20T22:43:53+00:00"
+ },
+ "249948000": {
+  "name": "PARTHENON TS",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 8.9,
+  "destination": "PTSET",
+  "card_utc": "2026-11-27T03:07:24+00:00"
+ },
+ "249986000": {
+  "name": "SEARUNNER",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 13.2,
+  "destination": "NLRTM",
+  "card_utc": "2026-12-18T23:03:16+00:00"
+ },
+ "249997000": {
+  "name": "KYRAKATINGO",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 8.6,
+  "destination": "GBTEE",
+  "card_utc": "2026-11-12T08:14:26+00:00"
+ },
+ "255806024": {
+  "name": "MONTE URQUIOLA",
+  "type": 80,
+  "length_m": 274,
+  "draught_m": 15.5,
+  "destination": "ROTTERDAM FOR ORDERS",
+  "card_utc": "2026-11-15T16:33:06+00:00"
+ },
+ "256047000": {
+  "name": "MINERVA AMORGOS",
+  "type": 80,
+  "length_m": 293,
+  "draught_m": 10,
+  "destination": "US GULF",
+  "card_utc": "2026-11-19T20:58:02+00:00"
+ },
+ "256376000": {
+  "name": "HLS CARTAGENA",
+  "type": 80,
+  "length_m": 295,
+  "draught_m": 11.3,
+  "destination": "USCMU",
+  "card_utc": "2026-12-13T23:06:56+00:00"
+ },
+ "256550000": {
+  "name": "AGIOS GERASIMOS",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 8.6,
+  "destination": "DKSKA",
+  "card_utc": "2026-11-27T12:55:39+00:00"
+ },
+ "256759000": {
+  "name": "CLEAN MISTRAL",
+  "type": 80,
+  "length_m": 300,
+  "draught_m": 11.6,
+  "destination": "FOR ORDERS",
+  "card_utc": "2026-12-21T02:30:11+00:00"
+ },
+ "256869000": {
+  "name": "SEA JADE",
+  "type": 80,
+  "length_m": 336,
+  "draught_m": 15.4,
+  "destination": "NLRTM MOT",
+  "card_utc": "2026-12-01T21:43:58+00:00"
+ },
+ "256954000": {
+  "name": "SEAMAGIC",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 9.5,
+  "destination": "NLRTM",
+  "card_utc": "2026-12-01T21:43:58+00:00"
+ },
+ "259106000": {
+  "name": "TP AFFINITY",
+  "type": 80,
+  "length_m": 252,
+  "draught_m": 13.7,
+  "destination": "GBFAW",
+  "card_utc": "2026-12-07T01:31:19+00:00"
+ },
+ "273120230": {
+  "name": "SAPFIR",
+  "type": 80,
+  "length_m": 240,
+  "draught_m": 14.9,
+  "destination": "EGPSD",
+  "card_utc": "2026-12-01T21:43:58+00:00"
+ },
+ "273124520": {
+  "name": "GELIOS",
+  "type": 80,
+  "length_m": 245,
+  "draught_m": 9.3,
+  "destination": "EGSUZ",
+  "card_utc": "2026-11-22T22:43:37+00:00"
+ },
+ "273124530": {
+  "name": "GARNIZON",
+  "type": 80,
+  "length_m": 274,
+  "draught_m": 14.7,
+  "destination": "PORT SAID",
+  "card_utc": "2026-11-12T07:50:36+00:00"
+ },
+ "273125420": {
+  "name": "REGLAMENT",
+  "type": 80,
+  "length_m": 244,
+  "draught_m": 14.9,
+  "destination": "SINGAPORE",
+  "card_utc": "2026-12-15T08:56:41+00:00"
+ },
+ "273125720": {
+  "name": "DEMANTOID",
+  "type": 80,
+  "length_m": 245,
+  "draught_m": 14.8,
+  "destination": "SGSIN",
+  "card_utc": "2026-11-28T04:09:40+00:00"
+ },
+ "273129330": {
+  "name": "SERDOLIK",
+  "type": 80,
+  "length_m": 241,
+  "draught_m": 14.5,
+  "destination": "SGSIN",
+  "card_utc": "2026-11-27T03:07:24+00:00"
+ },
+ "273259630": {
+  "name": "SAKHALIN",
+  "type": 80,
+  "length_m": 244,
+  "draught_m": 13.7,
+  "destination": "TO ORDER",
+  "card_utc": "2026-12-05T02:05:18+00:00"
+ },
+ "273279660": {
+  "name": "VULKAN",
+  "type": 80,
+  "length_m": 251,
+  "draught_m": 8.5,
+  "destination": "EESLM",
+  "card_utc": "2026-11-29T02:27:44+00:00"
+ },
+ "309368000": {
+  "name": "AMBROSIA",
+  "type": 80,
+  "length_m": 239,
+  "draught_m": 8.1,
+  "destination": "NLVLI",
+  "card_utc": "2026-12-06T01:56:27+00:00"
+ },
+ "311000225": {
+  "name": "TARBET SPIRIT",
+  "type": 80,
+  "length_m": 244,
+  "draught_m": 8.8,
+  "destination": "FOR ORDERS",
+  "card_utc": "2026-12-06T10:43:54+00:00"
+ },
+ "311000251": {
+  "name": "COMET",
+  "type": 80,
+  "length_m": 225,
+  "draught_m": 8,
+  "destination": "USHOU",
+  "card_utc": "2026-11-18T20:51:57+00:00"
+ },
+ "311000277": {
+  "name": "ESTRELLA",
+  "type": 80,
+  "length_m": 229,
+  "draught_m": 8.3,
+  "destination": "NOSTU",
+  "card_utc": "2026-12-20T06:46:49+00:00"
+ },
+ "311000306": {
+  "name": "ALFA BALTICA",
+  "type": 80,
+  "length_m": 229,
+  "draught_m": 8.2,
+  "destination": "NLSCE",
+  "card_utc": "2026-11-30T02:11:25+00:00"
+ },
+ "311000379": {
+  "name": "CONSTITUTION",
+  "type": 80,
+  "length_m": 225,
+  "draught_m": 12,
+  "destination": "NLTNZ",
+  "card_utc": "2026-12-08T22:38:15+00:00"
+ },
+ "311000548": {
+  "name": "EDUARD TOLL",
+  "type": 80,
+  "length_m": 299,
+  "draught_m": 11,
+  "destination": "FOR ORDERS",
+  "card_utc": "2026-12-17T10:19:57+00:00"
+ },
+ "311000580": {
+  "name": "SOHSHU MARU",
+  "type": 80,
+  "length_m": 300,
+  "draught_m": 11.5,
+  "destination": "FRDKK",
+  "card_utc": "2026-12-18T23:03:16+00:00"
+ },
+ "311000631": {
+  "name": "NIKOLAY YEVGENOV",
+  "type": 80,
+  "length_m": 299,
+  "draught_m": 10.9,
+  "destination": "FOR ORDERS",
+  "card_utc": "2026-11-14T06:36:17+00:00"
+ },
+ "311000634": {
+  "name": "YAKOV GAKKEL",
+  "type": 80,
+  "length_m": 299,
+  "draught_m": 11.9,
+  "destination": "FOR ORDERS",
+  "card_utc": "2026-12-19T02:29:59+00:00"
+ },
+ "311000765": {
+  "name": "SWORD",
+  "type": 80,
+  "length_m": 228,
+  "draught_m": 14.4,
+  "destination": "NLRTM",
+  "card_utc": "2026-12-22T01:47:22+00:00"
+ },
+ "311000766": {
+  "name": "LANCING",
+  "type": 80,
+  "length_m": 228,
+  "draught_m": 14.4,
+  "destination": "GBTEE",
+  "card_utc": "2026-12-17T21:30:52+00:00"
+ },
+ "311000971": {
+  "name": "MARAN WAVE",
+  "type": 80,
+  "length_m": 245,
+  "draught_m": 10.4,
+  "destination": "NLRTM",
+  "card_utc": "2026-12-06T01:56:27+00:00"
+ },
+ "311000974": {
+  "name": "MARAN WIND",
+  "type": 80,
+  "length_m": 245,
+  "draught_m": 13.3,
+  "destination": "FRLEH",
+  "card_utc": "2026-12-22T22:20:29+00:00"
+ },
+ "311001298": {
+  "name": "PENELOPE",
+  "type": 80,
+  "length_m": 244,
+  "draught_m": 13.5,
+  "destination": "NLRTM",
+  "card_utc": "2026-11-18T13:16:11+00:00"
+ },
+ "311001585": {
+  "name": "MARAN TIDE",
+  "type": 80,
+  "length_m": 277,
+  "draught_m": 9.5,
+  "destination": "GULLFAKS O/F",
+  "card_utc": "2026-12-06T01:56:27+00:00"
+ },
+ "311001594": {
+  "name": "MARAN CURRENT",
+  "type": 80,
+  "length_m": 277,
+  "draught_m": 9.5,
+  "destination": "NORNE O/F",
+  "card_utc": "2026-12-18T14:12:21+00:00"
+ },
+ "311001681": {
+  "name": "LAKE MODRO",
+  "type": 80,
+  "length_m": 295,
+  "draught_m": 11.6,
+  "destination": "PLSWI",
+  "card_utc": "2026-12-18T23:03:16+00:00"
+ },
+ "311002013": {
+  "name": "QUOTA",
+  "type": 80,
+  "length_m": 274,
+  "draught_m": 14.9,
+  "destination": "FOR ORDERS",
+  "card_utc": "2026-12-18T14:12:21+00:00"
+ },
+ "311002519": {
+  "name": "LE HANG",
+  "type": 80,
+  "length_m": 244,
+  "draught_m": 15,
+  "destination": "SINGAPORE",
+  "card_utc": "2026-12-19T08:19:33+00:00"
+ },
+ "311027400": {
+  "name": "MARAN SCOTT",
+  "type": 80,
+  "length_m": 248,
+  "draught_m": 7,
+  "destination": "NLRTM",
+  "card_utc": "2026-11-25T05:39:50+00:00"
+ },
+ "311027600": {
+  "name": "MARAN PEARY",
+  "type": 80,
+  "length_m": 249,
+  "draught_m": 12.2,
+  "destination": "NLRTM",
+  "card_utc": "2026-12-08T11:11:46+00:00"
+ },
+ "311027700": {
+  "name": "MARAN AMUNDSEN",
+  "type": 80,
+  "length_m": 249,
+  "draught_m": 9.2,
+  "destination": "GBMCD",
+  "card_utc": "2026-12-18T19:11:50+00:00"
+ },
+ "311046300": {
+  "name": "FORTALEZA KNUTSEN",
+  "type": 80,
+  "length_m": 247,
+  "draught_m": 12.5,
+  "destination": "FRLEH",
+  "card_utc": "2026-12-22T22:20:29+00:00"
+ },
+ "311073800": {
+  "name": "EURO",
+  "type": 80,
+  "length_m": 274,
+  "draught_m": 9.5,
+  "destination": "GYGEO",
+  "card_utc": "2026-12-05T02:05:18+00:00"
+ },
+ "311256000": {
+  "name": "EVRIDIKI",
+  "type": 80,
+  "length_m": 228,
+  "draught_m": 11.7,
+  "destination": "NLRTM",
+  "card_utc": "2026-11-24T02:31:02+00:00"
+ },
+ "314001105": {
+  "name": "MT AVINA",
+  "type": 80,
+  "length_m": 248,
+  "draught_m": 14.3,
+  "destination": "SGSIN",
+  "card_utc": "2026-11-24T02:31:02+00:00"
+ },
+ "314204000": {
+  "name": "GOLD TIDE",
+  "type": 80,
+  "length_m": 245,
+  "draught_m": 9,
+  "destination": "SKAGEN_PILOT STATION",
+  "card_utc": "2026-11-22T00:38:00+00:00"
+ },
+ "314362000": {
+  "name": "SEA PARROT",
+  "type": 80,
+  "length_m": 277,
+  "draught_m": 15,
+  "destination": "FOR ORDERS",
+  "card_utc": "2026-12-16T16:16:48+00:00"
+ },
+ "352001786": {
+  "name": "NEW APEX",
+  "type": 80,
+  "length_m": 293,
+  "draught_m": 9.4,
+  "destination": "USLCH",
+  "card_utc": "2026-11-26T20:26:24+00:00"
+ },
+ "352003576": {
+  "name": "VST OCEANIA",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 9,
+  "destination": "FOR ORDERS",
+  "card_utc": "2026-11-22T22:43:37+00:00"
+ },
+ "352005520": {
+  "name": "KAI 1",
+  "type": 80,
+  "length_m": 244,
+  "draught_m": 8.5,
+  "destination": "FOR ORDERS",
+  "card_utc": "2026-12-11T07:51:00+00:00"
+ },
+ "352006279": {
+  "name": "LUCENT PATHFINDER",
+  "type": 80,
+  "length_m": 230,
+  "draught_m": 11.3,
+  "destination": "NLTNZ",
+  "card_utc": "2026-12-22T22:20:29+00:00"
+ },
+ "352006655": {
+  "name": "ASP LUCY",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 12.5,
+  "destination": "JORF LASFER,MORROCO",
+  "card_utc": "2026-11-25T17:35:17+00:00"
+ },
+ "352007049": {
+  "name": "MELICERTES",
+  "type": 80,
+  "length_m": 295,
+  "draught_m": 9.7,
+  "destination": "FOR ORDERS",
+  "card_utc": "2026-12-09T07:55:03+00:00"
+ },
+ "353727000": {
+  "name": "LILAC PROMENADE",
+  "type": 80,
+  "length_m": 230,
+  "draught_m": 10.4,
+  "destination": "NLTNZ",
+  "card_utc": "2026-12-18T19:11:50+00:00"
+ },
+ "354290000": {
+  "name": "PAROS",
+  "type": 80,
+  "length_m": 247,
+  "draught_m": 8.3,
+  "destination": "WANDELAAR",
+  "card_utc": "2026-11-26T02:00:20+00:00"
+ },
+ "355600000": {
+  "name": "KARAVAS",
+  "type": 80,
+  "length_m": 244,
+  "draught_m": 12.3,
+  "destination": "NLRTM",
+  "card_utc": "2026-11-15T22:59:49+00:00"
+ },
+ "373594000": {
+  "name": "SEA STAR",
+  "type": 80,
+  "length_m": 249,
+  "draught_m": 8.5,
+  "destination": "FOR ORDERS",
+  "card_utc": "2026-12-18T14:12:21+00:00"
+ },
+ "374007000": {
+  "name": "SEA BEAUTY",
+  "type": 80,
+  "length_m": 277,
+  "draught_m": 12.2,
+  "destination": "SINGAPORE",
+  "card_utc": "2026-12-22T22:20:29+00:00"
+ },
+ "412706000": {
+  "name": "YUAN LAN WAN",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 8.8,
+  "destination": "GIBRALTAL",
+  "card_utc": "2026-12-20T22:43:53+00:00"
+ },
+ "414476000": {
+  "name": "YUAN NAN HAI",
+  "type": 80,
+  "length_m": 275,
+  "draught_m": 15.6,
+  "destination": "GOTHENBURG",
+  "card_utc": "2026-11-23T03:57:58+00:00"
+ },
+ "419002085": {
+  "name": "CAVALRY",
+  "type": 80,
+  "length_m": 274,
+  "draught_m": 15.6,
+  "destination": "SEBRO",
+  "card_utc": "2026-12-12T01:49:47+00:00"
+ },
+ "461000219": {
+  "name": "AMAZON",
+  "type": 80,
+  "length_m": 244,
+  "draught_m": 8.5,
+  "destination": "FOR ORDERS",
+  "card_utc": "2026-11-19T02:50:25+00:00"
+ },
+ "461000238": {
+  "name": "AMULET",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 9,
+  "destination": "FOR ORDERS",
+  "card_utc": "2026-12-04T10:31:21+00:00"
+ },
+ "461000252": {
+  "name": "CARMA",
+  "type": 80,
+  "length_m": 244,
+  "draught_m": 8.2,
+  "destination": "RUMMK",
+  "card_utc": "2026-11-22T22:43:37+00:00"
+ },
+ "461000253": {
+  "name": "CAMEL",
+  "type": 80,
+  "length_m": 243,
+  "draught_m": 8,
+  "destination": "FOR ORDERS",
+  "card_utc": "2026-11-28T13:25:49+00:00"
+ },
+ "461000254": {
+  "name": "NOMAD",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 9.7,
+  "destination": "EGPSD",
+  "card_utc": "2026-12-08T00:03:11+00:00"
+ },
+ "477043500": {
+  "name": "VICTORY VENTURE",
+  "type": 80,
+  "length_m": 247,
+  "draught_m": 12,
+  "destination": "HOUSTON USA",
+  "card_utc": "2026-11-18T20:51:57+00:00"
+ },
+ "477134800": {
+  "name": "OCEAN INSPIRATION",
+  "type": 80,
+  "length_m": 295,
+  "draught_m": 11.3,
+  "destination": "DEWVN",
+  "card_utc": "2026-11-16T06:42:12+00:00"
+ },
+ "477165800": {
+  "name": "TIANSHAN",
+  "type": 80,
+  "length_m": 295,
+  "draught_m": 11.5,
+  "destination": "NLRTM",
+  "card_utc": "2026-12-21T02:30:11+00:00"
+ },
+ "477212700": {
+  "name": "SEA CREATION",
+  "type": 80,
+  "length_m": 295,
+  "draught_m": 10,
+  "destination": "FOR ORDERS",
+  "card_utc": "2026-12-06T19:32:58+00:00"
+ },
+ "477309900": {
+  "name": "NIKOLAY YEVGENOV",
+  "type": 80,
+  "length_m": 299,
+  "draught_m": 12.1,
+  "destination": "FRMTX",
+  "card_utc": "2026-12-18T00:59:40+00:00"
+ },
+ "477310100": {
+  "name": "YAKOV GAKKEL",
+  "type": 80,
+  "length_m": 299,
+  "draught_m": 10.8,
+  "destination": "FOR ORDERS",
+  "card_utc": "2026-12-21T02:30:11+00:00"
+ },
+ "525501972": {
+  "name": "JENGGALA NASSIM",
+  "type": 80,
+  "length_m": 275,
+  "draught_m": 14.1,
+  "destination": "GBFAW",
+  "card_utc": "2026-12-22T01:47:22+00:00"
+ },
+ "538003882": {
+  "name": "DUBAI ANGEL",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 8,
+  "destination": "GBTEE",
+  "card_utc": "2026-12-20T18:46:46+00:00"
+ },
+ "538004172": {
+  "name": "DUBAI ATTRACTION",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 13.2,
+  "destination": "GBFAW",
+  "card_utc": "2026-11-27T03:07:24+00:00"
+ },
+ "538004508": {
+  "name": "ALTAI",
+  "type": 80,
+  "length_m": 249,
+  "draught_m": 8,
+  "destination": "FOR ORDERS",
+  "card_utc": "2026-11-15T16:33:06+00:00"
+ },
+ "538005384": {
+  "name": "STI ELYSEES",
+  "type": 80,
+  "length_m": 256,
+  "draught_m": 14.8,
+  "destination": "NLRTM",
+  "card_utc": "2026-11-15T06:45:33+00:00"
+ },
+ "538005819": {
+  "name": "STI GRATITUDE",
+  "type": 80,
+  "length_m": 249,
+  "draught_m": 14.5,
+  "destination": "PLGDN",
+  "card_utc": "2026-11-23T15:05:42+00:00"
+ },
+ "538005825": {
+  "name": "STI GAUNTLET",
+  "type": 80,
+  "length_m": 249,
+  "draught_m": 13.5,
+  "destination": "FRLEH",
+  "card_utc": "2026-12-23T02:46:04+00:00"
+ },
+ "538005826": {
+  "name": "STI GLADIATOR",
+  "type": 80,
+  "length_m": 249,
+  "draught_m": 8.5,
+  "destination": "LYESI",
+  "card_utc": "2026-12-20T06:46:49+00:00"
+ },
+ "538006077": {
+  "name": "STI SOLACE",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 9,
+  "destination": "DZSKI",
+  "card_utc": "2026-11-22T22:43:37+00:00"
+ },
+ "538006081": {
+  "name": "STI SUPREME",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 11.1,
+  "destination": "NLAMS",
+  "card_utc": "2026-12-22T22:20:29+00:00"
+ },
+ "538006082": {
+  "name": "STI STABILITY",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 14.3,
+  "destination": "BEANR",
+  "card_utc": "2026-12-30T00:15:18+00:00"
+ },
+ "538006197": {
+  "name": "ADVANTAGE SPICE",
+  "type": 80,
+  "length_m": 274,
+  "draught_m": 15.8,
+  "destination": "DKSKA",
+  "card_utc": "2026-11-22T22:43:37+00:00"
+ },
+ "538006216": {
+  "name": "DUBAI GOLD",
+  "type": 80,
+  "length_m": 228,
+  "draught_m": 8,
+  "destination": "NLRTM",
+  "card_utc": "2026-12-12T01:49:47+00:00"
+ },
+ "538006343": {
+  "name": "STI SPIGA",
+  "type": 80,
+  "length_m": 256,
+  "draught_m": 13.3,
+  "destination": "NLRTM",
+  "card_utc": "2026-11-22T16:35:29+00:00"
+ },
+ "538006769": {
+  "name": "FRONT LYNX",
+  "type": 80,
+  "length_m": 252,
+  "draught_m": 9,
+  "destination": "GIBRALTAR",
+  "card_utc": "2026-12-01T21:43:58+00:00"
+ },
+ "538006771": {
+  "name": "FRONT LEOPARD",
+  "type": 80,
+  "length_m": 252,
+  "draught_m": 8.5,
+  "destination": "GBSFW",
+  "card_utc": "2026-12-23T02:46:04+00:00"
+ },
+ "538006922": {
+  "name": "PACIFIC NAFSIKA",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 8.5,
+  "destination": "EESLM",
+  "card_utc": "2026-12-18T23:03:16+00:00"
+ },
+ "538007007": {
+  "name": "FRONT ALTAIR",
+  "type": 80,
+  "length_m": 251,
+  "draught_m": 9,
+  "destination": "FOR ORDERS",
+  "card_utc": "2026-12-21T19:23:34+00:00"
+ },
+ "538007563": {
+  "name": "FREUD",
+  "type": 80,
+  "length_m": 276,
+  "draught_m": 9.3,
+  "destination": "FOR ORDERS",
+  "card_utc": "2026-12-18T23:03:16+00:00"
+ },
+ "538007848": {
+  "name": "BOCCADASSE",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 14.6,
+  "destination": "NLRTM",
+  "card_utc": "2026-12-01T02:47:27+00:00"
+ },
+ "538007916": {
+  "name": "POLAR BRIGHT",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 8.5,
+  "destination": "EGSKT",
+  "card_utc": "2026-12-07T10:08:45+00:00"
+ },
+ "538008771": {
+  "name": "BALEEN",
+  "type": 80,
+  "length_m": 228,
+  "draught_m": 13.5,
+  "destination": "AOLAD",
+  "card_utc": "2026-12-19T08:19:33+00:00"
+ },
+ "538008785": {
+  "name": "NEROLI",
+  "type": 80,
+  "length_m": 274,
+  "draught_m": 9.3,
+  "destination": "FOR ORDERS",
+  "card_utc": "2026-12-04T10:31:21+00:00"
+ },
+ "538008816": {
+  "name": "FLEX ARTEMIS",
+  "type": 80,
+  "length_m": 295,
+  "draught_m": 10,
+  "destination": "FOR ORDERS",
+  "card_utc": "2026-12-17T10:19:57+00:00"
+ },
+ "538008911": {
+  "name": "FRONT CRUISER",
+  "type": 80,
+  "length_m": 277,
+  "draught_m": 16,
+  "destination": "FRLEH",
+  "card_utc": "2026-12-07T10:08:45+00:00"
+ },
+ "538008913": {
+  "name": "NISSOS SIFNOS",
+  "type": 80,
+  "length_m": 274,
+  "draught_m": 14.9,
+  "destination": "FRLEH",
+  "card_utc": "2026-12-10T14:46:38+00:00"
+ },
+ "538008916": {
+  "name": "NISSOS TINOS",
+  "type": 80,
+  "length_m": 274,
+  "draught_m": 16.8,
+  "destination": "FOR ORDERS",
+  "card_utc": "2026-11-26T20:26:24+00:00"
+ },
+ "538008944": {
+  "name": "IONIC ARIADNE",
+  "type": 80,
+  "length_m": 237,
+  "draught_m": 14.2,
+  "destination": "NLRTM",
+  "card_utc": "2026-11-22T22:43:37+00:00"
+ },
+ "538009036": {
+  "name": "FREEDOM GLORY",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 13.2,
+  "destination": "FRLEH",
+  "card_utc": "2026-11-30T02:11:25+00:00"
+ },
+ "538009055": {
+  "name": "SEAGUARDIAN",
+  "type": 80,
+  "length_m": 237,
+  "draught_m": 14.4,
+  "destination": "GBFAW",
+  "card_utc": "2026-12-13T07:05:22+00:00"
+ },
+ "538009203": {
+  "name": "PACIFIC GARNET",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 8.5,
+  "destination": "NLRTM-BOTLEK",
+  "card_utc": "2026-11-16T06:42:12+00:00"
+ },
+ "538009248": {
+  "name": "AIGEORGIS",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 13.7,
+  "destination": "FRLEH",
+  "card_utc": "2026-12-22T01:47:22+00:00"
+ },
+ "538009474": {
+  "name": "HTM CHAMPION",
+  "type": 80,
+  "length_m": 228,
+  "draught_m": 14.2,
+  "destination": "SNDKR",
+  "card_utc": "2026-12-13T23:06:56+00:00"
+ },
+ "538009741": {
+  "name": "MARLIN SOMERSET",
+  "type": 80,
+  "length_m": 274,
+  "draught_m": 16.4,
+  "destination": "NLRTM",
+  "card_utc": "2026-11-29T10:49:42+00:00"
+ },
+ "538009957": {
+  "name": "MARLIN LOME",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 13.8,
+  "destination": "NLRTM",
+  "card_utc": "2026-12-01T21:43:58+00:00"
+ },
+ "538010003": {
+  "name": "LADY HENRIETTA",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 14.2,
+  "destination": "TRTUT",
+  "card_utc": "2026-11-24T23:15:49+00:00"
+ },
+ "538010101": {
+  "name": "FLEX ENTERPRISE",
+  "type": 80,
+  "length_m": 295,
+  "draught_m": 9.6,
+  "destination": "FOR ORDERS",
+  "card_utc": "2026-12-21T02:30:11+00:00"
+ },
+ "538010699": {
+  "name": "ENERGY ENDURANCE",
+  "type": 80,
+  "length_m": 290,
+  "draught_m": 11,
+  "destination": "EU FOR ORDERS",
+  "card_utc": "2026-11-15T16:33:06+00:00"
+ },
+ "538011088": {
+  "name": "MARVEL SWALLOW",
+  "type": 80,
+  "length_m": 295,
+  "draught_m": 11.4,
+  "destination": "GBIOG",
+  "card_utc": "2026-11-29T10:49:42+00:00"
+ },
+ "538011189": {
+  "name": "CELSIUS GALAPAGOS",
+  "type": 80,
+  "length_m": 299,
+  "draught_m": 11.7,
+  "destination": "FOR ORDERS",
+  "card_utc": "2026-12-08T22:38:15+00:00"
+ },
+ "538011354": {
+  "name": "MH HIGHLANDER",
+  "type": 80,
+  "length_m": 249,
+  "draught_m": 13,
+  "destination": "NLRTM",
+  "card_utc": "2026-12-21T09:24:09+00:00"
+ },
+ "538011492": {
+  "name": "BRANDS HATCH",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 14.7,
+  "destination": "PLGDN",
+  "card_utc": "2026-11-28T04:09:40+00:00"
+ },
+ "538011516": {
+  "name": "WORLD STAR",
+  "type": 80,
+  "length_m": 270,
+  "draught_m": 9.5,
+  "destination": "SNDKR",
+  "card_utc": "2026-12-18T19:11:50+00:00"
+ },
+ "538011693": {
+  "name": "VENTURE IBERIA",
+  "type": 80,
+  "length_m": 298,
+  "draught_m": 9.3,
+  "destination": "USMSY",
+  "card_utc": "2026-11-28T04:09:40+00:00"
+ },
+ "538011978": {
+  "name": "SEA PHOENIX",
+  "type": 80,
+  "length_m": 274,
+  "draught_m": 9.5,
+  "destination": "GIGIB",
+  "card_utc": "2026-11-13T17:24:24+00:00"
+ },
+ "538012068": {
+  "name": "ATARAKTOS",
+  "type": 80,
+  "length_m": 270,
+  "draught_m": 9.3,
+  "destination": "STEENBANK PS",
+  "card_utc": "2026-11-28T04:09:40+00:00"
+ },
+ "538012251": {
+  "name": "JAG VIJAY",
+  "type": 80,
+  "length_m": 225,
+  "draught_m": 8.6,
+  "destination": "USNDX",
+  "card_utc": "2026-11-30T12:03:18+00:00"
+ },
+ "538012269": {
+  "name": "VENTURE MANATEE",
+  "type": 80,
+  "length_m": 295,
+  "draught_m": 11.3,
+  "destination": "FOR ORDERS",
+  "card_utc": "2026-12-05T02:05:18+00:00"
+ },
+ "538012317": {
+  "name": "INSPIRATION",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 9.8,
+  "destination": "NLRTM",
+  "card_utc": "2026-12-01T02:47:27+00:00"
+ },
+ "538012457": {
+  "name": "SH UNITY",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 14.3,
+  "destination": "FRLEH",
+  "card_utc": "2026-11-19T20:58:02+00:00"
+ },
+ "538012479": {
+  "name": "ATHINAGORAS",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 9.1,
+  "destination": "FOR ORDERS",
+  "card_utc": "2026-12-20T22:43:53+00:00"
+ },
+ "538012682": {
+  "name": "HELLAS UTOPIA",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 14.3,
+  "destination": "GBCAN",
+  "card_utc": "2026-12-12T01:49:47+00:00"
+ },
+ "538012762": {
+  "name": "EXPEDITION",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 13.5,
+  "destination": "FRLEH",
+  "card_utc": "2026-12-12T17:11:47+00:00"
+ },
+ "538012980": {
+  "name": "TRIUMPH",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 14.9,
+  "destination": "NLRTM",
+  "card_utc": "2026-12-22T22:20:29+00:00"
+ },
+ "538013418": {
+  "name": "LIMA",
+  "type": 80,
+  "length_m": 245,
+  "draught_m": 8.2,
+  "destination": "SCHEVENINGENT",
+  "card_utc": "2026-12-22T22:20:29+00:00"
+ },
+ "563003300": {
+  "name": "CSK VANGUARD",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 12.7,
+  "destination": "NLRTM",
+  "card_utc": "2026-12-06T19:32:58+00:00"
+ },
+ "563063200": {
+  "name": "MARVEL HAWK",
+  "type": 80,
+  "length_m": 293,
+  "draught_m": 9.3,
+  "destination": "FOR ORDERS",
+  "card_utc": "2026-12-22T17:08:08+00:00"
+ },
+ "563068600": {
+  "name": "HAFNIA LARISSA",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 10.6,
+  "destination": "NLAMS",
+  "card_utc": "2026-12-22T01:47:22+00:00"
+ },
+ "563087400": {
+  "name": "SPETSES LADY",
+  "type": 80,
+  "length_m": 237,
+  "draught_m": 8.4,
+  "destination": "EGPSD",
+  "card_utc": "2026-12-08T11:11:46+00:00"
+ },
+ "563100600": {
+  "name": "RED MARAUDER",
+  "type": 80,
+  "length_m": 230,
+  "draught_m": 11.8,
+  "destination": "BEANR",
+  "card_utc": "2026-11-28T21:13:30+00:00"
+ },
+ "563128700": {
+  "name": "PERTAMINA PRIME",
+  "type": 80,
+  "length_m": 330,
+  "draught_m": 11.2,
+  "destination": "USCRP",
+  "card_utc": "2026-12-08T00:03:11+00:00"
+ },
+ "563173900": {
+  "name": "PROTEUS BOHEMIA",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 8.4,
+  "destination": "USHOU",
+  "card_utc": "2026-12-19T08:19:33+00:00"
+ },
+ "563184500": {
+  "name": "PROTEUS ELSIE",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 9.3,
+  "destination": "FOR ORDERS",
+  "card_utc": "2026-12-14T11:02:27+00:00"
+ },
+ "563216100": {
+  "name": "TORM GWENDOLYN",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 13.1,
+  "destination": "GBFAW",
+  "card_utc": "2026-11-15T22:59:49+00:00"
+ },
+ "563216700": {
+  "name": "TORM GEMMA",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 9,
+  "destination": "USHOU",
+  "card_utc": "2026-11-18T20:51:57+00:00"
+ },
+ "563234600": {
+  "name": "GREENERGY PEARL",
+  "type": 80,
+  "length_m": 299,
+  "draught_m": 9.4,
+  "destination": "USMSY",
+  "card_utc": "2026-11-22T22:43:37+00:00"
+ },
+ "563298200": {
+  "name": "IDD AL SHARGI",
+  "type": 80,
+  "length_m": 299,
+  "draught_m": 9.4,
+  "destination": "GBPTL",
+  "card_utc": "2026-12-08T11:11:46+00:00"
+ },
+ "563299500": {
+  "name": "UNITY VENTURE",
+  "type": 80,
+  "length_m": 237,
+  "draught_m": 13.4,
+  "destination": "GBFAW",
+  "card_utc": "2026-11-13T06:58:43+00:00"
+ },
+ "563315600": {
+  "name": "BW BOREALIS",
+  "type": 80,
+  "length_m": 295,
+  "draught_m": 9.1,
+  "destination": "DKSKA",
+  "card_utc": "2026-11-22T22:43:37+00:00"
+ },
+ "563343200": {
+  "name": "HAFNIA SHANGHAI",
+  "type": 80,
+  "length_m": 228,
+  "draught_m": 12.4,
+  "destination": "NLRTM",
+  "card_utc": "2026-12-19T02:29:59+00:00"
+ },
+ "565949000": {
+  "name": "EAGLE KUANTAN",
+  "type": 80,
+  "length_m": 244,
+  "draught_m": 13.1,
+  "destination": "FRLEH",
+  "card_utc": "2026-12-18T23:03:16+00:00"
+ },
+ "613411302": {
+  "name": "SMYRTOS",
+  "type": 80,
+  "length_m": 244,
+  "draught_m": 14.6,
+  "destination": "EGPSD",
+  "card_utc": "2026-11-13T23:46:13+00:00"
+ },
+ "636012767": {
+  "name": "ASOPOS",
+  "type": 80,
+  "length_m": 213,
+  "draught_m": 7.7,
+  "destination": "NLRTM",
+  "card_utc": "2026-11-21T02:40:32+00:00"
+ },
+ "636013156": {
+  "name": "EVRIDIKI",
+  "type": 80,
+  "length_m": 273,
+  "draught_m": 15.3,
+  "destination": "NLRTM",
+  "card_utc": "2026-11-14T16:00:36+00:00"
+ },
+ "636016128": {
+  "name": "WHITE MOON",
+  "type": 80,
+  "length_m": 274,
+  "draught_m": 9.6,
+  "destination": "FOR ORDERS",
+  "card_utc": "2026-11-24T23:15:49+00:00"
+ },
+ "636017059": {
+  "name": "SILVERWAY",
+  "type": 80,
+  "length_m": 277,
+  "draught_m": 16.1,
+  "destination": "GRPME",
+  "card_utc": "2026-11-24T23:15:49+00:00"
+ },
+ "636017134": {
+  "name": "CHRYSALIS",
+  "type": 80,
+  "length_m": 249,
+  "draught_m": 8,
+  "destination": "SOUTHFALL HEAD OPL",
+  "card_utc": "2026-12-12T01:49:47+00:00"
+ },
+ "636018294": {
+  "name": "NEW FRIENDSHIP",
+  "type": 80,
+  "length_m": 244,
+  "draught_m": 14.7,
+  "destination": "FOR ORDERS",
+  "card_utc": "2026-12-18T23:03:16+00:00"
+ },
+ "636018456": {
+  "name": "CIELO DI ROTTERDAM",
+  "type": 80,
+  "length_m": 228,
+  "draught_m": 8.5,
+  "destination": "BEANR",
+  "card_utc": "2026-12-30T00:15:18+00:00"
+ },
+ "636018671": {
+  "name": "LEVANTINE SEA",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 13.8,
+  "destination": "FELEH",
+  "card_utc": "2026-11-19T12:03:02+00:00"
+ },
+ "636018848": {
+  "name": "VEGA STAR",
+  "type": 80,
+  "length_m": 230,
+  "draught_m": 10.3,
+  "destination": "NLTNZ",
+  "card_utc": "2026-11-19T20:58:02+00:00"
+ },
+ "636018917": {
+  "name": "EUROINTEGRITY",
+  "type": 80,
+  "length_m": 244,
+  "draught_m": 14.6,
+  "destination": "EGPSD",
+  "card_utc": "2026-12-18T00:59:40+00:00"
+ },
+ "636019055": {
+  "name": "AMEINON",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 14.3,
+  "destination": "EGPSD",
+  "card_utc": "2026-12-14T11:02:27+00:00"
+ },
+ "636019142": {
+  "name": "SOHO SQUARE",
+  "type": 80,
+  "length_m": 249,
+  "draught_m": 8,
+  "destination": "CAWHH",
+  "card_utc": "2026-11-13T23:46:13+00:00"
+ },
+ "636019297": {
+  "name": "ELANDRA SOUND",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 9.2,
+  "destination": "DZSKI",
+  "card_utc": "2026-11-14T06:36:17+00:00"
+ },
+ "636019310": {
+  "name": "PLUTO MOON",
+  "type": 80,
+  "length_m": 274,
+  "draught_m": 15.8,
+  "destination": "NLRTM",
+  "card_utc": "2026-11-18T13:16:11+00:00"
+ },
+ "636019392": {
+  "name": "TIGERLILY",
+  "type": 80,
+  "length_m": 237,
+  "draught_m": 8.5,
+  "destination": "OPL TALLINN",
+  "card_utc": "2026-12-13T23:06:56+00:00"
+ },
+ "636019492": {
+  "name": "ALDEBARAN",
+  "type": 80,
+  "length_m": 244,
+  "draught_m": 15,
+  "destination": "FOR ORDERS",
+  "card_utc": "2026-11-26T20:26:24+00:00"
+ },
+ "636020098": {
+  "name": "KRITI HERO",
+  "type": 80,
+  "length_m": 274,
+  "draught_m": 15.5,
+  "destination": "NLRTM",
+  "card_utc": "2026-12-21T19:23:34+00:00"
+ },
+ "636020693": {
+  "name": "ATLANTIC PRINCESS",
+  "type": 80,
+  "length_m": 274,
+  "draught_m": 9.6,
+  "destination": "MXDBT",
+  "card_utc": "2026-11-21T02:40:32+00:00"
+ },
+ "636020739": {
+  "name": "GLORIA MARIS",
+  "type": 80,
+  "length_m": 274,
+  "draught_m": 9.5,
+  "destination": "NLRTM",
+  "card_utc": "2026-12-22T01:47:22+00:00"
+ },
+ "636020815": {
+  "name": "NEW TRUST",
+  "type": 80,
+  "length_m": 274,
+  "draught_m": 9,
+  "destination": "PRIMORSK",
+  "card_utc": "2026-12-18T23:03:16+00:00"
+ },
+ "636020999": {
+  "name": "A LEOPARD",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 8.5,
+  "destination": "FRLEH",
+  "card_utc": "2026-12-10T14:46:38+00:00"
+ },
+ "636021119": {
+  "name": "ATLANTIC EMERALD",
+  "type": 80,
+  "length_m": 249,
+  "draught_m": 14.6,
+  "destination": "FRLEH",
+  "card_utc": "2026-12-20T22:43:53+00:00"
+ },
+ "636021146": {
+  "name": "STARWAY",
+  "type": 80,
+  "length_m": 274,
+  "draught_m": 10,
+  "destination": "NLRTM",
+  "card_utc": "2026-12-20T06:46:49+00:00"
+ },
+ "636021310": {
+  "name": "DF MONTMARTRE",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 8.6,
+  "destination": "NOMON",
+  "card_utc": "2026-11-25T17:35:17+00:00"
+ },
+ "636021311": {
+  "name": "DF MYSTRAS",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 11.9,
+  "destination": "PLGDN",
+  "card_utc": "2026-12-18T00:59:40+00:00"
+ },
+ "636021781": {
+  "name": "LIPARI",
+  "type": 80,
+  "length_m": 274,
+  "draught_m": 9.3,
+  "destination": "ESLPA",
+  "card_utc": "2026-11-16T06:42:12+00:00"
+ },
+ "636022368": {
+  "name": "NILE RIVER",
+  "type": 80,
+  "length_m": 230,
+  "draught_m": 8.2,
+  "destination": "USMAH",
+  "card_utc": "2026-12-18T14:12:21+00:00"
+ },
+ "636023033": {
+  "name": "METRO AEGEAN",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 13.3,
+  "destination": "NLRTM",
+  "card_utc": "2026-11-22T22:43:37+00:00"
+ },
+ "636023194": {
+  "name": "DELTA  MARINER",
+  "type": 80,
+  "length_m": 274,
+  "draught_m": 14.7,
+  "destination": "FRLEH",
+  "card_utc": "2026-11-24T23:15:49+00:00"
+ },
+ "636023417": {
+  "name": "VENTURE BAYOU",
+  "type": 80,
+  "length_m": 290,
+  "draught_m": 11.8,
+  "destination": "FOR ORDERS",
+  "card_utc": "2026-11-13T17:24:24+00:00"
+ },
+ "636023558": {
+  "name": "UMM GHUWAILINA",
+  "type": 80,
+  "length_m": 299,
+  "draught_m": 0,
+  "destination": "UNKNOWN",
+  "card_utc": "2026-12-20T18:46:46+00:00"
+ },
+ "636023559": {
+  "name": "HLAITAN",
+  "type": 80,
+  "length_m": 299,
+  "draught_m": 9.4,
+  "destination": "FOR ORDERS",
+  "card_utc": "2026-12-14T11:02:27+00:00"
+ },
+ "636023860": {
+  "name": "REX TILLERSON",
+  "type": 80,
+  "length_m": 299,
+  "draught_m": 9.2,
+  "destination": "USMSY",
+  "card_utc": "2026-12-12T17:11:47+00:00"
+ },
+ "636023876": {
+  "name": "UMM AL HOUL",
+  "type": 80,
+  "length_m": 290,
+  "draught_m": 9.1,
+  "destination": "FOR ORDERS",
+  "card_utc": "2026-11-29T19:35:11+00:00"
+ },
+ "636023879": {
+  "name": "IMSAIKAH",
+  "type": 80,
+  "length_m": 290,
+  "draught_m": 11.2,
+  "destination": "BEZEE",
+  "card_utc": "2026-12-06T10:43:54+00:00"
+ },
+ "636024336": {
+  "name": "BAM BAM",
+  "type": 80,
+  "length_m": 228,
+  "draught_m": 13.1,
+  "destination": "FRLEH",
+  "card_utc": "2026-12-17T10:19:57+00:00"
+ },
+ "636024460": {
+  "name": "VENUS MOON",
+  "type": 80,
+  "length_m": 274,
+  "draught_m": 10,
+  "destination": "NLRTM",
+  "card_utc": "2026-11-18T20:51:57+00:00"
+ },
+ "636024606": {
+  "name": "DELTA HELLAS",
+  "type": 80,
+  "length_m": 274,
+  "draught_m": 9.6,
+  "destination": "GIBRALTAR",
+  "card_utc": "2026-11-27T22:17:11+00:00"
+ },
+ "636024677": {
+  "name": "MUGELLO",
+  "type": 80,
+  "length_m": 228,
+  "draught_m": 8.6,
+  "destination": "NLRTM",
+  "card_utc": "2026-12-06T01:56:27+00:00"
+ },
+ "636024690": {
+  "name": "NAUTILUS I",
+  "type": 80,
+  "length_m": 270,
+  "draught_m": 15,
+  "destination": "NLRTM",
+  "card_utc": "2026-11-23T03:57:58+00:00"
+ },
+ "636024871": {
+  "name": "CIELO DI CAGLIARI",
+  "type": 80,
+  "length_m": 228,
+  "draught_m": 12.7,
+  "destination": "HUELVA - SPAIN",
+  "card_utc": "2026-12-02T17:46:00+00:00"
+ },
+ "636024973": {
+  "name": "ARAGON",
+  "type": 80,
+  "length_m": 228,
+  "draught_m": 12.7,
+  "destination": "BEANR",
+  "card_utc": "2026-12-09T07:55:03+00:00"
+ },
+ "636025194": {
+  "name": "ANEMONI",
+  "type": 80,
+  "length_m": 244,
+  "draught_m": 8.4,
+  "destination": "WANDELAAR PS",
+  "card_utc": "2026-12-19T02:29:59+00:00"
+ },
+ "636025288": {
+  "name": "ELANDRA KITE",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 8.8,
+  "destination": "ESALG",
+  "card_utc": "2026-12-19T02:29:59+00:00"
+ },
+ "636025336": {
+  "name": "BU NAKHLAH",
+  "type": 80,
+  "length_m": 295,
+  "draught_m": 9.7,
+  "destination": "US_GLS",
+  "card_utc": "2026-12-21T09:24:09+00:00"
+ },
+ "636025824": {
+  "name": "AL FANAR",
+  "type": 80,
+  "length_m": 299,
+  "draught_m": 9.4,
+  "destination": "USSAB",
+  "card_utc": "2026-12-22T22:20:29+00:00"
+ },
+ "636025941": {
+  "name": "NAVE ANTHOS",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 12.9,
+  "destination": "NLRTM",
+  "card_utc": "2026-12-18T14:12:21+00:00"
+ },
+ "636025995": {
+  "name": "DOKOS",
+  "type": 80,
+  "length_m": 274,
+  "draught_m": 9,
+  "destination": "FOR ORDERS",
+  "card_utc": "2026-12-30T00:15:18+00:00"
+ },
+ "636026037": {
+  "name": "LUMI AURORA",
+  "type": 80,
+  "length_m": 230,
+  "draught_m": 8.2,
+  "destination": "USHOU",
+  "card_utc": "2026-11-13T23:46:13+00:00"
+ },
+ "636026073": {
+  "name": "AL THURAYYA",
+  "type": 80,
+  "length_m": 295,
+  "draught_m": 9.9,
+  "destination": "FOR ORDERS",
+  "card_utc": "2026-11-20T02:35:00+00:00"
+ },
+ "636026177": {
+  "name": "HRIST",
+  "type": 80,
+  "length_m": 249,
+  "draught_m": 9.3,
+  "destination": "GIGIB",
+  "card_utc": "2026-12-30T00:00:34+00:00"
+ },
+ "636026340": {
+  "name": "ASP SERENE",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 12.8,
+  "destination": "MAJFL",
+  "card_utc": "2026-11-22T00:38:00+00:00"
+ },
+ "667001949": {
+  "name": "TIRAL",
+  "type": 80,
+  "length_m": 249,
+  "draught_m": 7.6,
+  "destination": "GULF OF FINLAND",
+  "card_utc": "2026-12-18T14:12:21+00:00"
+ },
+ "667002511": {
+  "name": "GREGAL",
+  "type": 80,
+  "length_m": 274,
+  "draught_m": 14.8,
+  "destination": "EGPSD",
+  "card_utc": "2026-12-05T02:05:18+00:00"
+ }
+}

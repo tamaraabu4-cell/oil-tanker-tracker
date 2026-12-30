@@ -3,7 +3,7 @@ import glob
 import json
 import os
 import time
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 import websockets
 from dotenv import load_dotenv
@@ -23,6 +23,9 @@ LISTEN_SECONDS = 600
 SILENCE_SECONDS = 60                # nothing for this long = the line is dead, so redial
 MIN_POSITIONS = 1000               # a healthy run hears about 3,000 ships; far fewer = the feed is broken
 OUTPUT_FILE = "tankers.json"
+MEMORY_FILE = "ships.json"         # tankers met before, so a missed ID card doesn't hide a ship
+DRAUGHT_GOOD_HOURS = 24            # a depth older than this is out of date: call the ship unsure
+FORGET_AFTER_DAYS = 180
 
 # --- The rules of the sieve (kept at the top so they're easy to tweak) ---
 MIN_LENGTH_M = 200                 # smaller than this = not a crude tanker
@@ -108,32 +111,63 @@ def handle_message(msg, positions, id_cards):
     # any other kind of message is simply ignored
 
 
-def build_snapshot(positions, id_cards):
-    """Run every ship through the sieve and build what goes in tankers.json."""
-    ships = []
+def is_crude_size(card):
+    """The sieve: is this a tanker, big enough for crude, and not carrying gas?"""
+    return (80 <= card["type"] <= 89
+            and card["length_m"] >= MIN_LENGTH_M
+            and not any(word in card["name"].upper() for word in GAS_WORDS))
+
+
+def load_memory():
+    """The guest list: every crude-size tanker met before, filed under its ID number."""
+    if not os.path.exists(MEMORY_FILE):
+        return {}
+    with open(MEMORY_FILE) as f:
+        return {int(mmsi): card for mmsi, card in json.load(f).items()}
+
+
+def update_memory(memory, id_cards, now):
+    """Add tonight's ID cards to the guest list, and drop ships not heard from in months."""
     for mmsi, card in id_cards.items():
-        if not 80 <= card["type"] <= 89:
-            continue                          # not a tanker
-        if card["length_m"] < MIN_LENGTH_M:
-            continue                          # too small for crude
-        if any(word in card["name"].upper() for word in GAS_WORDS):
-            continue                          # probably a gas carrier
+        if is_crude_size(card):
+            memory[mmsi] = {**card, "card_utc": now.isoformat(timespec="seconds")}
+        elif card["type"] and card["length_m"]:
+            memory.pop(mmsi, None)            # a properly filled-in card says it isn't one after all
+    for mmsi in list(memory):
+        if now - datetime.fromisoformat(memory[mmsi]["card_utc"]) > timedelta(days=FORGET_AFTER_DAYS):
+            del memory[mmsi]
+
+
+def save_memory(memory):
+    with open(MEMORY_FILE, "w") as f:
+        json.dump({str(m): memory[m] for m in sorted(memory)}, f, indent=1)
+
+
+def build_snapshot(positions, memory, now):
+    """Put every remembered tanker we have a position for into tankers.json."""
+    ships = []
+    for mmsi, card in memory.items():
         if mmsi not in positions:
-            continue                          # we don't know where it is
+            continue                          # we don't know where it is right now
+
+        # Type and length never change, but depth does: an old reading can't be trusted
+        fresh = now - datetime.fromisoformat(card["card_utc"]) <= timedelta(hours=DRAUGHT_GOOD_HOURS)
+        draught = card["draught_m"] if fresh else 0
 
         size, full_draught = size_class(card["length_m"])
-        pct, status = judge(card["draught_m"], full_draught)
+        pct, status = judge(draught, full_draught)
 
         ship = {
             "mmsi": mmsi,
             "name": card["name"],
             "size_class": size,
             "length_m": card["length_m"],
-            "draught_m": card["draught_m"],
+            "draught_m": draught,
             "full_draught_m": full_draught,
             "pct_full": pct,
             "status": status,
-            "destination": card["destination"],
+            "destination": card["destination"] if fresh else "UNKNOWN",
+            "card_utc": card["card_utc"],     # when we last heard its depth and destination
         }
         ship.update(positions[mmsi])          # add lat, lon, speed, last seen
         ships.append(ship)
@@ -142,7 +176,7 @@ def build_snapshot(positions, id_cards):
               for s in ("full", "empty", "unsure")}
 
     return {
-        "updated_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "updated_utc": now.isoformat(timespec="seconds"),
         "area": AREA_NAME,
         "boxes": AREA_BOXES,
         "counts": counts,
@@ -231,7 +265,11 @@ async def main():
         raise SystemExit(f"Only heard {len(positions)} positions and {len(id_cards)} ID cards "
                          f"(need {MIN_POSITIONS} positions), so not saving. Is the feed down?")
 
-    snapshot = build_snapshot(positions, id_cards)
+    now = datetime.now(timezone.utc)
+    memory = load_memory()
+    update_memory(memory, id_cards, now)
+    save_memory(memory)
+    snapshot = build_snapshot(positions, memory, now)
 
     with open(OUTPUT_FILE, "w") as f:
         json.dump(snapshot, f, indent=2)
@@ -245,6 +283,8 @@ async def main():
     write_summary()
 
     print(f"\nHeard {len(id_cards)} ships' ID cards and {len(positions)} positions.")
+    from_memory = sum(1 for x in snapshot["ships"] if x["mmsi"] not in id_cards)
+    print(f"Tankers remembered: {len(memory)}. On the map only thanks to memory: {from_memory}")
     print(f"Crude-size tankers with a position: {len(snapshot['ships'])}")
     print(f"Full: {snapshot['counts']['full']}   Empty: {snapshot['counts']['empty']}   "
           f"Unsure: {snapshot['counts']['unsure']}\n")

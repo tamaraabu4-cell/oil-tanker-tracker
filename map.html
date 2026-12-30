@@ -106,7 +106,7 @@
             <h3>${safe(ship.name)}</h3>
             <p>${safe(ship.size_class)} · ${ship.length_m} m long</p>
             <p><b>${LABEL[ship.status]}</b> · ${pct}</p>
-            <p>Sitting ${ship.draught_m} m deep (about ${ship.full_draught_m} m when full)</p>
+            <p>${ship.draught_m ? `Sitting ${ship.draught_m} m deep (about ${ship.full_draught_m} m when full)` : "No recent depth reading"}</p>
             <p>Heading to ${safe(ship.destination)} at ${ship.speed_kn} knots</p>
           </div>`;
 

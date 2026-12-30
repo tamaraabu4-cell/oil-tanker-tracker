@@ -24,7 +24,8 @@ A full tanker sits lower in the water than an empty one. Counting full tankers m
 
    80% or more = full · under 60% = empty · in between = unsure
 
-4. **Show:** save a snapshot (`tankers.json`) and plot it on a map.
+4. **Remember:** keep every crude-size tanker met before in `ships.json`, so a ship whose ID card is missed this time still shows up. A remembered depth counts for 24 hours; after that the ship is marked unsure.
+5. **Show:** save a snapshot (`tankers.json`) and plot it on a map.
 
 ## Status
 
