@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-30T02:08:05+00:00",
+  "updated_utc": "2026-12-30T09:44:10+00:00",
   "area": "English Channel & southern North Sea",
   "boxes": [
     [
@@ -24,43 +24,11 @@
     ]
   ],
   "counts": {
-    "full": 2,
-    "empty": 2,
-    "unsure": 8
+    "full": 1,
+    "empty": 1,
+    "unsure": 6
   },
   "ships": [
-    {
-      "mmsi": 241293000,
-      "name": "AMAZON VIRTUE",
-      "size_class": "Aframax",
-      "length_m": 228,
-      "draught_m": 0,
-      "full_draught_m": 14.5,
-      "pct_full": null,
-      "status": "unsure",
-      "destination": "UNKNOWN",
-      "card_utc": "2026-12-22T17:08:08+00:00",
-      "lat": 51.91720333333333,
-      "lon": 4.207303333333333,
-      "speed_kn": 0.1,
-      "last_seen_utc": "2026-12-30 02:03:05 +0000 UTC"
-    },
-    {
-      "mmsi": 248125000,
-      "name": "SEARACER",
-      "size_class": "Suezmax",
-      "length_m": 274,
-      "draught_m": 0,
-      "full_draught_m": 16.5,
-      "pct_full": null,
-      "status": "unsure",
-      "destination": "UNKNOWN",
-      "card_utc": "2026-11-14T06:36:17+00:00",
-      "lat": 50.099304999999994,
-      "lon": -2.3597466666666667,
-      "speed_kn": 11.1,
-      "last_seen_utc": "2026-12-30 01:59:09 +0000 UTC"
-    },
     {
       "mmsi": 259106000,
       "name": "TP AFFINITY",
@@ -72,26 +40,10 @@
       "status": "unsure",
       "destination": "UNKNOWN",
       "card_utc": "2026-12-07T01:31:19+00:00",
-      "lat": 49.60333666666667,
-      "lon": -0.19960666666666665,
+      "lat": 49.603073333333334,
+      "lon": -0.20547,
       "speed_kn": 0.1,
-      "last_seen_utc": "2026-12-30 02:03:08 +0000 UTC"
-    },
-    {
-      "mmsi": 311000974,
-      "name": "MARAN WIND",
-      "size_class": "Aframax",
-      "length_m": 245,
-      "draught_m": 0,
-      "full_draught_m": 14.5,
-      "pct_full": null,
-      "status": "unsure",
-      "destination": "UNKNOWN",
-      "card_utc": "2026-12-22T22:20:29+00:00",
-      "lat": 49.62074833333334,
-      "lon": -0.21733666666666668,
-      "speed_kn": 0.1,
-      "last_seen_utc": "2026-12-30 01:59:12 +0000 UTC"
+      "last_seen_utc": "2026-12-30 09:33:10 +0000 UTC"
     },
     {
       "mmsi": 353727000,
@@ -104,10 +56,10 @@
       "status": "unsure",
       "destination": "UNKNOWN",
       "card_utc": "2026-12-18T19:11:50+00:00",
-      "lat": 51.34039833333333,
-      "lon": 3.7664466666666665,
+      "lat": 51.34040666666667,
+      "lon": 3.766478333333333,
       "speed_kn": 0,
-      "last_seen_utc": "2026-12-30 02:03:29 +0000 UTC"
+      "last_seen_utc": "2026-12-30 09:39:29 +0000 UTC"
     },
     {
       "mmsi": 538005825,
@@ -120,10 +72,10 @@
       "status": "unsure",
       "destination": "UNKNOWN",
       "card_utc": "2026-12-23T02:46:04+00:00",
-      "lat": 49.58267333333333,
-      "lon": -0.19804166666666667,
+      "lat": 49.57993333333333,
+      "lon": -0.203465,
       "speed_kn": 0,
-      "last_seen_utc": "2026-12-30 01:58:31 +0000 UTC"
+      "last_seen_utc": "2026-12-30 09:37:31 +0000 UTC"
     },
     {
       "mmsi": 538006082,
@@ -135,11 +87,11 @@
       "pct_full": 99,
       "status": "full",
       "destination": "BEANR",
-      "card_utc": "2026-12-30T02:08:05+00:00",
-      "lat": 51.289791666666666,
-      "lon": 4.337995,
+      "card_utc": "2026-12-30T09:44:10+00:00",
+      "lat": 51.289735,
+      "lon": 4.337993333333333,
       "speed_kn": 0,
-      "last_seen_utc": "2026-12-30 02:07:42.207966629 +0000 UTC"
+      "last_seen_utc": "2026-12-30 09:43:42.201504862 +0000 UTC"
     },
     {
       "mmsi": 613411302,
@@ -152,10 +104,10 @@
       "status": "unsure",
       "destination": "UNKNOWN",
       "card_utc": "2026-11-13T23:46:13+00:00",
-      "lat": 50.56959833333334,
-      "lon": -2.377085,
+      "lat": 50.56898666666667,
+      "lon": -2.3765816666666666,
       "speed_kn": 0,
-      "last_seen_utc": "2026-12-30 02:04:43 +0000 UTC"
+      "last_seen_utc": "2026-12-30 09:40:03 +0000 UTC"
     },
     {
       "mmsi": 636018456,
@@ -167,27 +119,11 @@
       "pct_full": 59,
       "status": "empty",
       "destination": "BEANR",
-      "card_utc": "2026-12-30T02:08:05+00:00",
-      "lat": 51.34388833333333,
-      "lon": 4.287473333333334,
-      "speed_kn": 2.7,
-      "last_seen_utc": "2026-12-30 02:08:02.983846562 +0000 UTC"
-    },
-    {
-      "mmsi": 636025995,
-      "name": "DOKOS",
-      "size_class": "Suezmax",
-      "length_m": 274,
-      "draught_m": 9,
-      "full_draught_m": 16.5,
-      "pct_full": 55,
-      "status": "empty",
-      "destination": "FOR ORDERS",
-      "card_utc": "2026-12-30T00:15:18+00:00",
-      "lat": 52.71308166666667,
-      "lon": 3.15911,
-      "speed_kn": 12.2,
-      "last_seen_utc": "2026-12-30 02:04:13 +0000 UTC"
+      "card_utc": "2026-12-30T09:44:10+00:00",
+      "lat": 51.2669,
+      "lon": 4.347371666666667,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-30 09:39:33.639865468 +0000 UTC"
     },
     {
       "mmsi": 636026177,
@@ -200,26 +136,26 @@
       "status": "unsure",
       "destination": "GIGIB",
       "card_utc": "2026-12-30T02:08:05+00:00",
-      "lat": 51.00593,
-      "lon": 1.4153483333333334,
-      "speed_kn": 7,
-      "last_seen_utc": "2026-12-30 02:07:59.77211979 +0000 UTC"
+      "lat": 50.548898333333334,
+      "lon": 0.30191833333333334,
+      "speed_kn": 8.5,
+      "last_seen_utc": "2026-12-30 09:39:59 +0000 UTC"
     },
     {
-      "mmsi": 352004757,
-      "name": "ASP TREASURES",
+      "mmsi": 209387000,
+      "name": "BORIS SOKOLOV",
       "size_class": "Aframax",
-      "length_m": 256,
-      "draught_m": 13.7,
+      "length_m": 214,
+      "draught_m": 10,
       "full_draught_m": 14.5,
-      "pct_full": 94,
-      "status": "full",
-      "destination": "LTBOT",
-      "card_utc": "2026-12-30T02:08:05+00:00",
-      "lat": 51.848349999999996,
-      "lon": 2.6304166666666666,
-      "speed_kn": 12,
-      "last_seen_utc": "2026-12-30 02:04:46 +0000 UTC"
+      "pct_full": 69,
+      "status": "unsure",
+      "destination": "FOR ORDERS",
+      "card_utc": "2026-12-30T09:44:10+00:00",
+      "lat": 52.21247,
+      "lon": 3.6154533333333334,
+      "speed_kn": 0.4,
+      "last_seen_utc": "2026-12-30 09:30:06 +0000 UTC"
     }
   ]
 }

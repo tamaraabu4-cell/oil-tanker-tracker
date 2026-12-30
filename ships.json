@@ -15,6 +15,14 @@
   "destination": "FOR ORDERS",
   "card_utc": "2026-12-10T14:46:38+00:00"
  },
+ "209387000": {
+  "name": "BORIS SOKOLOV",
+  "type": 89,
+  "length_m": 214,
+  "draught_m": 10,
+  "destination": "FOR ORDERS",
+  "card_utc": "2026-12-30T09:44:10+00:00"
+ },
  "209508000": {
   "name": "YURIY KUCHIEV",
   "type": 80,
@@ -631,6 +639,14 @@
   "destination": "EGPSD",
   "card_utc": "2026-12-01T21:43:58+00:00"
  },
+ "273120730": {
+  "name": "TURMALIN",
+  "type": 89,
+  "length_m": 248,
+  "draught_m": 8.2,
+  "destination": "FOR ORDERS",
+  "card_utc": "2026-12-30T09:44:10+00:00"
+ },
  "273124520": {
   "name": "GELIOS",
   "type": 80,
@@ -1213,7 +1229,7 @@
   "length_m": 250,
   "draught_m": 14.3,
   "destination": "BEANR",
-  "card_utc": "2026-12-30T02:08:05+00:00"
+  "card_utc": "2026-12-30T09:44:10+00:00"
  },
  "538006197": {
   "name": "ADVANTAGE SPICE",
@@ -1757,7 +1773,7 @@
   "length_m": 228,
   "draught_m": 8.5,
   "destination": "BEANR",
-  "card_utc": "2026-12-30T02:08:05+00:00"
+  "card_utc": "2026-12-30T09:44:10+00:00"
  },
  "636018671": {
   "name": "LEVANTINE SEA",
