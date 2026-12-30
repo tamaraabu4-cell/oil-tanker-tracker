@@ -6,12 +6,12 @@ on:
   workflow_dispatch:            # adds a "Run workflow" button for testing
 
 permissions:
-  contents: write               # allows it to save tankers.json back into the repo
+  contents: read               # allows it to save tankers.json back into the repo
 
 jobs:
   collect:
     runs-on: ubuntu-latest      # a fresh Linux computer from GitHub
-    timeout-minutes: 20         # give up if something hangs
+    timeout-minutes: 30         # give up if something hangs
 
     steps:
       - name: Get the repo
@@ -26,14 +26,7 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Listen for tankers
-        run: python collect.py
+        run: python -u vancouver_test.py
         env:
           OPENWATERS_TOKEN: ${{ secrets.OPENWATERS_TOKEN }}   # the locked box in the repo settings
 
-      - name: Save the results
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add tankers.json history/ summary.json ships.json
-          git diff --staged --quiet || git commit -m "Update tankers ($(date -u +'%d %b %H:%M') UTC)"
-          git push
