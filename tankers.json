@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-30T00:15:18+00:00",
+  "updated_utc": "2026-12-30T00:39:29+00:00",
   "area": "English Channel & southern North Sea",
   "boxes": [
     [
@@ -26,9 +26,73 @@
   "counts": {
     "full": 1,
     "empty": 2,
-    "unsure": 0
+    "unsure": 7
   },
   "ships": [
+    {
+      "mmsi": 241293000,
+      "name": "AMAZON VIRTUE",
+      "size_class": "Aframax",
+      "length_m": 228,
+      "draught_m": 0,
+      "full_draught_m": 14.5,
+      "pct_full": null,
+      "status": "unsure",
+      "destination": "UNKNOWN",
+      "card_utc": "2026-12-22T17:08:08+00:00",
+      "lat": 51.917188333333335,
+      "lon": 4.207291666666666,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-30 00:27:05 +0000 UTC"
+    },
+    {
+      "mmsi": 259106000,
+      "name": "TP AFFINITY",
+      "size_class": "Aframax",
+      "length_m": 252,
+      "draught_m": 0,
+      "full_draught_m": 14.5,
+      "pct_full": null,
+      "status": "unsure",
+      "destination": "UNKNOWN",
+      "card_utc": "2026-12-07T01:31:19+00:00",
+      "lat": 49.602626666666666,
+      "lon": -0.19940166666666667,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-30 00:33:13 +0000 UTC"
+    },
+    {
+      "mmsi": 311000974,
+      "name": "MARAN WIND",
+      "size_class": "Aframax",
+      "length_m": 245,
+      "draught_m": 0,
+      "full_draught_m": 14.5,
+      "pct_full": null,
+      "status": "unsure",
+      "destination": "UNKNOWN",
+      "card_utc": "2026-12-22T22:20:29+00:00",
+      "lat": 49.62036666666667,
+      "lon": -0.21696166666666666,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-30 00:38:07 +0000 UTC"
+    },
+    {
+      "mmsi": 353727000,
+      "name": "LILAC PROMENADE",
+      "size_class": "Aframax",
+      "length_m": 230,
+      "draught_m": 0,
+      "full_draught_m": 14.5,
+      "pct_full": null,
+      "status": "unsure",
+      "destination": "UNKNOWN",
+      "card_utc": "2026-12-18T19:11:50+00:00",
+      "lat": 51.340408333333336,
+      "lon": 3.7664833333333334,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-30 00:33:25 +0000 UTC"
+    },
     {
       "mmsi": 538006082,
       "name": "STI STABILITY",
@@ -39,10 +103,43 @@
       "pct_full": 99,
       "status": "full",
       "destination": "BEANR",
-      "lat": 51.289768333333335,
-      "lon": 4.337986666666667,
+      "card_utc": "2026-12-30T00:39:29+00:00",
+      "lat": 51.289761666666664,
+      "lon": 4.337996666666667,
       "speed_kn": 0,
-      "last_seen_utc": "2026-12-30 00:13:42.200826833 +0000 UTC"
+      "last_seen_utc": "2026-12-30 00:37:42.218360881 +0000 UTC"
+    },
+    {
+      "mmsi": 563068600,
+      "name": "HAFNIA LARISSA",
+      "size_class": "Aframax",
+      "length_m": 250,
+      "draught_m": 0,
+      "full_draught_m": 14.5,
+      "pct_full": null,
+      "status": "unsure",
+      "destination": "UNKNOWN",
+      "card_utc": "2026-12-22T01:47:22+00:00",
+      "lat": 52.05878666666667,
+      "lon": 3.113093333333333,
+      "speed_kn": 11.4,
+      "last_seen_utc": "2026-12-30 00:33:22 +0000 UTC"
+    },
+    {
+      "mmsi": 613411302,
+      "name": "SMYRTOS",
+      "size_class": "Aframax",
+      "length_m": 244,
+      "draught_m": 0,
+      "full_draught_m": 14.5,
+      "pct_full": null,
+      "status": "unsure",
+      "destination": "UNKNOWN",
+      "card_utc": "2026-11-13T23:46:13+00:00",
+      "lat": 50.56947,
+      "lon": -2.376863333333333,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-30 00:28:14 +0000 UTC"
     },
     {
       "mmsi": 636018456,
@@ -54,10 +151,11 @@
       "pct_full": 59,
       "status": "empty",
       "destination": "BEANR",
-      "lat": 51.36532,
-      "lon": 4.2214616666666664,
-      "speed_kn": 4.9,
-      "last_seen_utc": "2026-12-30 00:15:13.574885649 +0000 UTC"
+      "card_utc": "2026-12-30T00:39:29+00:00",
+      "lat": 51.34773166666666,
+      "lon": 4.266331666666667,
+      "speed_kn": 4.2,
+      "last_seen_utc": "2026-12-30 00:39:12.490588312 +0000 UTC"
     },
     {
       "mmsi": 636025995,
@@ -69,10 +167,27 @@
       "pct_full": 55,
       "status": "empty",
       "destination": "FOR ORDERS",
-      "lat": 52.38997166666666,
-      "lon": 2.8656733333333335,
+      "card_utc": "2026-12-30T00:15:18+00:00",
+      "lat": 52.46105,
+      "lon": 2.931156666666667,
       "speed_kn": 11.9,
-      "last_seen_utc": "2026-12-30 00:13:12 +0000 UTC"
+      "last_seen_utc": "2026-12-30 00:37:43 +0000 UTC"
+    },
+    {
+      "mmsi": 636026177,
+      "name": "HRIST",
+      "size_class": "Aframax",
+      "length_m": 249,
+      "draught_m": 9.3,
+      "full_draught_m": 14.5,
+      "pct_full": 64,
+      "status": "unsure",
+      "destination": "GIGIB",
+      "card_utc": "2026-12-30T00:00:34+00:00",
+      "lat": 51.16983833333334,
+      "lon": 1.6681433333333333,
+      "speed_kn": 9.8,
+      "last_seen_utc": "2026-12-30 00:33:44 +0000 UTC"
     }
   ]
 }
