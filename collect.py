@@ -200,9 +200,13 @@ def write_summary():
             "full": snap["counts"]["full"],
             "empty": snap["counts"]["empty"],
             "unsure": snap["counts"]["unsure"],
+            # Which ships they were, so the chart can count each ship once per day, week or month
+            "ships": {s: [x["mmsi"] for x in snap["ships"] if x["status"] == s]
+                      for s in ("full", "empty", "unsure")},
         })
     with open(SUMMARY_FILE, "w") as f:
-        json.dump(rows, f, indent=1)
+        f.write("[\n" + ",\n".join(json.dumps(row) for row in rows) + "\n]\n")   # one snapshot per line
+
 
 async def listen_once(kind, heard, positions, id_cards, stop_at):
     """One phone call to the feed, for one kind of message. Returns when time is up; raises if the line drops."""

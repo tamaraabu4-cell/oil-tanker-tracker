@@ -1,709 +1,103 @@
 [
- {
-  "time_utc": "2026-11-12T07:50:36+00:00",
-  "area": "English Channel",
-  "full": 3,
-  "empty": 0,
-  "unsure": 0
- },
- {
-  "time_utc": "2026-11-12T08:14:26+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 3,
-  "empty": 1,
-  "unsure": 3
- },
- {
-  "time_utc": "2026-11-12T17:46:56+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 2,
-  "empty": 1,
-  "unsure": 1
- },
- {
-  "time_utc": "2026-11-12T23:49:55+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 1,
-  "empty": 2,
-  "unsure": 0
- },
- {
-  "time_utc": "2026-11-13T06:58:43+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 4,
-  "empty": 2,
-  "unsure": 2
- },
- {
-  "time_utc": "2026-11-13T17:24:24+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 1,
-  "empty": 3,
-  "unsure": 3
- },
- {
-  "time_utc": "2026-11-13T23:46:13+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 2,
-  "empty": 2,
-  "unsure": 1
- },
- {
-  "time_utc": "2026-11-14T06:36:17+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 2,
-  "empty": 1,
-  "unsure": 2
- },
- {
-  "time_utc": "2026-11-14T16:00:36+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 4,
-  "empty": 2,
-  "unsure": 1
- },
- {
-  "time_utc": "2026-11-15T06:45:33+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 3,
-  "empty": 0,
-  "unsure": 2
- },
- {
-  "time_utc": "2026-11-15T16:33:06+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 5,
-  "empty": 3,
-  "unsure": 1
- },
- {
-  "time_utc": "2026-11-15T22:59:49+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 3,
-  "empty": 1,
-  "unsure": 0
- },
- {
-  "time_utc": "2026-11-16T06:42:12+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 1,
-  "empty": 2,
-  "unsure": 2
- },
- {
-  "time_utc": "2026-11-18T13:16:11+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 3,
-  "empty": 1,
-  "unsure": 0
- },
- {
-  "time_utc": "2026-11-18T20:51:57+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 4,
-  "empty": 2,
-  "unsure": 2
- },
- {
-  "time_utc": "2026-11-19T02:50:25+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 4,
-  "empty": 2,
-  "unsure": 2
- },
- {
-  "time_utc": "2026-11-19T12:03:02+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 5,
-  "empty": 1,
-  "unsure": 1
- },
- {
-  "time_utc": "2026-11-19T20:58:02+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 2,
-  "empty": 1,
-  "unsure": 3
- },
- {
-  "time_utc": "2026-11-20T02:35:00+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 0,
-  "empty": 1,
-  "unsure": 2
- },
- {
-  "time_utc": "2026-11-20T12:04:45+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 1,
-  "empty": 1,
-  "unsure": 0
- },
- {
-  "time_utc": "2026-11-20T20:42:07+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 2,
-  "empty": 4,
-  "unsure": 1
- },
- {
-  "time_utc": "2026-11-21T02:40:32+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 3,
-  "empty": 4,
-  "unsure": 2
- },
- {
-  "time_utc": "2026-11-21T11:34:41+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 1,
-  "empty": 0,
-  "unsure": 0
- },
- {
-  "time_utc": "2026-11-21T19:38:49+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 2,
-  "empty": 2,
-  "unsure": 4
- },
- {
-  "time_utc": "2026-11-22T00:38:00+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 5,
-  "empty": 2,
-  "unsure": 2
- },
- {
-  "time_utc": "2026-11-22T08:20:35+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 2,
-  "empty": 1,
-  "unsure": 4
- },
- {
-  "time_utc": "2026-11-22T16:35:29+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 2,
-  "empty": 0,
-  "unsure": 3
- },
- {
-  "time_utc": "2026-11-22T22:43:37+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 7,
-  "empty": 7,
-  "unsure": 5
- },
- {
-  "time_utc": "2026-11-23T03:57:58+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 2,
-  "empty": 2,
-  "unsure": 1
- },
- {
-  "time_utc": "2026-11-23T15:05:42+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 1,
-  "empty": 1,
-  "unsure": 1
- },
- {
-  "time_utc": "2026-11-24T02:31:02+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 4,
-  "empty": 3,
-  "unsure": 0
- },
- {
-  "time_utc": "2026-11-24T12:51:41+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 2,
-  "empty": 2,
-  "unsure": 0
- },
- {
-  "time_utc": "2026-11-24T23:15:49+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 4,
-  "empty": 1,
-  "unsure": 0
- },
- {
-  "time_utc": "2026-11-25T05:39:50+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 2,
-  "empty": 1,
-  "unsure": 0
- },
- {
-  "time_utc": "2026-11-25T17:35:17+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 1,
-  "empty": 1,
-  "unsure": 0
- },
- {
-  "time_utc": "2026-11-26T02:00:20+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 0,
-  "empty": 1,
-  "unsure": 1
- },
- {
-  "time_utc": "2026-11-26T11:15:11+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 0,
-  "empty": 0,
-  "unsure": 1
- },
- {
-  "time_utc": "2026-11-26T20:26:24+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 3,
-  "empty": 1,
-  "unsure": 4
- },
- {
-  "time_utc": "2026-11-27T03:07:24+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 2,
-  "empty": 1,
-  "unsure": 2
- },
- {
-  "time_utc": "2026-11-27T12:55:39+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 1,
-  "empty": 3,
-  "unsure": 1
- },
- {
-  "time_utc": "2026-11-27T22:17:11+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 0,
-  "empty": 1,
-  "unsure": 1
- },
- {
-  "time_utc": "2026-11-28T04:09:40+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 3,
-  "empty": 4,
-  "unsure": 3
- },
- {
-  "time_utc": "2026-11-28T13:25:49+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 2,
-  "empty": 2,
-  "unsure": 1
- },
- {
-  "time_utc": "2026-11-28T21:13:30+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 3,
-  "empty": 0,
-  "unsure": 0
- },
- {
-  "time_utc": "2026-11-29T02:27:44+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 2,
-  "empty": 2,
-  "unsure": 1
- },
- {
-  "time_utc": "2026-11-29T10:49:42+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 1,
-  "empty": 0,
-  "unsure": 1
- },
- {
-  "time_utc": "2026-11-29T19:35:11+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 1,
-  "empty": 1,
-  "unsure": 0
- },
- {
-  "time_utc": "2026-11-30T02:11:25+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 4,
-  "empty": 2,
-  "unsure": 1
- },
- {
-  "time_utc": "2026-11-30T12:03:18+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 0,
-  "empty": 1,
-  "unsure": 0
- },
- {
-  "time_utc": "2026-12-01T02:47:27+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 1,
-  "empty": 0,
-  "unsure": 1
- },
- {
-  "time_utc": "2026-12-01T21:43:58+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 2,
-  "empty": 0,
-  "unsure": 3
- },
- {
-  "time_utc": "2026-12-02T17:46:00+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 2,
-  "empty": 0,
-  "unsure": 0
- },
- {
-  "time_utc": "2026-12-04T10:31:21+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 0,
-  "empty": 2,
-  "unsure": 1
- },
- {
-  "time_utc": "2026-12-04T19:26:36+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 1,
-  "empty": 2,
-  "unsure": 0
- },
- {
-  "time_utc": "2026-12-05T02:05:18+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 6,
-  "empty": 1,
-  "unsure": 2
- },
- {
-  "time_utc": "2026-12-05T11:04:53+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 3,
-  "empty": 1,
-  "unsure": 0
- },
- {
-  "time_utc": "2026-12-06T01:56:27+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 1,
-  "empty": 4,
-  "unsure": 1
- },
- {
-  "time_utc": "2026-12-06T10:43:54+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 2,
-  "empty": 0,
-  "unsure": 2
- },
- {
-  "time_utc": "2026-12-06T19:32:58+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 3,
-  "empty": 1,
-  "unsure": 1
- },
- {
-  "time_utc": "2026-12-07T01:31:19+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 6,
-  "empty": 0,
-  "unsure": 1
- },
- {
-  "time_utc": "2026-12-07T10:08:45+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 3,
-  "empty": 2,
-  "unsure": 0
- },
- {
-  "time_utc": "2026-12-08T00:03:11+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 5,
-  "empty": 2,
-  "unsure": 3
- },
- {
-  "time_utc": "2026-12-08T11:11:46+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 3,
-  "empty": 2,
-  "unsure": 1
- },
- {
-  "time_utc": "2026-12-08T22:38:15+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 3,
-  "empty": 0,
-  "unsure": 4
- },
- {
-  "time_utc": "2026-12-09T07:55:03+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 1,
-  "empty": 1,
-  "unsure": 1
- },
- {
-  "time_utc": "2026-12-09T23:41:59+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 1,
-  "empty": 1,
-  "unsure": 1
- },
- {
-  "time_utc": "2026-12-10T14:46:38+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 3,
-  "empty": 1,
-  "unsure": 2
- },
- {
-  "time_utc": "2026-12-11T07:51:00+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 3,
-  "empty": 2,
-  "unsure": 2
- },
- {
-  "time_utc": "2026-12-12T01:49:47+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 7,
-  "empty": 3,
-  "unsure": 2
- },
- {
-  "time_utc": "2026-12-12T17:11:47+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 4,
-  "empty": 1,
-  "unsure": 3
- },
- {
-  "time_utc": "2026-12-13T07:05:22+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 2,
-  "empty": 2,
-  "unsure": 1
- },
- {
-  "time_utc": "2026-12-13T23:06:56+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 3,
-  "empty": 1,
-  "unsure": 4
- },
- {
-  "time_utc": "2026-12-14T11:02:27+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 6,
-  "empty": 1,
-  "unsure": 1
- },
- {
-  "time_utc": "2026-12-15T08:56:41+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 4,
-  "empty": 0,
-  "unsure": 2
- },
- {
-  "time_utc": "2026-12-16T04:35:34+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 3,
-  "empty": 1,
-  "unsure": 2
- },
- {
-  "time_utc": "2026-12-16T16:16:48+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 3,
-  "empty": 1,
-  "unsure": 3
- },
- {
-  "time_utc": "2026-12-16T23:17:59+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 3,
-  "empty": 1,
-  "unsure": 2
- },
- {
-  "time_utc": "2026-12-17T03:30:28+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 0,
-  "empty": 1,
-  "unsure": 1
- },
- {
-  "time_utc": "2026-12-17T10:19:57+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 3,
-  "empty": 2,
-  "unsure": 4
- },
- {
-  "time_utc": "2026-12-17T16:52:21+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 4,
-  "empty": 2,
-  "unsure": 1
- },
- {
-  "time_utc": "2026-12-17T21:30:52+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 5,
-  "empty": 0,
-  "unsure": 1
- },
- {
-  "time_utc": "2026-12-18T00:59:40+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 5,
-  "empty": 0,
-  "unsure": 1
- },
- {
-  "time_utc": "2026-12-18T06:56:01+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 1,
-  "empty": 2,
-  "unsure": 1
- },
- {
-  "time_utc": "2026-12-18T14:12:21+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 5,
-  "empty": 6,
-  "unsure": 1
- },
- {
-  "time_utc": "2026-12-18T19:11:50+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 4,
-  "empty": 3,
-  "unsure": 6
- },
- {
-  "time_utc": "2026-12-18T23:03:16+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 10,
-  "empty": 6,
-  "unsure": 3
- },
- {
-  "time_utc": "2026-12-19T02:29:59+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 5,
-  "empty": 1,
-  "unsure": 4
- },
- {
-  "time_utc": "2026-12-19T08:19:33+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 4,
-  "empty": 1,
-  "unsure": 1
- },
- {
-  "time_utc": "2026-12-20T06:46:49+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 3,
-  "empty": 2,
-  "unsure": 2
- },
- {
-  "time_utc": "2026-12-20T18:46:46+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 6,
-  "empty": 1,
-  "unsure": 4
- },
- {
-  "time_utc": "2026-12-20T22:43:53+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 5,
-  "empty": 2,
-  "unsure": 4
- },
- {
-  "time_utc": "2026-12-21T02:30:11+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 2,
-  "empty": 2,
-  "unsure": 3
- },
- {
-  "time_utc": "2026-12-21T09:24:09+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 4,
-  "empty": 2,
-  "unsure": 3
- },
- {
-  "time_utc": "2026-12-21T19:23:34+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 5,
-  "empty": 0,
-  "unsure": 1
- },
- {
-  "time_utc": "2026-12-22T01:47:22+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 9,
-  "empty": 1,
-  "unsure": 2
- },
- {
-  "time_utc": "2026-12-22T17:08:08+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 4,
-  "empty": 1,
-  "unsure": 2
- },
- {
-  "time_utc": "2026-12-22T22:20:29+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 4,
-  "empty": 4,
-  "unsure": 3
- },
- {
-  "time_utc": "2026-12-23T02:46:04+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 1,
-  "empty": 1,
-  "unsure": 0
- },
- {
-  "time_utc": "2026-12-30T00:00:34+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 0,
-  "empty": 1,
-  "unsure": 1
- },
- {
-  "time_utc": "2026-12-30T00:15:18+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 1,
-  "empty": 2,
-  "unsure": 0
- },
- {
-  "time_utc": "2026-12-30T00:39:29+00:00",
-  "area": "English Channel & southern North Sea",
-  "full": 1,
-  "empty": 2,
-  "unsure": 7
- }
+{"time_utc": "2026-11-12T07:50:36+00:00", "area": "English Channel", "full": 3, "empty": 0, "unsure": 0, "ships": {"full": [273124530, 219029080, 563299500], "empty": [], "unsure": []}},
+{"time_utc": "2026-11-12T08:14:26+00:00", "area": "English Channel & southern North Sea", "full": 3, "empty": 1, "unsure": 3, "ships": {"full": [636019142, 219029080, 235103057], "empty": [249997000], "unsure": [563216700, 249430000, 232012087]}},
+{"time_utc": "2026-11-12T17:46:56+00:00", "area": "English Channel & southern North Sea", "full": 2, "empty": 1, "unsure": 1, "ships": {"full": [219029080, 636012767], "empty": [249279000], "unsure": [636023417]}},
+{"time_utc": "2026-11-12T23:49:55+00:00", "area": "English Channel & southern North Sea", "full": 1, "empty": 2, "unsure": 0, "ships": {"full": [235108528], "empty": [249279000, 241777000], "unsure": []}},
+{"time_utc": "2026-11-13T06:58:43+00:00", "area": "English Channel & southern North Sea", "full": 4, "empty": 2, "unsure": 2, "ships": {"full": [636013156, 563299500, 235108528, 636012767], "empty": [249279000, 636019142], "unsure": [353727000, 636023417]}},
+{"time_utc": "2026-11-13T17:24:24+00:00", "area": "English Channel & southern North Sea", "full": 1, "empty": 3, "unsure": 3, "ships": {"full": [636012767], "empty": [525501972, 241368000, 538011978], "unsure": [636019297, 311000631, 636023417]}},
+{"time_utc": "2026-11-13T23:46:13+00:00", "area": "English Channel & southern North Sea", "full": 2, "empty": 2, "unsure": 1, "ships": {"full": [563216100, 613411302], "empty": [636019142, 636026037], "unsure": [538010699]}},
+{"time_utc": "2026-11-14T06:36:17+00:00", "area": "English Channel & southern North Sea", "full": 2, "empty": 1, "unsure": 2, "ships": {"full": [248125000, 538005384], "empty": [525501972], "unsure": [311000631, 636019297]}},
+{"time_utc": "2026-11-14T16:00:36+00:00", "area": "English Channel & southern North Sea", "full": 4, "empty": 2, "unsure": 1, "ships": {"full": [636013156, 563216100, 636012767, 538004508], "empty": [525501972, 219061000], "unsure": [353727000]}},
+{"time_utc": "2026-11-15T06:45:33+00:00", "area": "English Channel & southern North Sea", "full": 3, "empty": 0, "unsure": 2, "ships": {"full": [311256000, 538005384, 311000251], "empty": [], "unsure": [636026073, 538010699]}},
+{"time_utc": "2026-11-15T16:33:06+00:00", "area": "English Channel & southern North Sea", "full": 5, "empty": 3, "unsure": 1, "ships": {"full": [255806024, 636012767, 311001298, 311000251, 636018848], "empty": [538009203, 538004508, 636024871], "unsure": [538010699]}},
+{"time_utc": "2026-11-15T22:59:49+00:00", "area": "English Channel & southern North Sea", "full": 3, "empty": 1, "unsure": 0, "ships": {"full": [355600000, 563216100, 352006655], "empty": [538009203], "unsure": []}},
+{"time_utc": "2026-11-16T06:42:12+00:00", "area": "English Channel & southern North Sea", "full": 1, "empty": 2, "unsure": 2, "ships": {"full": [311256000], "empty": [538009203, 636021781], "unsure": [477043500, 477134800]}},
+{"time_utc": "2026-11-18T13:16:11+00:00", "area": "English Channel & southern North Sea", "full": 3, "empty": 1, "unsure": 0, "ships": {"full": [636019310, 636018671, 311001298], "empty": [636012767], "unsure": []}},
+{"time_utc": "2026-11-18T20:51:57+00:00", "area": "English Channel & southern North Sea", "full": 4, "empty": 2, "unsure": 2, "ships": {"full": [477043500, 211129120, 538006077, 636021311], "empty": [311000251, 636020693], "unsure": [563216700, 636024460]}},
+{"time_utc": "2026-11-19T02:50:25+00:00", "area": "English Channel & southern North Sea", "full": 4, "empty": 2, "unsure": 2, "ships": {"full": [249015000, 241649000, 241962000, 311000277], "empty": [636023558, 461000219], "unsure": [248053000, 256047000]}},
+{"time_utc": "2026-11-19T12:03:02+00:00", "area": "English Channel & southern North Sea", "full": 5, "empty": 1, "unsure": 1, "ships": {"full": [636018671, 241649000, 311256000, 538012457, 352003576], "empty": [636012767], "unsure": [636026073]}},
+{"time_utc": "2026-11-19T20:58:02+00:00", "area": "English Channel & southern North Sea", "full": 2, "empty": 1, "unsure": 3, "ships": {"full": [249015000, 538012457], "empty": [311000974], "unsure": [353727000, 636018848, 256047000]}},
+{"time_utc": "2026-11-20T02:35:00+00:00", "area": "English Channel & southern North Sea", "full": 0, "empty": 1, "unsure": 2, "ships": {"full": [], "empty": [248119000], "unsure": [235108529, 636026073]}},
+{"time_utc": "2026-11-20T12:04:45+00:00", "area": "English Channel & southern North Sea", "full": 1, "empty": 1, "unsure": 0, "ships": {"full": [249015000], "empty": [311000974], "unsure": []}},
+{"time_utc": "2026-11-20T20:42:07+00:00", "area": "English Channel & southern North Sea", "full": 2, "empty": 4, "unsure": 1, "ships": {"full": [636021311, 249015000], "empty": [352006655, 636012767, 636020693, 311000974], "unsure": [353727000]}},
+{"time_utc": "2026-11-21T02:40:32+00:00", "area": "English Channel & southern North Sea", "full": 3, "empty": 4, "unsure": 2, "ships": {"full": [636021311, 219332000, 241649000], "empty": [311027400, 636020693, 352006655, 636012767], "unsure": [235103057, 563234600]}},
+{"time_utc": "2026-11-21T11:34:41+00:00", "area": "English Channel & southern North Sea", "full": 1, "empty": 0, "unsure": 0, "ships": {"full": [636023194], "empty": [], "unsure": []}},
+{"time_utc": "2026-11-21T19:38:49+00:00", "area": "English Channel & southern North Sea", "full": 2, "empty": 2, "unsure": 4, "ships": {"full": [311256000, 636023194], "empty": [636024871, 352006655], "unsure": [235103057, 636021311, 352003576, 563315600]}},
+{"time_utc": "2026-11-22T00:38:00+00:00", "area": "English Channel & southern North Sea", "full": 5, "empty": 2, "unsure": 2, "ships": {"full": [219332000, 311256000, 241714000, 538006343, 636026340], "empty": [311027400, 636024871], "unsure": [563315600, 314204000]}},
+{"time_utc": "2026-11-22T08:20:35+00:00", "area": "English Channel & southern North Sea", "full": 2, "empty": 1, "unsure": 4, "ships": {"full": [538006077, 636023194], "empty": [352006655], "unsure": [563315600, 636021311, 228432700, 352003576]}},
+{"time_utc": "2026-11-22T16:35:29+00:00", "area": "English Channel & southern North Sea", "full": 2, "empty": 0, "unsure": 3, "ships": {"full": [311027600, 538006343], "empty": [], "unsure": [563315600, 538006077, 235103057]}},
+{"time_utc": "2026-11-22T22:43:37+00:00", "area": "English Channel & southern North Sea", "full": 7, "empty": 7, "unsure": 5, "ships": {"full": [311256000, 538008944, 636023033, 538006197, 241604000, 248467000, 241714000], "empty": [311027400, 311000974, 461000252, 636018917, 563234600, 563315600, 636024871], "unsure": [273124520, 538006077, 636021311, 636024677, 352003576]}},
+{"time_utc": "2026-11-23T03:57:58+00:00", "area": "English Channel & southern North Sea", "full": 2, "empty": 2, "unsure": 1, "ships": {"full": [636024690, 414476000], "empty": [311027400, 352006655], "unsure": [636021311]}},
+{"time_utc": "2026-11-23T15:05:42+00:00", "area": "English Channel & southern North Sea", "full": 1, "empty": 1, "unsure": 1, "ships": {"full": [538005819], "empty": [636016128], "unsure": [636024677]}},
+{"time_utc": "2026-11-24T02:31:02+00:00", "area": "English Channel & southern North Sea", "full": 4, "empty": 3, "unsure": 0, "ships": {"full": [241604000, 311256000, 249693000, 314001105], "empty": [636016128, 636024871, 311027400], "unsure": []}},
+{"time_utc": "2026-11-24T12:51:41+00:00", "area": "English Channel & southern North Sea", "full": 2, "empty": 2, "unsure": 0, "ships": {"full": [538004172, 311027600], "empty": [636016128, 311027400], "unsure": []}},
+{"time_utc": "2026-11-24T23:15:49+00:00", "area": "English Channel & southern North Sea", "full": 4, "empty": 1, "unsure": 0, "ships": {"full": [636017059, 636023194, 538010003, 538005826], "empty": [636016128], "unsure": []}},
+{"time_utc": "2026-11-25T05:39:50+00:00", "area": "English Channel & southern North Sea", "full": 2, "empty": 1, "unsure": 0, "ships": {"full": [230687000, 538005826], "empty": [311027400], "unsure": []}},
+{"time_utc": "2026-11-25T17:35:17+00:00", "area": "English Channel & southern North Sea", "full": 1, "empty": 1, "unsure": 0, "ships": {"full": [352006655], "empty": [636021310], "unsure": []}},
+{"time_utc": "2026-11-26T02:00:20+00:00", "area": "English Channel & southern North Sea", "full": 0, "empty": 1, "unsure": 1, "ships": {"full": [], "empty": [354290000], "unsure": [235108528]}},
+{"time_utc": "2026-11-26T11:15:11+00:00", "area": "English Channel & southern North Sea", "full": 0, "empty": 0, "unsure": 1, "ships": {"full": [], "empty": [], "unsure": [538006082]}},
+{"time_utc": "2026-11-26T20:26:24+00:00", "area": "English Channel & southern North Sea", "full": 3, "empty": 1, "unsure": 4, "ships": {"full": [636019492, 538008916, 249534000], "empty": [352001786], "unsure": [241940000, 314362000, 538006082, 538011693]}},
+{"time_utc": "2026-11-27T03:07:24+00:00", "area": "English Channel & southern North Sea", "full": 2, "empty": 1, "unsure": 2, "ships": {"full": [538004172, 273129330], "empty": [240447000], "unsure": [538009474, 249948000]}},
+{"time_utc": "2026-11-27T12:55:39+00:00", "area": "English Channel & southern North Sea", "full": 1, "empty": 3, "unsure": 1, "ships": {"full": [311000766], "empty": [256550000, 241604000, 240447000], "unsure": [538009474]}},
+{"time_utc": "2026-11-27T22:17:11+00:00", "area": "English Channel & southern North Sea", "full": 0, "empty": 1, "unsure": 1, "ships": {"full": [], "empty": [636024606], "unsure": [538009474]}},
+{"time_utc": "2026-11-28T04:09:40+00:00", "area": "English Channel & southern North Sea", "full": 3, "empty": 4, "unsure": 3, "ships": {"full": [538011492, 273125720, 538006769], "empty": [249534000, 461000253, 538011693, 538012068], "unsure": [240447000, 235108528, 538009474]}},
+{"time_utc": "2026-11-28T13:25:49+00:00", "area": "English Channel & southern North Sea", "full": 2, "empty": 2, "unsure": 1, "ships": {"full": [235076275, 235108529], "empty": [228451900, 461000253], "unsure": [538009474]}},
+{"time_utc": "2026-11-28T21:13:30+00:00", "area": "English Channel & southern North Sea", "full": 3, "empty": 0, "unsure": 0, "ships": {"full": [235108529, 563100600, 235076275], "empty": [], "unsure": []}},
+{"time_utc": "2026-11-29T02:27:44+00:00", "area": "English Channel & southern North Sea", "full": 2, "empty": 2, "unsure": 1, "ships": {"full": [538006769, 230687000], "empty": [273279660, 241604000], "unsure": [636023876]}},
+{"time_utc": "2026-11-29T10:49:42+00:00", "area": "English Channel & southern North Sea", "full": 1, "empty": 0, "unsure": 1, "ships": {"full": [538009741], "empty": [], "unsure": [538011088]}},
+{"time_utc": "2026-11-29T19:35:11+00:00", "area": "English Channel & southern North Sea", "full": 1, "empty": 1, "unsure": 0, "ships": {"full": [235076275], "empty": [636023876], "unsure": []}},
+{"time_utc": "2026-11-30T02:11:25+00:00", "area": "English Channel & southern North Sea", "full": 4, "empty": 2, "unsure": 1, "ships": {"full": [235108529, 235076275, 248993000, 538009036], "empty": [211129120, 311000306], "unsure": [538012317]}},
+{"time_utc": "2026-11-30T12:03:18+00:00", "area": "English Channel & southern North Sea", "full": 0, "empty": 1, "unsure": 0, "ships": {"full": [], "empty": [538012251], "unsure": []}},
+{"time_utc": "2026-12-01T02:47:27+00:00", "area": "English Channel & southern North Sea", "full": 1, "empty": 0, "unsure": 1, "ships": {"full": [538007848], "empty": [], "unsure": [538012317]}},
+{"time_utc": "2026-12-01T21:43:58+00:00", "area": "English Channel & southern North Sea", "full": 2, "empty": 0, "unsure": 3, "ships": {"full": [273120230, 538009957], "empty": [], "unsure": [538006769, 256869000, 256954000]}},
+{"time_utc": "2026-12-02T17:46:00+00:00", "area": "English Channel & southern North Sea", "full": 2, "empty": 0, "unsure": 0, "ships": {"full": [636024871, 248022000], "empty": [], "unsure": []}},
+{"time_utc": "2026-12-04T10:31:21+00:00", "area": "English Channel & southern North Sea", "full": 0, "empty": 2, "unsure": 1, "ships": {"full": [], "empty": [538008785, 248022000], "unsure": [461000238]}},
+{"time_utc": "2026-12-04T19:26:36+00:00", "area": "English Channel & southern North Sea", "full": 1, "empty": 2, "unsure": 0, "ships": {"full": [538008913], "empty": [248155000, 248022000], "unsure": []}},
+{"time_utc": "2026-12-05T02:05:18+00:00", "area": "English Channel & southern North Sea", "full": 6, "empty": 1, "unsure": 2, "ships": {"full": [311000974, 273259630, 311001594, 538007916, 311000225, 667002511], "empty": [311073800], "unsure": [563128700, 538012269]}},
+{"time_utc": "2026-12-05T11:04:53+00:00", "area": "English Channel & southern North Sea", "full": 3, "empty": 1, "unsure": 0, "ships": {"full": [241778000, 240243000, 311000379], "empty": [241712000], "unsure": []}},
+{"time_utc": "2026-12-06T01:56:27+00:00", "area": "English Channel & southern North Sea", "full": 1, "empty": 4, "unsure": 1, "ships": {"full": [636020999], "empty": [538007916, 311001585, 309368000, 636024677], "unsure": [311000971]}},
+{"time_utc": "2026-12-06T10:43:54+00:00", "area": "English Channel & southern North Sea", "full": 2, "empty": 0, "unsure": 2, "ships": {"full": [538008913, 538012762], "empty": [], "unsure": [311000225, 636023879]}},
+{"time_utc": "2026-12-06T19:32:58+00:00", "area": "English Channel & southern North Sea", "full": 3, "empty": 1, "unsure": 1, "ships": {"full": [219315000, 563003300, 538008913], "empty": [538007916], "unsure": [477212700]}},
+{"time_utc": "2026-12-07T01:31:19+00:00", "area": "English Channel & southern North Sea", "full": 6, "empty": 0, "unsure": 1, "ships": {"full": [219772000, 538012762, 311001594, 311000379, 259106000, 311027700], "empty": [], "unsure": [636023860]}},
+{"time_utc": "2026-12-07T10:08:45+00:00", "area": "English Channel & southern North Sea", "full": 3, "empty": 2, "unsure": 0, "ships": {"full": [538008913, 538008911, 311000379], "empty": [538009474, 538007916], "unsure": []}},
+{"time_utc": "2026-12-08T00:03:11+00:00", "area": "English Channel & southern North Sea", "full": 5, "empty": 2, "unsure": 3, "ships": {"full": [538008913, 219773000, 235108532, 311000379, 538012762], "empty": [240547000, 563128700], "unsure": [228505900, 352007049, 461000254]}},
+{"time_utc": "2026-12-08T11:11:46+00:00", "area": "English Channel & southern North Sea", "full": 3, "empty": 2, "unsure": 1, "ships": {"full": [311027600, 215461000, 538012762], "empty": [563298200, 563087400], "unsure": [352007049]}},
+{"time_utc": "2026-12-08T22:38:15+00:00", "area": "English Channel & southern North Sea", "full": 3, "empty": 0, "unsure": 4, "ships": {"full": [538012762, 311000379, 636020999], "empty": [], "unsure": [248467000, 538011189, 538008771, 311027700]}},
+{"time_utc": "2026-12-09T07:55:03+00:00", "area": "English Channel & southern North Sea", "full": 1, "empty": 1, "unsure": 1, "ships": {"full": [636024973], "empty": [352007049], "unsure": [228464700]}},
+{"time_utc": "2026-12-09T23:41:59+00:00", "area": "English Channel & southern North Sea", "full": 1, "empty": 1, "unsure": 1, "ships": {"full": [538008913], "empty": [219315000], "unsure": [311046300]}},
+{"time_utc": "2026-12-10T14:46:38+00:00", "area": "English Channel & southern North Sea", "full": 3, "empty": 1, "unsure": 2, "ships": {"full": [219773000, 538012682, 538008913], "empty": [636020999], "unsure": [311046300, 209356000]}},
+{"time_utc": "2026-12-11T07:51:00+00:00", "area": "English Channel & southern North Sea", "full": 3, "empty": 2, "unsure": 2, "ships": {"full": [538012762, 311001594, 636024336], "empty": [219315000, 352005520], "unsure": [538009474, 241987000]}},
+{"time_utc": "2026-12-12T01:49:47+00:00", "area": "English Channel & southern North Sea", "full": 7, "empty": 3, "unsure": 2, "ships": {"full": [538009474, 538012682, 636024336, 219773000, 241771000, 419002085, 538012762], "empty": [538006216, 219315000, 636017134], "unsure": [311046300, 636023559]}},
+{"time_utc": "2026-12-12T17:11:47+00:00", "area": "English Channel & southern North Sea", "full": 4, "empty": 1, "unsure": 3, "ships": {"full": [538009248, 636024336, 538012762, 563184500], "empty": [636023860], "unsure": [311046300, 205104000, 241730000]}},
+{"time_utc": "2026-12-13T07:05:22+00:00", "area": "English Channel & southern North Sea", "full": 2, "empty": 2, "unsure": 1, "ships": {"full": [565949000, 538009055], "empty": [241771000, 249694000], "unsure": [538008771]}},
+{"time_utc": "2026-12-13T23:06:56+00:00", "area": "English Channel & southern North Sea", "full": 3, "empty": 1, "unsure": 4, "ships": {"full": [311000765, 373594000, 538009474], "empty": [636019392], "unsure": [352006279, 256376000, 538012479, 563184500]}},
+{"time_utc": "2026-12-14T11:02:27+00:00", "area": "English Channel & southern North Sea", "full": 6, "empty": 1, "unsure": 1, "ships": {"full": [240565000, 636024336, 311000765, 636019055, 241368000, 209508000], "empty": [636023559], "unsure": [563184500]}},
+{"time_utc": "2026-12-15T08:56:41+00:00", "area": "English Channel & southern North Sea", "full": 4, "empty": 0, "unsure": 2, "ships": {"full": [565949000, 209508000, 219312000, 273125420], "empty": [], "unsure": [240565000, 538008816]}},
+{"time_utc": "2026-12-16T04:35:34+00:00", "area": "English Channel & southern North Sea", "full": 3, "empty": 1, "unsure": 2, "ships": {"full": [311000277, 241368000, 219312000], "empty": [219490000], "unsure": [636021146, 538011354]}},
+{"time_utc": "2026-12-16T16:16:48+00:00", "area": "English Channel & southern North Sea", "full": 3, "empty": 1, "unsure": 3, "ships": {"full": [538011516, 636024336, 314362000], "empty": [538011354], "unsure": [353727000, 477165800, 636025288]}},
+{"time_utc": "2026-12-16T23:17:59+00:00", "area": "English Channel & southern North Sea", "full": 3, "empty": 1, "unsure": 2, "ships": {"full": [373594000, 241368000, 565949000], "empty": [636020815], "unsure": [353727000, 311000548]}},
+{"time_utc": "2026-12-17T03:30:28+00:00", "area": "English Channel & southern North Sea", "full": 0, "empty": 1, "unsure": 1, "ships": {"full": [], "empty": [538013418], "unsure": [477165800]}},
+{"time_utc": "2026-12-17T10:19:57+00:00", "area": "English Channel & southern North Sea", "full": 3, "empty": 2, "unsure": 4, "ships": {"full": [311000277, 636024336, 311000766], "empty": [563173900, 373594000], "unsure": [311000548, 636025288, 248531000, 538008816]}},
+{"time_utc": "2026-12-17T16:52:21+00:00", "area": "English Channel & southern North Sea", "full": 4, "empty": 2, "unsure": 1, "ships": {"full": [241368000, 565949000, 219312000, 311000766], "empty": [240894000, 636020815], "unsure": [228421700]}},
+{"time_utc": "2026-12-17T21:30:52+00:00", "area": "English Channel & southern North Sea", "full": 5, "empty": 0, "unsure": 1, "ships": {"full": [311002013, 538003882, 311000766, 565949000, 636025941], "empty": [], "unsure": [538008771]}},
+{"time_utc": "2026-12-18T00:59:40+00:00", "area": "English Channel & southern North Sea", "full": 5, "empty": 0, "unsure": 1, "ships": {"full": [636021311, 241096000, 538005825, 636018917, 538006081], "empty": [], "unsure": [477309900]}},
+{"time_utc": "2026-12-18T06:56:01+00:00", "area": "English Channel & southern North Sea", "full": 1, "empty": 2, "unsure": 1, "ships": {"full": [538005825], "empty": [636020815, 563173900], "unsure": [228421700]}},
+{"time_utc": "2026-12-18T14:12:21+00:00", "area": "English Channel & southern North Sea", "full": 5, "empty": 6, "unsure": 1, "ships": {"full": [538005825, 311002013, 636025941, 538008771, 311000277], "empty": [563173900, 667001949, 311001594, 636022368, 373594000, 636020815], "unsure": [538007007]}},
+{"time_utc": "2026-12-18T19:11:50+00:00", "area": "English Channel & southern North Sea", "full": 4, "empty": 3, "unsure": 6, "ships": {"full": [219036882, 636021119, 241368000, 311000277], "empty": [311000580, 636025194, 538011516], "unsure": [353727000, 538012479, 311027700, 352006279, 538007007, 636025288]}},
+{"time_utc": "2026-12-18T23:03:16+00:00", "area": "English Channel & southern North Sea", "full": 10, "empty": 6, "unsure": 3, "ships": {"full": [311000277, 241096000, 565949000, 241293000, 538006771, 249986000, 240955000, 636021119, 636018294, 538005825], "empty": [636025194, 311000580, 636020815, 538007563, 538006922, 563173900], "unsure": [311001681, 311000634, 352006279]}},
+{"time_utc": "2026-12-19T02:29:59+00:00", "area": "English Channel & southern North Sea", "full": 5, "empty": 1, "unsure": 4, "ships": {"full": [219036882, 563068600, 241368000, 538005825, 563343200], "empty": [636025194], "unsure": [228421600, 538007007, 636025288, 311000634]}},
+{"time_utc": "2026-12-19T08:19:33+00:00", "area": "English Channel & southern North Sea", "full": 4, "empty": 1, "unsure": 1, "ships": {"full": [219036882, 215497000, 538008771, 311002519], "empty": [563173900], "unsure": [636023558]}},
+{"time_utc": "2026-12-20T06:46:49+00:00", "area": "English Channel & southern North Sea", "full": 3, "empty": 2, "unsure": 2, "ships": {"full": [538006081, 636021119, 241368000], "empty": [311000277, 538005826], "unsure": [477310100, 636021146]}},
+{"time_utc": "2026-12-20T18:46:46+00:00", "area": "English Channel & southern North Sea", "full": 6, "empty": 1, "unsure": 4, "ships": {"full": [636021119, 240955000, 525501972, 538012980, 241348000, 538009248], "empty": [538003882], "unsure": [538007007, 248895000, 636023558, 477310100]}},
+{"time_utc": "2026-12-20T22:43:53+00:00", "area": "English Channel & southern North Sea", "full": 5, "empty": 2, "unsure": 4, "ships": {"full": [249857000, 636021119, 563068600, 241348000, 241293000], "empty": [538010101, 241096000], "unsure": [477310100, 412706000, 477165800, 538012479]}},
+{"time_utc": "2026-12-21T02:30:11+00:00", "area": "English Channel & southern North Sea", "full": 2, "empty": 2, "unsure": 3, "ships": {"full": [241293000, 215497000], "empty": [538010101, 256759000], "unsure": [477165800, 477310100, 538006081]}},
+{"time_utc": "2026-12-21T09:24:09+00:00", "area": "English Channel & southern North Sea", "full": 4, "empty": 2, "unsure": 3, "ships": {"full": [538011354, 636020098, 311000974, 525501972], "empty": [228421600, 636025336], "unsure": [248895000, 636025824, 538007007]}},
+{"time_utc": "2026-12-21T19:23:34+00:00", "area": "English Channel & southern North Sea", "full": 5, "empty": 0, "unsure": 1, "ships": {"full": [525501972, 248895000, 636020098, 311000974, 538009248], "empty": [], "unsure": [538007007]}},
+{"time_utc": "2026-12-22T01:47:22+00:00", "area": "English Channel & southern North Sea", "full": 9, "empty": 1, "unsure": 2, "ships": {"full": [311000765, 538009248, 241293000, 538012980, 538006771, 248895000, 311000974, 241348000, 525501972], "empty": [636020739], "unsure": [563068600, 538006081]}},
+{"time_utc": "2026-12-22T17:08:08+00:00", "area": "English Channel & southern North Sea", "full": 4, "empty": 1, "unsure": 2, "ships": {"full": [538012980, 241348000, 241293000, 215497000], "empty": [563063200], "unsure": [248686000, 352006279]}},
+{"time_utc": "2026-12-22T22:20:29+00:00", "area": "English Channel & southern North Sea", "full": 4, "empty": 4, "unsure": 3, "ships": {"full": [215497000, 538012980, 311046300, 311000974], "empty": [636025824, 538006771, 246295000, 538013418], "unsure": [538006081, 374007000, 352006279]}},
+{"time_utc": "2026-12-23T02:46:04+00:00", "area": "English Channel & southern North Sea", "full": 1, "empty": 1, "unsure": 0, "ships": {"full": [538005825], "empty": [538006771], "unsure": []}},
+{"time_utc": "2026-12-30T00:00:34+00:00", "area": "English Channel & southern North Sea", "full": 0, "empty": 1, "unsure": 1, "ships": {"full": [], "empty": [636018456], "unsure": [636026177]}},
+{"time_utc": "2026-12-30T00:15:18+00:00", "area": "English Channel & southern North Sea", "full": 1, "empty": 2, "unsure": 0, "ships": {"full": [538006082], "empty": [636018456, 636025995], "unsure": []}},
+{"time_utc": "2026-12-30T00:39:29+00:00", "area": "English Channel & southern North Sea", "full": 1, "empty": 2, "unsure": 7, "ships": {"full": [538006082], "empty": [636018456, 636025995], "unsure": [241293000, 259106000, 311000974, 353727000, 563068600, 613411302, 636026177]}}
 ]
