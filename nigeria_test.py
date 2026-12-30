@@ -19,6 +19,8 @@ AREAS = [
     ("Ghana (Tema, Takoradi)", 4.0, -3.10, 6.2, 1.00),
     ("Ivory Coast (Abidjan)", 4.0, -6.00, 6.0, -3.10),
     ("Cameroon and Equatorial Guinea", 2.0, 8.30, 5.0, 10.00),
+    ("Gabon (Libreville, Port-Gentil)", -1.0, 8.30, 2.0, 10.00),
+    ("Sao Tome and Principe", -0.2, 6.20, 1.9, 7.70),
 ]
 
 def area(lat, lon):
@@ -63,6 +65,13 @@ async def main():
     for name in [a[0] for a in AREAS] + ["Open sea / elsewhere"]:
         ids = [i for i in where if where[i] == name]
         print(f"RESULT area {name}: {len(ids)} ships, {sum(i in gulf['cards'] for i in ids)} with ID card")
+    print("RESULT --- where the signals came from (rounded to half a degree) ---")
+    spots = Counter((round(p[0] * 2) / 2, round(p[1] * 2) / 2) for p in gulf["pos"].values())
+    for spot, n in spots.most_common(30):
+        print("RESULT spot", spot, n)
+    print("RESULT --- every signal ---")
+    for i, p in list(gulf["pos"].items())[:80]:
+        print("RESULT", i, round(p[0], 3), round(p[1], 3), p[2])
     print("RESULT --- every ship in Nigerian areas (max 60) ---")
     for i in [i for i in where if where[i].startswith("NIGERIA")][:60]:
         print("RESULT", i, where[i], gulf["pos"][i], gulf["cards"].get(i, "no ID card"))
