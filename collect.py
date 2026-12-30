@@ -208,12 +208,12 @@ def write_summary():
         f.write("[\n" + ",\n".join(json.dumps(row) for row in rows) + "\n]\n")   # one snapshot per line
 
 
-async def listen_once(kind, heard, positions, id_cards, stop_at):
+async def listen_once(kind, heard, positions, id_cards, stop_at, boxes):
     """One phone call to the feed, for one kind of message. Returns when time is up; raises if the line drops."""
     async with websockets.connect(URL) as ws:
         subscription = {
             "APIKey": API_KEY,
-            "BoundingBoxes": AREA_BOXES,
+            "BoundingBoxes": boxes,
             "FilterMessageTypes": [kind],
         }
         await ws.send(json.dumps(subscription))
@@ -238,11 +238,11 @@ async def listen_once(kind, heard, positions, id_cards, stop_at):
                 continue                          # a damaged message: skip it
 
 
-async def keep_listening(kind, heard, positions, id_cards, stop_at):
+async def keep_listening(kind, heard, positions, id_cards, stop_at, boxes=AREA_BOXES):
     """Keep redialling until the time is up; the notebooks survive each hang-up."""
     while time.monotonic() < stop_at:
         try:
-            await listen_once(kind, heard, positions, id_cards, stop_at)
+            await listen_once(kind, heard, positions, id_cards, stop_at, boxes)
         except (websockets.exceptions.WebSocketException, OSError) as problem:
             print(f"{kind} line dropped ({problem}). Reconnecting in 5 seconds...")
             await asyncio.sleep(5)

@@ -8,10 +8,14 @@ on:
 permissions:
   contents: write               # allows it to save tankers.json back into the repo
 
+concurrency:                    # one run at a time: the free key only allows two connections
+  group: ship-feed
+  cancel-in-progress: false
+
 jobs:
   collect:
     runs-on: ubuntu-latest      # a fresh Linux computer from GitHub
-    timeout-minutes: 20         # give up if something hangs
+    timeout-minutes: 40         # give up if something hangs
 
     steps:
       - name: Get the repo
@@ -36,4 +40,21 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add tankers.json history/ summary.json ships.json
           git diff --staged --quiet || git commit -m "Update tankers ($(date -u +'%d %b %H:%M') UTC)"
+          git push
+
+      # Vancouver goes second, and still runs if the Channel feed failed
+      - name: Record Vancouver
+        if: ${{ !cancelled() }}
+        run: python vancouver.py
+        env:
+          OPENWATERS_TOKEN: ${{ secrets.OPENWATERS_TOKEN }}
+
+      - name: Save Vancouver
+        if: ${{ !cancelled() }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add vancouver/
+          git diff --staged --quiet || git commit -m "Update Vancouver ($(date -u +'%d %b %H:%M') UTC)"
+          git pull --rebase
           git push

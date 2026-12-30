@@ -35,6 +35,12 @@ A full tanker sits lower in the water than an empty one. Counting full tankers m
 - [x] Map page
 - [x] Weekly count of full tankers vs the oil price
 
+## Vancouver recorder
+
+`vancouver.py` listens around Vancouver, Canada's main west coast exit for crude oil, straight after each Channel run. It adds one line per run to `vancouver/log/`: every tanker over 150 m, where it was, how deep it sat and how old that depth reading is. It only records for now. The aim is to count loaded tankers leaving the Westridge terminal and check the count against official export figures.
+
+A line with `"feed_ok": false` means the feed was broken, not that no ships were there.
+
 ## Things I've learned from the data
 
 - Most tankers in the Channel are small coastal, fuel and chemical tankers, not crude carriers.
