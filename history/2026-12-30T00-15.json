@@ -1,0 +1,78 @@
+{
+  "updated_utc": "2026-12-30T00:15:18+00:00",
+  "area": "English Channel & southern North Sea",
+  "boxes": [
+    [
+      [
+        49.0,
+        -6.0
+      ],
+      [
+        51.5,
+        2.0
+      ]
+    ],
+    [
+      [
+        51.0,
+        1.5
+      ],
+      [
+        53.5,
+        5.0
+      ]
+    ]
+  ],
+  "counts": {
+    "full": 1,
+    "empty": 2,
+    "unsure": 0
+  },
+  "ships": [
+    {
+      "mmsi": 538006082,
+      "name": "STI STABILITY",
+      "size_class": "Aframax",
+      "length_m": 250,
+      "draught_m": 14.3,
+      "full_draught_m": 14.5,
+      "pct_full": 99,
+      "status": "full",
+      "destination": "BEANR",
+      "lat": 51.289768333333335,
+      "lon": 4.337986666666667,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-30 00:13:42.200826833 +0000 UTC"
+    },
+    {
+      "mmsi": 636018456,
+      "name": "CIELO DI ROTTERDAM",
+      "size_class": "Aframax",
+      "length_m": 228,
+      "draught_m": 8.5,
+      "full_draught_m": 14.5,
+      "pct_full": 59,
+      "status": "empty",
+      "destination": "BEANR",
+      "lat": 51.36532,
+      "lon": 4.2214616666666664,
+      "speed_kn": 4.9,
+      "last_seen_utc": "2026-12-30 00:15:13.574885649 +0000 UTC"
+    },
+    {
+      "mmsi": 636025995,
+      "name": "DOKOS",
+      "size_class": "Suezmax",
+      "length_m": 274,
+      "draught_m": 9,
+      "full_draught_m": 16.5,
+      "pct_full": 55,
+      "status": "empty",
+      "destination": "FOR ORDERS",
+      "lat": 52.38997166666666,
+      "lon": 2.8656733333333335,
+      "speed_kn": 11.9,
+      "last_seen_utc": "2026-12-30 00:13:12 +0000 UTC"
+    }
+  ]
+}
