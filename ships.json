@@ -935,6 +935,14 @@
   "destination": "FOR ORDERS",
   "card_utc": "2026-11-22T22:43:37+00:00"
  },
+ "352004757": {
+  "name": "ASP TREASURES",
+  "type": 80,
+  "length_m": 256,
+  "draught_m": 13.7,
+  "destination": "LTBOT",
+  "card_utc": "2026-12-30T02:08:05+00:00"
+ },
  "352005520": {
   "name": "KAI 1",
   "type": 80,
@@ -1205,7 +1213,7 @@
   "length_m": 250,
   "draught_m": 14.3,
   "destination": "BEANR",
-  "card_utc": "2026-12-30T00:39:29+00:00"
+  "card_utc": "2026-12-30T02:08:05+00:00"
  },
  "538006197": {
   "name": "ADVANTAGE SPICE",
@@ -1749,7 +1757,7 @@
   "length_m": 228,
   "draught_m": 8.5,
   "destination": "BEANR",
-  "card_utc": "2026-12-30T00:39:29+00:00"
+  "card_utc": "2026-12-30T02:08:05+00:00"
  },
  "636018671": {
   "name": "LEVANTINE SEA",
@@ -2101,7 +2109,7 @@
   "length_m": 249,
   "draught_m": 9.3,
   "destination": "GIGIB",
-  "card_utc": "2026-12-30T00:00:34+00:00"
+  "card_utc": "2026-12-30T02:08:05+00:00"
  },
  "636026340": {
   "name": "ASP SERENE",
