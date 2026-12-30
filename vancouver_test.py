@@ -41,6 +41,11 @@ async def main():
                     if "error" in m:
                         raise SystemExit(f"The feed said: {m['error']}")
                     kind = m.get("MessageType"); msgs[kind] += 1
+                    if "MetaData" not in m or "Message" not in m:
+                        if msgs["odd"] < 5:
+                            print("RESULT odd message:", json.dumps(m)[:400])
+                        msgs["odd"] += 1
+                        continue
                     mmsi = m["MetaData"]["MMSI"]; body = m["Message"].get(kind, {})
                     if kind == "PositionReport":
                         pos[mmsi] = (body["Latitude"], body["Longitude"], body["Sog"], m["MetaData"].get("ShipName", "").strip())
