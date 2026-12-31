@@ -1,0 +1,209 @@
+{
+  "updated_utc": "2026-12-31T15:38:16+00:00",
+  "area": "English Channel & southern North Sea",
+  "boxes": [
+    [
+      [
+        49.0,
+        -6.0
+      ],
+      [
+        51.5,
+        2.0
+      ]
+    ],
+    [
+      [
+        51.0,
+        1.5
+      ],
+      [
+        53.5,
+        5.0
+      ]
+    ]
+  ],
+  "counts": {
+    "full": 0,
+    "empty": 1,
+    "unsure": 10
+  },
+  "ships": [
+    {
+      "mmsi": 241293000,
+      "name": "AMAZON VIRTUE",
+      "size_class": "Aframax",
+      "length_m": 228,
+      "draught_m": 0,
+      "full_draught_m": 14.5,
+      "pct_full": null,
+      "status": "unsure",
+      "destination": "UNKNOWN",
+      "card_utc": "2026-12-22T17:08:08+00:00",
+      "lat": 50.66186666666667,
+      "lon": 0.7317833333333332,
+      "speed_kn": 5.5,
+      "last_seen_utc": "2026-12-31 15:29:23 +0000 UTC"
+    },
+    {
+      "mmsi": 311027500,
+      "name": "MARAN NANSEN",
+      "size_class": "Aframax",
+      "length_m": 249,
+      "draught_m": 0,
+      "full_draught_m": 14.5,
+      "pct_full": null,
+      "status": "unsure",
+      "destination": "UNKNOWN",
+      "card_utc": "2026-12-30T10:25:37+00:00",
+      "lat": 51.96099166666667,
+      "lon": 4.13432,
+      "speed_kn": 8.5,
+      "last_seen_utc": "2026-12-31 15:34:17.562091967 +0000 UTC"
+    },
+    {
+      "mmsi": 352001786,
+      "name": "NEW APEX",
+      "size_class": "Suezmax",
+      "length_m": 293,
+      "draught_m": 0,
+      "full_draught_m": 16.5,
+      "pct_full": null,
+      "status": "unsure",
+      "destination": "UNKNOWN",
+      "card_utc": "2026-11-26T20:26:24+00:00",
+      "lat": 51.31953333333333,
+      "lon": -5.286888333333334,
+      "speed_kn": 0.9,
+      "last_seen_utc": "2026-12-31 15:34:00 +0000 UTC"
+    },
+    {
+      "mmsi": 538006082,
+      "name": "STI STABILITY",
+      "size_class": "Aframax",
+      "length_m": 250,
+      "draught_m": 8.8,
+      "full_draught_m": 14.5,
+      "pct_full": 61,
+      "status": "unsure",
+      "destination": "BEANR",
+      "card_utc": "2026-12-31T15:38:16+00:00",
+      "lat": 51.261365,
+      "lon": 4.361103333333333,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-31 15:36:27.299719462 +0000 UTC"
+    },
+    {
+      "mmsi": 538006769,
+      "name": "FRONT LYNX",
+      "size_class": "Aframax",
+      "length_m": 252,
+      "draught_m": 0,
+      "full_draught_m": 14.5,
+      "pct_full": null,
+      "status": "unsure",
+      "destination": "UNKNOWN",
+      "card_utc": "2026-12-01T21:43:58+00:00",
+      "lat": 50.54945,
+      "lon": 1.0888833333333332,
+      "speed_kn": 13.4,
+      "last_seen_utc": "2026-12-31 15:32:08 +0000 UTC"
+    },
+    {
+      "mmsi": 538006922,
+      "name": "PACIFIC NAFSIKA",
+      "size_class": "Aframax",
+      "length_m": 250,
+      "draught_m": 0,
+      "full_draught_m": 14.5,
+      "pct_full": null,
+      "status": "unsure",
+      "destination": "UNKNOWN",
+      "card_utc": "2026-12-30T10:25:37+00:00",
+      "lat": 51.905085,
+      "lon": 3.4539366666666664,
+      "speed_kn": 0.2,
+      "last_seen_utc": "2026-12-31 15:28:21 +0000 UTC"
+    },
+    {
+      "mmsi": 538011442,
+      "name": "MH GLADIATOR",
+      "size_class": "Aframax",
+      "length_m": 249,
+      "draught_m": 0,
+      "full_draught_m": 14.5,
+      "pct_full": null,
+      "status": "unsure",
+      "destination": "UNKNOWN",
+      "card_utc": "2026-12-30T10:25:37+00:00",
+      "lat": 50.36102833333334,
+      "lon": -0.8398966666666666,
+      "speed_kn": 5.2,
+      "last_seen_utc": "2026-12-31 15:34:31 +0000 UTC"
+    },
+    {
+      "mmsi": 613411302,
+      "name": "SMYRTOS",
+      "size_class": "Aframax",
+      "length_m": 244,
+      "draught_m": 0,
+      "full_draught_m": 14.5,
+      "pct_full": null,
+      "status": "unsure",
+      "destination": "UNKNOWN",
+      "card_utc": "2026-11-13T23:46:13+00:00",
+      "lat": 50.567985,
+      "lon": -2.3743816666666664,
+      "speed_kn": 0.1,
+      "last_seen_utc": "2026-12-31 15:34:15 +0000 UTC"
+    },
+    {
+      "mmsi": 636020815,
+      "name": "NEW TRUST",
+      "size_class": "Suezmax",
+      "length_m": 274,
+      "draught_m": 0,
+      "full_draught_m": 16.5,
+      "pct_full": null,
+      "status": "unsure",
+      "destination": "UNKNOWN",
+      "card_utc": "2026-12-18T23:03:16+00:00",
+      "lat": 50.78094,
+      "lon": 1.0314283333333334,
+      "speed_kn": 8.3,
+      "last_seen_utc": "2026-12-31 15:34:32 +0000 UTC"
+    },
+    {
+      "mmsi": 636024970,
+      "name": "RIVERSIDE",
+      "size_class": "Aframax",
+      "length_m": 250,
+      "draught_m": 8,
+      "full_draught_m": 14.5,
+      "pct_full": 55,
+      "status": "empty",
+      "destination": "FOR_ORDERS",
+      "card_utc": "2026-12-31T15:38:16+00:00",
+      "lat": 51.416399999999996,
+      "lon": 1.9351666666666667,
+      "speed_kn": 13.6,
+      "last_seen_utc": "2026-12-31 15:34:36 +0000 UTC"
+    },
+    {
+      "mmsi": 636026177,
+      "name": "HRIST",
+      "size_class": "Aframax",
+      "length_m": 249,
+      "draught_m": 0,
+      "full_draught_m": 14.5,
+      "pct_full": null,
+      "status": "unsure",
+      "destination": "UNKNOWN",
+      "card_utc": "2026-12-30T02:08:05+00:00",
+      "lat": 50.38675,
+      "lon": -3.09436,
+      "speed_kn": 2.5,
+      "last_seen_utc": "2026-12-31 15:36:09.014775358 +0000 UTC"
+    }
+  ]
+}
