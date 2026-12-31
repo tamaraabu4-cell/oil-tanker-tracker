@@ -31,6 +31,14 @@
   "destination": "USNAX",
   "card_utc": "2026-12-30T18:07:29+00:00"
  },
+ "366948190": {
+  "name": "ALASKAN FRONTIER",
+  "type": 80,
+  "length_m": 287,
+  "draught_m": 9.3,
+  "destination": "USCLM",
+  "card_utc": "2026-12-31T22:17:32+00:00"
+ },
  "367109000": {
   "name": "OVERSEAS HOUSTON",
   "type": 80,
@@ -69,7 +77,7 @@
   "length_m": 160,
   "draught_m": 7,
   "destination": "CAVAN",
-  "card_utc": "2026-12-31T15:48:18+00:00"
+  "card_utc": "2026-12-31T22:17:32+00:00"
  },
  "538010452": {
   "name": "PIS KERINCI",
@@ -85,7 +93,7 @@
   "length_m": 183,
   "draught_m": 8,
   "destination": "USCP4",
-  "card_utc": "2026-12-31T15:48:18+00:00"
+  "card_utc": "2026-12-31T22:17:32+00:00"
  },
  "563269500": {
   "name": "JAL KALP",
@@ -101,7 +109,7 @@
   "length_m": 228,
   "draught_m": 8.3,
   "destination": "CAVAN",
-  "card_utc": "2026-12-31T15:48:18+00:00"
+  "card_utc": "2026-12-31T22:17:32+00:00"
  },
  "636018670": {
   "name": "IBERIAN SEA",
@@ -109,15 +117,15 @@
   "length_m": 250,
   "draught_m": 9.1,
   "destination": "CAVAN",
-  "card_utc": "2026-12-31T07:11:04+00:00"
+  "card_utc": "2026-12-31T22:17:32+00:00"
  },
  "636021583": {
   "name": "DEE4 KASTANIA",
   "type": 80,
   "length_m": 183,
-  "draught_m": 11,
+  "draught_m": 11.1,
   "destination": "CAVAN",
-  "card_utc": "2026-12-31T15:48:18+00:00"
+  "card_utc": "2026-12-31T22:17:32+00:00"
  },
  "636026018": {
   "name": "ATLANTIC JASPER",
