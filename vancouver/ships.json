@@ -1,11 +1,19 @@
 {
+ "255806059": {
+  "name": "NORDINDEPENDENCE",
+  "type": 80,
+  "length_m": 236,
+  "draught_m": 13.4,
+  "destination": "KRUSN",
+  "card_utc": "2026-12-31T00:07:10+00:00"
+ },
  "338879000": {
   "name": "CALIFORNIA VOYAGER",
   "type": 80,
   "length_m": 187,
   "draught_m": 11.1,
   "destination": "USPEF",
-  "card_utc": "2026-12-30T18:07:29+00:00"
+  "card_utc": "2026-12-31T00:07:10+00:00"
  },
  "352005478": {
   "name": "NAVE OHANA",
@@ -21,7 +29,7 @@
   "length_m": 183,
   "draught_m": 8.5,
   "destination": "PORT ANGELES WA",
-  "card_utc": "2026-12-30T18:07:29+00:00"
+  "card_utc": "2026-12-31T00:07:10+00:00"
  },
  "370738000": {
   "name": "ARGENT SUNRISE",
@@ -61,7 +69,23 @@
   "length_m": 250,
   "draught_m": 9.5,
   "destination": "CAVAN",
-  "card_utc": "2026-12-30T18:07:29+00:00"
+  "card_utc": "2026-12-31T00:07:10+00:00"
+ },
+ "538011985": {
+  "name": "DION",
+  "type": 80,
+  "length_m": 183,
+  "draught_m": 8,
+  "destination": "USCP4",
+  "card_utc": "2026-12-31T00:07:10+00:00"
+ },
+ "563269500": {
+  "name": "JAL KALP",
+  "type": 80,
+  "length_m": 183,
+  "draught_m": 8.2,
+  "destination": "USOTS",
+  "card_utc": "2026-12-31T00:07:10+00:00"
  },
  "636017501": {
   "name": "NORTH SEA",
@@ -69,7 +93,23 @@
   "length_m": 228,
   "draught_m": 8.3,
   "destination": "CAVAN",
-  "card_utc": "2026-12-30T18:07:29+00:00"
+  "card_utc": "2026-12-31T00:07:10+00:00"
+ },
+ "636018670": {
+  "name": "IBERIAN SEA",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 9.1,
+  "destination": "CAVAN",
+  "card_utc": "2026-12-31T00:07:10+00:00"
+ },
+ "636021583": {
+  "name": "DEE4 KASTANIA",
+  "type": 80,
+  "length_m": 183,
+  "draught_m": 11,
+  "destination": "CAVAN",
+  "card_utc": "2026-12-31T00:07:10+00:00"
  },
  "636026018": {
   "name": "ATLANTIC JASPER",
