@@ -351,6 +351,14 @@
   "destination": "FLUSHING NL",
   "card_utc": "2026-12-12T17:11:47+00:00"
  },
+ "241764000": {
+  "name": "AMAZON FALCON",
+  "type": 80,
+  "length_m": 228,
+  "draught_m": 8.3,
+  "destination": "PTSET",
+  "card_utc": "2026-12-31T07:01:03+00:00"
+ },
  "241771000": {
   "name": "PACIFIC",
   "type": 80,
@@ -1797,7 +1805,7 @@
   "length_m": 228,
   "draught_m": 8.5,
   "destination": "BEANR",
-  "card_utc": "2026-12-30T23:57:08+00:00"
+  "card_utc": "2026-12-31T07:01:03+00:00"
  },
  "636018671": {
   "name": "LEVANTINE SEA",
@@ -2071,6 +2079,14 @@
   "destination": "HUELVA - SPAIN",
   "card_utc": "2026-12-02T17:46:00+00:00"
  },
+ "636024970": {
+  "name": "RIVERSIDE",
+  "type": 89,
+  "length_m": 250,
+  "draught_m": 8,
+  "destination": "FOR_ORDERS",
+  "card_utc": "2026-12-31T07:01:03+00:00"
+ },
  "636024973": {
   "name": "ARAGON",
   "type": 80,
@@ -2118,6 +2134,14 @@
   "draught_m": 8.8,
   "destination": "USCRP",
   "card_utc": "2026-12-30T10:25:37+00:00"
+ },
+ "636025413": {
+  "name": "KALYMNOS I",
+  "type": 80,
+  "length_m": 250,
+  "draught_m": 14.6,
+  "destination": "FOR ORDERS",
+  "card_utc": "2026-12-31T07:01:03+00:00"
  },
  "636025824": {
   "name": "AL FANAR",

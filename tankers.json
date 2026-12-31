@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-30T23:57:08+00:00",
+  "updated_utc": "2026-12-31T07:01:03+00:00",
   "area": "English Channel & southern North Sea",
   "boxes": [
     [
@@ -40,26 +40,10 @@
       "status": "unsure",
       "destination": "UNKNOWN",
       "card_utc": "2026-12-22T17:08:08+00:00",
-      "lat": 52.022731666666665,
-      "lon": 2.887408333333333,
-      "speed_kn": 8,
-      "last_seen_utc": "2026-12-30 23:54:12 +0000 UTC"
-    },
-    {
-      "mmsi": 249279000,
-      "name": "YPAPANTI",
-      "size_class": "Aframax",
-      "length_m": 250,
-      "draught_m": 0,
-      "full_draught_m": 14.5,
-      "pct_full": null,
-      "status": "unsure",
-      "destination": "UNKNOWN",
-      "card_utc": "2026-11-13T06:58:43+00:00",
-      "lat": 50.21192166666666,
-      "lon": -0.50974,
-      "speed_kn": 15.8,
-      "last_seen_utc": "2026-12-30 23:54:20 +0000 UTC"
+      "lat": 51.32450666666667,
+      "lon": 1.8499016666666668,
+      "speed_kn": 6.2,
+      "last_seen_utc": "2026-12-31 06:57:04 +0000 UTC"
     },
     {
       "mmsi": 259106000,
@@ -72,10 +56,10 @@
       "status": "unsure",
       "destination": "UNKNOWN",
       "card_utc": "2026-12-07T01:31:19+00:00",
-      "lat": 49.601326666666665,
-      "lon": -0.199825,
-      "speed_kn": 0,
-      "last_seen_utc": "2026-12-30 23:54:12 +0000 UTC"
+      "lat": 49.60074833333333,
+      "lon": -0.20028833333333335,
+      "speed_kn": 0.1,
+      "last_seen_utc": "2026-12-31 06:51:14 +0000 UTC"
     },
     {
       "mmsi": 352001786,
@@ -88,10 +72,10 @@
       "status": "unsure",
       "destination": "UNKNOWN",
       "card_utc": "2026-11-26T20:26:24+00:00",
-      "lat": 51.21999,
-      "lon": -5.484955,
-      "speed_kn": 2.4,
-      "last_seen_utc": "2026-12-30 23:48:51 +0000 UTC"
+      "lat": 51.33454666666667,
+      "lon": -5.132351666666667,
+      "speed_kn": 2.6,
+      "last_seen_utc": "2026-12-31 06:56:39 +0000 UTC"
     },
     {
       "mmsi": 353727000,
@@ -104,10 +88,10 @@
       "status": "unsure",
       "destination": "UNKNOWN",
       "card_utc": "2026-12-18T19:11:50+00:00",
-      "lat": 50.77794666666667,
-      "lon": 1.059745,
-      "speed_kn": 12.1,
-      "last_seen_utc": "2026-12-30 23:54:24 +0000 UTC"
+      "lat": 50.38688666666667,
+      "lon": -0.8037016666666666,
+      "speed_kn": 12.2,
+      "last_seen_utc": "2026-12-31 06:53:24 +0000 UTC"
     },
     {
       "mmsi": 538005825,
@@ -120,10 +104,10 @@
       "status": "unsure",
       "destination": "UNKNOWN",
       "card_utc": "2026-12-23T02:46:04+00:00",
-      "lat": 49.58207,
-      "lon": -0.19594833333333334,
+      "lat": 49.582663333333336,
+      "lon": -0.19608166666666668,
       "speed_kn": 0,
-      "last_seen_utc": "2026-12-30 23:52:31 +0000 UTC"
+      "last_seen_utc": "2026-12-31 06:52:31 +0000 UTC"
     },
     {
       "mmsi": 538006082,
@@ -136,10 +120,10 @@
       "status": "full",
       "destination": "BEANR",
       "card_utc": "2026-12-30T23:57:08+00:00",
-      "lat": 51.28976333333333,
-      "lon": 4.3380133333333335,
+      "lat": 51.289785,
+      "lon": 4.337986666666667,
       "speed_kn": 0,
-      "last_seen_utc": "2026-12-30 23:55:42.236259877 +0000 UTC"
+      "last_seen_utc": "2026-12-31 06:58:42.200908067 +0000 UTC"
     },
     {
       "mmsi": 538006922,
@@ -152,26 +136,10 @@
       "status": "full",
       "destination": "NLRTM",
       "card_utc": "2026-12-30T10:25:37+00:00",
-      "lat": 51.90349833333333,
-      "lon": 3.4542683333333333,
-      "speed_kn": 0.2,
-      "last_seen_utc": "2026-12-30 23:52:21 +0000 UTC"
-    },
-    {
-      "mmsi": 538011442,
-      "name": "MH GLADIATOR",
-      "size_class": "Aframax",
-      "length_m": 249,
-      "draught_m": 8.6,
-      "full_draught_m": 14.5,
-      "pct_full": 59,
-      "status": "empty",
-      "destination": "FOR ORDERS",
-      "card_utc": "2026-12-30T10:25:37+00:00",
-      "lat": 50.721311666666665,
-      "lon": 0.8032800000000001,
-      "speed_kn": 5.7,
-      "last_seen_utc": "2026-12-30 23:54:11 +0000 UTC"
+      "lat": 51.906805,
+      "lon": 3.4547466666666664,
+      "speed_kn": 0.1,
+      "last_seen_utc": "2026-12-31 06:52:21 +0000 UTC"
     },
     {
       "mmsi": 613411302,
@@ -184,10 +152,10 @@
       "status": "unsure",
       "destination": "UNKNOWN",
       "card_utc": "2026-11-13T23:46:13+00:00",
-      "lat": 50.56886166666666,
-      "lon": -2.3762883333333336,
+      "lat": 50.56507833333333,
+      "lon": -2.380755,
       "speed_kn": 0,
-      "last_seen_utc": "2026-12-30 23:49:24 +0000 UTC"
+      "last_seen_utc": "2026-12-31 06:58:23 +0000 UTC"
     },
     {
       "mmsi": 636018456,
@@ -199,11 +167,27 @@
       "pct_full": 59,
       "status": "empty",
       "destination": "BEANR",
-      "card_utc": "2026-12-30T23:57:08+00:00",
-      "lat": 51.266904999999994,
-      "lon": 4.347396666666667,
+      "card_utc": "2026-12-31T07:01:03+00:00",
+      "lat": 51.266935,
+      "lon": 4.347401666666667,
       "speed_kn": 0,
-      "last_seen_utc": "2026-12-30 23:48:39 +0000 UTC"
+      "last_seen_utc": "2026-12-31 06:57:40.165100278 +0000 UTC"
+    },
+    {
+      "mmsi": 636020815,
+      "name": "NEW TRUST",
+      "size_class": "Suezmax",
+      "length_m": 274,
+      "draught_m": 0,
+      "full_draught_m": 16.5,
+      "pct_full": null,
+      "status": "unsure",
+      "destination": "UNKNOWN",
+      "card_utc": "2026-12-18T23:03:16+00:00",
+      "lat": 51.808945,
+      "lon": 2.482205,
+      "speed_kn": 8.7,
+      "last_seen_utc": "2026-12-31 06:56:02 +0000 UTC"
     },
     {
       "mmsi": 636025236,
@@ -216,10 +200,10 @@
       "status": "empty",
       "destination": "USLCH",
       "card_utc": "2026-12-30T17:57:27+00:00",
-      "lat": 50.479929999999996,
-      "lon": -0.4533083333333333,
-      "speed_kn": 12.2,
-      "last_seen_utc": "2026-12-30 23:49:29 +0000 UTC"
+      "lat": 50.36717,
+      "lon": -2.6915850000000003,
+      "speed_kn": 12.6,
+      "last_seen_utc": "2026-12-31 06:53:10 +0000 UTC"
     },
     {
       "mmsi": 636025381,
@@ -232,10 +216,26 @@
       "status": "unsure",
       "destination": "USCRP",
       "card_utc": "2026-12-30T10:25:37+00:00",
-      "lat": 51.70676666666667,
-      "lon": 2.33767,
-      "speed_kn": 5.6,
-      "last_seen_utc": "2026-12-30 23:51:05 +0000 UTC"
+      "lat": 51.173141666666666,
+      "lon": 1.6618583333333334,
+      "speed_kn": 6.1,
+      "last_seen_utc": "2026-12-31 06:53:05 +0000 UTC"
+    },
+    {
+      "mmsi": 636024970,
+      "name": "RIVERSIDE",
+      "size_class": "Aframax",
+      "length_m": 250,
+      "draught_m": 8,
+      "full_draught_m": 14.5,
+      "pct_full": 55,
+      "status": "empty",
+      "destination": "FOR_ORDERS",
+      "card_utc": "2026-12-31T07:01:03+00:00",
+      "lat": 51.93751666666667,
+      "lon": 4.183333333333334,
+      "speed_kn": 2.2,
+      "last_seen_utc": "2026-12-31 07:00:46.243691242 +0000 UTC"
     }
   ]
 }

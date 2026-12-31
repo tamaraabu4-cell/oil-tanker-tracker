@@ -1,0 +1,241 @@
+{
+  "updated_utc": "2026-12-31T07:01:03+00:00",
+  "area": "English Channel & southern North Sea",
+  "boxes": [
+    [
+      [
+        49.0,
+        -6.0
+      ],
+      [
+        51.5,
+        2.0
+      ]
+    ],
+    [
+      [
+        51.0,
+        1.5
+      ],
+      [
+        53.5,
+        5.0
+      ]
+    ]
+  ],
+  "counts": {
+    "full": 2,
+    "empty": 3,
+    "unsure": 8
+  },
+  "ships": [
+    {
+      "mmsi": 241293000,
+      "name": "AMAZON VIRTUE",
+      "size_class": "Aframax",
+      "length_m": 228,
+      "draught_m": 0,
+      "full_draught_m": 14.5,
+      "pct_full": null,
+      "status": "unsure",
+      "destination": "UNKNOWN",
+      "card_utc": "2026-12-22T17:08:08+00:00",
+      "lat": 51.32450666666667,
+      "lon": 1.8499016666666668,
+      "speed_kn": 6.2,
+      "last_seen_utc": "2026-12-31 06:57:04 +0000 UTC"
+    },
+    {
+      "mmsi": 259106000,
+      "name": "TP AFFINITY",
+      "size_class": "Aframax",
+      "length_m": 252,
+      "draught_m": 0,
+      "full_draught_m": 14.5,
+      "pct_full": null,
+      "status": "unsure",
+      "destination": "UNKNOWN",
+      "card_utc": "2026-12-07T01:31:19+00:00",
+      "lat": 49.60074833333333,
+      "lon": -0.20028833333333335,
+      "speed_kn": 0.1,
+      "last_seen_utc": "2026-12-31 06:51:14 +0000 UTC"
+    },
+    {
+      "mmsi": 352001786,
+      "name": "NEW APEX",
+      "size_class": "Suezmax",
+      "length_m": 293,
+      "draught_m": 0,
+      "full_draught_m": 16.5,
+      "pct_full": null,
+      "status": "unsure",
+      "destination": "UNKNOWN",
+      "card_utc": "2026-11-26T20:26:24+00:00",
+      "lat": 51.33454666666667,
+      "lon": -5.132351666666667,
+      "speed_kn": 2.6,
+      "last_seen_utc": "2026-12-31 06:56:39 +0000 UTC"
+    },
+    {
+      "mmsi": 353727000,
+      "name": "LILAC PROMENADE",
+      "size_class": "Aframax",
+      "length_m": 230,
+      "draught_m": 0,
+      "full_draught_m": 14.5,
+      "pct_full": null,
+      "status": "unsure",
+      "destination": "UNKNOWN",
+      "card_utc": "2026-12-18T19:11:50+00:00",
+      "lat": 50.38688666666667,
+      "lon": -0.8037016666666666,
+      "speed_kn": 12.2,
+      "last_seen_utc": "2026-12-31 06:53:24 +0000 UTC"
+    },
+    {
+      "mmsi": 538005825,
+      "name": "STI GAUNTLET",
+      "size_class": "Aframax",
+      "length_m": 249,
+      "draught_m": 0,
+      "full_draught_m": 14.5,
+      "pct_full": null,
+      "status": "unsure",
+      "destination": "UNKNOWN",
+      "card_utc": "2026-12-23T02:46:04+00:00",
+      "lat": 49.582663333333336,
+      "lon": -0.19608166666666668,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-31 06:52:31 +0000 UTC"
+    },
+    {
+      "mmsi": 538006082,
+      "name": "STI STABILITY",
+      "size_class": "Aframax",
+      "length_m": 250,
+      "draught_m": 14.3,
+      "full_draught_m": 14.5,
+      "pct_full": 99,
+      "status": "full",
+      "destination": "BEANR",
+      "card_utc": "2026-12-30T23:57:08+00:00",
+      "lat": 51.289785,
+      "lon": 4.337986666666667,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-31 06:58:42.200908067 +0000 UTC"
+    },
+    {
+      "mmsi": 538006922,
+      "name": "PACIFIC NAFSIKA",
+      "size_class": "Aframax",
+      "length_m": 250,
+      "draught_m": 13.3,
+      "full_draught_m": 14.5,
+      "pct_full": 92,
+      "status": "full",
+      "destination": "NLRTM",
+      "card_utc": "2026-12-30T10:25:37+00:00",
+      "lat": 51.906805,
+      "lon": 3.4547466666666664,
+      "speed_kn": 0.1,
+      "last_seen_utc": "2026-12-31 06:52:21 +0000 UTC"
+    },
+    {
+      "mmsi": 613411302,
+      "name": "SMYRTOS",
+      "size_class": "Aframax",
+      "length_m": 244,
+      "draught_m": 0,
+      "full_draught_m": 14.5,
+      "pct_full": null,
+      "status": "unsure",
+      "destination": "UNKNOWN",
+      "card_utc": "2026-11-13T23:46:13+00:00",
+      "lat": 50.56507833333333,
+      "lon": -2.380755,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-31 06:58:23 +0000 UTC"
+    },
+    {
+      "mmsi": 636018456,
+      "name": "CIELO DI ROTTERDAM",
+      "size_class": "Aframax",
+      "length_m": 228,
+      "draught_m": 8.5,
+      "full_draught_m": 14.5,
+      "pct_full": 59,
+      "status": "empty",
+      "destination": "BEANR",
+      "card_utc": "2026-12-31T07:01:03+00:00",
+      "lat": 51.266935,
+      "lon": 4.347401666666667,
+      "speed_kn": 0,
+      "last_seen_utc": "2026-12-31 06:57:40.165100278 +0000 UTC"
+    },
+    {
+      "mmsi": 636020815,
+      "name": "NEW TRUST",
+      "size_class": "Suezmax",
+      "length_m": 274,
+      "draught_m": 0,
+      "full_draught_m": 16.5,
+      "pct_full": null,
+      "status": "unsure",
+      "destination": "UNKNOWN",
+      "card_utc": "2026-12-18T23:03:16+00:00",
+      "lat": 51.808945,
+      "lon": 2.482205,
+      "speed_kn": 8.7,
+      "last_seen_utc": "2026-12-31 06:56:02 +0000 UTC"
+    },
+    {
+      "mmsi": 636025236,
+      "name": "AL SLAIMI",
+      "size_class": "Suezmax",
+      "length_m": 295,
+      "draught_m": 9.2,
+      "full_draught_m": 16.5,
+      "pct_full": 56,
+      "status": "empty",
+      "destination": "USLCH",
+      "card_utc": "2026-12-30T17:57:27+00:00",
+      "lat": 50.36717,
+      "lon": -2.6915850000000003,
+      "speed_kn": 12.6,
+      "last_seen_utc": "2026-12-31 06:53:10 +0000 UTC"
+    },
+    {
+      "mmsi": 636025381,
+      "name": "LUCKNAM",
+      "size_class": "Aframax",
+      "length_m": 248,
+      "draught_m": 8.8,
+      "full_draught_m": 14.5,
+      "pct_full": 61,
+      "status": "unsure",
+      "destination": "USCRP",
+      "card_utc": "2026-12-30T10:25:37+00:00",
+      "lat": 51.173141666666666,
+      "lon": 1.6618583333333334,
+      "speed_kn": 6.1,
+      "last_seen_utc": "2026-12-31 06:53:05 +0000 UTC"
+    },
+    {
+      "mmsi": 636024970,
+      "name": "RIVERSIDE",
+      "size_class": "Aframax",
+      "length_m": 250,
+      "draught_m": 8,
+      "full_draught_m": 14.5,
+      "pct_full": 55,
+      "status": "empty",
+      "destination": "FOR_ORDERS",
+      "card_utc": "2026-12-31T07:01:03+00:00",
+      "lat": 51.93751666666667,
+      "lon": 4.183333333333334,
+      "speed_kn": 2.2,
+      "last_seen_utc": "2026-12-31 07:00:46.243691242 +0000 UTC"
+    }
+  ]
+}
