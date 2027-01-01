@@ -507,9 +507,9 @@
   "name": "SEABRAVERY",
   "type": 81,
   "length_m": 250,
-  "draught_m": 12.9,
+  "draught_m": 8.7,
   "destination": "GBFAW",
-  "card_utc": "2027-01-01T11:37:14+00:00"
+  "card_utc": "2027-01-01T20:14:08+00:00"
  },
  "249279000": {
   "name": "YPAPANTI",
@@ -1829,7 +1829,7 @@
   "length_m": 228,
   "draught_m": 8.5,
   "destination": "BEANR",
-  "card_utc": "2027-01-01T11:37:14+00:00"
+  "card_utc": "2027-01-01T20:14:08+00:00"
  },
  "636018671": {
   "name": "LEVANTINE SEA",

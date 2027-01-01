@@ -1,0 +1,113 @@
+{
+  "updated_utc": "2027-01-01T20:14:08+00:00",
+  "area": "English Channel & southern North Sea",
+  "boxes": [
+    [
+      [
+        49.0,
+        -6.0
+      ],
+      [
+        51.5,
+        2.0
+      ]
+    ],
+    [
+      [
+        51.0,
+        1.5
+      ],
+      [
+        53.5,
+        5.0
+      ]
+    ]
+  ],
+  "counts": {
+    "full": 0,
+    "empty": 2,
+    "unsure": 3
+  },
+  "ships": [
+    {
+      "mmsi": 241764000,
+      "name": "AMAZON FALCON",
+      "size_class": "Aframax",
+      "length_m": 228,
+      "draught_m": 8.3,
+      "full_draught_m": 14.5,
+      "pct_full": 57,
+      "status": "empty",
+      "destination": "PTSET",
+      "card_utc": "2026-12-31T22:07:30+00:00",
+      "lat": 51.088541666666664,
+      "lon": 1.5093333333333334,
+      "speed_kn": 9.7,
+      "last_seen_utc": "2027-01-01 20:14:02.281177038 +0000 UTC"
+    },
+    {
+      "mmsi": 249098000,
+      "name": "SEABRAVERY",
+      "size_class": "Aframax",
+      "length_m": 250,
+      "draught_m": 8.7,
+      "full_draught_m": 14.5,
+      "pct_full": 60,
+      "status": "unsure",
+      "destination": "GBFAW",
+      "card_utc": "2027-01-01T20:14:08+00:00",
+      "lat": 50.83719,
+      "lon": -1.3262883333333333,
+      "speed_kn": 0,
+      "last_seen_utc": "2027-01-01 20:09:54.184126976 +0000 UTC"
+    },
+    {
+      "mmsi": 538006922,
+      "name": "PACIFIC NAFSIKA",
+      "size_class": "Aframax",
+      "length_m": 250,
+      "draught_m": 0,
+      "full_draught_m": 14.5,
+      "pct_full": null,
+      "status": "unsure",
+      "destination": "UNKNOWN",
+      "card_utc": "2026-12-30T10:25:37+00:00",
+      "lat": 51.99527333333333,
+      "lon": 4.0203999999999995,
+      "speed_kn": 12.1,
+      "last_seen_utc": "2027-01-01 20:07:57.614374924 +0000 UTC"
+    },
+    {
+      "mmsi": 538012068,
+      "name": "ATARAKTOS",
+      "size_class": "Suezmax",
+      "length_m": 270,
+      "draught_m": 0,
+      "full_draught_m": 16.5,
+      "pct_full": null,
+      "status": "unsure",
+      "destination": "UNKNOWN",
+      "card_utc": "2026-11-28T04:09:40+00:00",
+      "lat": 50.76235666666666,
+      "lon": 1.3945633333333334,
+      "speed_kn": 12.7,
+      "last_seen_utc": "2027-01-01 20:13:48.111853054 +0000 UTC"
+    },
+    {
+      "mmsi": 636018456,
+      "name": "CIELO DI ROTTERDAM",
+      "size_class": "Aframax",
+      "length_m": 228,
+      "draught_m": 8.5,
+      "full_draught_m": 14.5,
+      "pct_full": 59,
+      "status": "empty",
+      "destination": "BEANR",
+      "card_utc": "2027-01-01T20:14:08+00:00",
+      "lat": 51.266933333333334,
+      "lon": 4.347264999999999,
+      "speed_kn": 0,
+      "last_seen_utc": "2027-01-01 20:12:46.715594743 +0000 UTC"
+    }
+  ]
+}
