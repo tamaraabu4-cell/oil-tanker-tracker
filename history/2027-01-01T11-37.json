@@ -1,0 +1,81 @@
+{
+  "updated_utc": "2027-01-01T11:37:14+00:00",
+  "area": "English Channel & southern North Sea",
+  "boxes": [
+    [
+      [
+        49.0,
+        -6.0
+      ],
+      [
+        51.5,
+        2.0
+      ]
+    ],
+    [
+      [
+        51.0,
+        1.5
+      ],
+      [
+        53.5,
+        5.0
+      ]
+    ]
+  ],
+  "counts": {
+    "full": 1,
+    "empty": 1,
+    "unsure": 1
+  },
+  "ships": [
+    {
+      "mmsi": 249098000,
+      "name": "SEABRAVERY",
+      "size_class": "Aframax",
+      "length_m": 250,
+      "draught_m": 12.9,
+      "full_draught_m": 14.5,
+      "pct_full": 89,
+      "status": "full",
+      "destination": "GBFAW",
+      "card_utc": "2027-01-01T11:37:14+00:00",
+      "lat": 50.837183333333336,
+      "lon": -1.3263033333333332,
+      "speed_kn": 0,
+      "last_seen_utc": "2027-01-01 11:36:49.254367645 +0000 UTC"
+    },
+    {
+      "mmsi": 538006082,
+      "name": "STI STABILITY",
+      "size_class": "Aframax",
+      "length_m": 250,
+      "draught_m": 8.8,
+      "full_draught_m": 14.5,
+      "pct_full": 61,
+      "status": "unsure",
+      "destination": "FOR ORDERS",
+      "card_utc": "2027-01-01T11:37:14+00:00",
+      "lat": 51.26138,
+      "lon": 4.36108,
+      "speed_kn": 0,
+      "last_seen_utc": "2027-01-01 11:36:27.80022496 +0000 UTC"
+    },
+    {
+      "mmsi": 636018456,
+      "name": "CIELO DI ROTTERDAM",
+      "size_class": "Aframax",
+      "length_m": 228,
+      "draught_m": 8.5,
+      "full_draught_m": 14.5,
+      "pct_full": 59,
+      "status": "empty",
+      "destination": "BEANR",
+      "card_utc": "2027-01-01T11:37:14+00:00",
+      "lat": 51.266936666666666,
+      "lon": 4.347363333333333,
+      "speed_kn": 0,
+      "last_seen_utc": "2027-01-01 11:36:48.284423596 +0000 UTC"
+    }
+  ]
+}

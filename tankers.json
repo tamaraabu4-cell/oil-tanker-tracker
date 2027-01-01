@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2027-01-01T03:02:55+00:00",
+  "updated_utc": "2027-01-01T11:37:14+00:00",
   "area": "English Channel & southern North Sea",
   "boxes": [
     [
@@ -25,8 +25,8 @@
   ],
   "counts": {
     "full": 1,
-    "empty": 3,
-    "unsure": 2
+    "empty": 1,
+    "unsure": 1
   },
   "ships": [
     {
@@ -39,11 +39,11 @@
       "pct_full": 89,
       "status": "full",
       "destination": "GBFAW",
-      "card_utc": "2027-01-01T03:02:55+00:00",
-      "lat": 50.83718666666667,
-      "lon": -1.326255,
+      "card_utc": "2027-01-01T11:37:14+00:00",
+      "lat": 50.837183333333336,
+      "lon": -1.3263033333333332,
       "speed_kn": 0,
-      "last_seen_utc": "2027-01-01 03:00:48.329202571 +0000 UTC"
+      "last_seen_utc": "2027-01-01 11:36:49.254367645 +0000 UTC"
     },
     {
       "mmsi": 538006082,
@@ -54,12 +54,12 @@
       "full_draught_m": 14.5,
       "pct_full": 61,
       "status": "unsure",
-      "destination": "BEANR",
-      "card_utc": "2027-01-01T03:02:55+00:00",
-      "lat": 51.26139833333333,
-      "lon": 4.361071666666667,
+      "destination": "FOR ORDERS",
+      "card_utc": "2027-01-01T11:37:14+00:00",
+      "lat": 51.26138,
+      "lon": 4.36108,
       "speed_kn": 0,
-      "last_seen_utc": "2027-01-01 03:00:27.374065797 +0000 UTC"
+      "last_seen_utc": "2027-01-01 11:36:27.80022496 +0000 UTC"
     },
     {
       "mmsi": 636018456,
@@ -71,59 +71,11 @@
       "pct_full": 59,
       "status": "empty",
       "destination": "BEANR",
-      "card_utc": "2027-01-01T03:02:55+00:00",
-      "lat": 51.26694,
-      "lon": 4.347356666666667,
+      "card_utc": "2027-01-01T11:37:14+00:00",
+      "lat": 51.266936666666666,
+      "lon": 4.347363333333333,
       "speed_kn": 0,
-      "last_seen_utc": "2027-01-01 03:00:47.261327632 +0000 UTC"
-    },
-    {
-      "mmsi": 636025236,
-      "name": "AL SLAIMI",
-      "size_class": "Suezmax",
-      "length_m": 295,
-      "draught_m": 9.5,
-      "full_draught_m": 16.5,
-      "pct_full": 58,
-      "status": "empty",
-      "destination": "USLCH",
-      "card_utc": "2027-01-01T03:02:55+00:00",
-      "lat": 50.11417666666667,
-      "lon": -3.1852466666666666,
-      "speed_kn": 10.4,
-      "last_seen_utc": "2027-01-01 03:02:46.739442903 +0000 UTC"
-    },
-    {
-      "mmsi": 636026177,
-      "name": "HRIST",
-      "size_class": "Aframax",
-      "length_m": 249,
-      "draught_m": 9.3,
-      "full_draught_m": 14.5,
-      "pct_full": 64,
-      "status": "unsure",
-      "destination": "GIGIB",
-      "card_utc": "2027-01-01T03:02:55+00:00",
-      "lat": 50.41921333333333,
-      "lon": -3.044255,
-      "speed_kn": 2.9,
-      "last_seen_utc": "2027-01-01 03:02:40.593881179 +0000 UTC"
-    },
-    {
-      "mmsi": 636024950,
-      "name": "JARAMA",
-      "size_class": "Aframax",
-      "length_m": 228,
-      "draught_m": 8.4,
-      "full_draught_m": 14.5,
-      "pct_full": 58,
-      "status": "empty",
-      "destination": "USHOU",
-      "card_utc": "2027-01-01T03:02:55+00:00",
-      "lat": 50.197873333333334,
-      "lon": -3.0675266666666667,
-      "speed_kn": 5.2,
-      "last_seen_utc": "2027-01-01 03:02:46.738800824 +0000 UTC"
+      "last_seen_utc": "2027-01-01 11:36:48.284423596 +0000 UTC"
     }
   ]
 }
