@@ -509,7 +509,7 @@
   "length_m": 250,
   "draught_m": 12.9,
   "destination": "GBFAW",
-  "card_utc": "2026-12-31T22:07:30+00:00"
+  "card_utc": "2027-01-01T03:02:55+00:00"
  },
  "249279000": {
   "name": "YPAPANTI",
@@ -1269,7 +1269,7 @@
   "length_m": 250,
   "draught_m": 8.8,
   "destination": "BEANR",
-  "card_utc": "2026-12-31T22:07:30+00:00"
+  "card_utc": "2027-01-01T03:02:55+00:00"
  },
  "538006197": {
   "name": "ADVANTAGE SPICE",
@@ -1829,7 +1829,7 @@
   "length_m": 228,
   "draught_m": 8.5,
   "destination": "BEANR",
-  "card_utc": "2026-12-31T22:07:30+00:00"
+  "card_utc": "2027-01-01T03:02:55+00:00"
  },
  "636018671": {
   "name": "LEVANTINE SEA",
@@ -2111,6 +2111,14 @@
   "destination": "HUELVA - SPAIN",
   "card_utc": "2026-12-02T17:46:00+00:00"
  },
+ "636024950": {
+  "name": "JARAMA",
+  "type": 80,
+  "length_m": 228,
+  "draught_m": 8.4,
+  "destination": "USHOU",
+  "card_utc": "2027-01-01T03:02:55+00:00"
+ },
  "636024970": {
   "name": "RIVERSIDE",
   "type": 89,
@@ -2139,9 +2147,9 @@
   "name": "AL SLAIMI",
   "type": 80,
   "length_m": 295,
-  "draught_m": 9.2,
+  "draught_m": 9.5,
   "destination": "USLCH",
-  "card_utc": "2026-12-30T17:57:27+00:00"
+  "card_utc": "2027-01-01T03:02:55+00:00"
  },
  "636025288": {
   "name": "ELANDRA KITE",
@@ -2221,7 +2229,7 @@
   "length_m": 249,
   "draught_m": 9.3,
   "destination": "GIGIB",
-  "card_utc": "2026-12-30T02:08:05+00:00"
+  "card_utc": "2027-01-01T03:02:55+00:00"
  },
  "636026340": {
   "name": "ASP SERENE",
