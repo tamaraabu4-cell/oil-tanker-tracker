@@ -1,0 +1,65 @@
+{
+  "updated_utc": "2027-01-02T01:28:45+00:00",
+  "area": "English Channel & southern North Sea",
+  "boxes": [
+    [
+      [
+        49.0,
+        -6.0
+      ],
+      [
+        51.5,
+        2.0
+      ]
+    ],
+    [
+      [
+        51.0,
+        1.5
+      ],
+      [
+        53.5,
+        5.0
+      ]
+    ]
+  ],
+  "counts": {
+    "full": 0,
+    "empty": 1,
+    "unsure": 1
+  },
+  "ships": [
+    {
+      "mmsi": 249098000,
+      "name": "SEABRAVERY",
+      "size_class": "Aframax",
+      "length_m": 250,
+      "draught_m": 8.7,
+      "full_draught_m": 14.5,
+      "pct_full": 60,
+      "status": "unsure",
+      "destination": "GBFAW",
+      "card_utc": "2027-01-02T01:28:45+00:00",
+      "lat": 50.83718,
+      "lon": -1.3262866666666668,
+      "speed_kn": 0,
+      "last_seen_utc": "2027-01-02 01:27:56.209170539 +0000 UTC"
+    },
+    {
+      "mmsi": 636018456,
+      "name": "CIELO DI ROTTERDAM",
+      "size_class": "Aframax",
+      "length_m": 228,
+      "draught_m": 8.5,
+      "full_draught_m": 14.5,
+      "pct_full": 59,
+      "status": "empty",
+      "destination": "BEANR",
+      "card_utc": "2027-01-02T01:28:45+00:00",
+      "lat": 51.266985,
+      "lon": 4.34727,
+      "speed_kn": 0,
+      "last_seen_utc": "2027-01-02 01:27:57.634713226 +0000 UTC"
+    }
+  ]
+}
